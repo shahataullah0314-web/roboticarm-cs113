@@ -1,0 +1,5 @@
+$ xacro $(ros2 pkg prefix --share cs113_arm_description)/urdf/cs113_arm.urdf.xacro sim_mode:=gz > /tmp/cs113_gz.urdf && wc -l /tmp/cs113_gz.urdf && grep -c '<link ' /tmp/cs113_gz.urdf && grep -c '<joint ' /tmp/cs113_gz.urdf && grep -o '<plugin>[^<]*</plugin>' /tmp/cs113_gz.urdf
+428 /tmp/cs113_gz.urdf
+10
+16
+<plugin>gz_ros2_control/GazeboSimSystem</plugin>

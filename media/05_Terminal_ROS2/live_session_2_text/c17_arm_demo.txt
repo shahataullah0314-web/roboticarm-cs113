@@ -1,0 +1,17 @@
+$ ros2 run cs113_arm_description arm_demo.py --ros-args -p use_sim_time:=true
+[INFO] [1797577709.949050820] [cs113_arm_demo]: waiting for arm_controller ...
+[INFO] [1797577709.995815397] [cs113_arm_demo]: waiting for gripper_controller ...
+[INFO] [1797577710.034590016] [cs113_arm_demo]: arm -> home
+[INFO] [1797577713.735069358] [cs113_arm_demo]: arm -> ready
+[INFO] [1797577717.395402975] [cs113_arm_demo]: gripper -> 48 mm opening
+[INFO] [1797577719.245718037] [cs113_arm_demo]: arm -> pre_grasp
+[INFO] [1797577723.092254636] [cs113_arm_demo]: arm -> grasp
+[INFO] [1797577726.267717297] [cs113_arm_demo]: gripper -> 0 mm opening
+[INFO] [1797577730.870128404] [cs113_arm_demo]: arm -> lift
+[INFO] [1797577737.828586856] [cs113_arm_demo]: arm -> transfer
+[INFO] [1797577745.454441058] [cs113_arm_demo]: arm -> place
+[INFO] [1797577753.264668371] [cs113_arm_demo]: gripper -> 48 mm opening
+[INFO] [1797577758.511522322] [cs113_arm_demo]: arm -> retreat
+[INFO] [1797577761.628127841] [cs113_arm_demo]: arm -> home
+[INFO] [1797577768.116819468] [cs113_arm_demo]: gripper -> 0 mm opening
+[INFO] [1797577770.702649680] [cs113_arm_demo]: demo finished

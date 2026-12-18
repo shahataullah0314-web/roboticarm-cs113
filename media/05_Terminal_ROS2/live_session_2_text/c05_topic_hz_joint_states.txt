@@ -1,0 +1,13 @@
+$ ros2 topic hz /joint_states
+average rate: 88.285
+	min: 0.009s max: 0.018s std dev: 0.00202s window: 90
+average rate: 88.781
+	min: 0.005s max: 0.024s std dev: 0.00222s window: 180
+average rate: 89.165
+	min: 0.005s max: 0.024s std dev: 0.00219s window: 270
+average rate: 89.077
+	min: 0.005s max: 0.024s std dev: 0.00215s window: 359
+average rate: 89.193
+	min: 0.005s max: 0.024s std dev: 0.00211s window: 450
+failed to initialize wait set: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/wait.c:130
+^C

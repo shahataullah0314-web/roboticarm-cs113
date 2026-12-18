@@ -1,0 +1,2 @@
+$ ros2 param get /controller_manager update_rate --no-daemon
+Integer value is: 100

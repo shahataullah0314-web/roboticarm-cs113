@@ -1,0 +1,2 @@
+$ ros2 param get /arm_controller joints --no-daemon
+String values are: ['waist_joint', 'shoulder_joint', 'elbow_joint', 'wrist_pitch_joint', 'wrist_roll_joint']

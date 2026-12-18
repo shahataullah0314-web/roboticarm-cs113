@@ -1,0 +1,368 @@
+[
+ {
+  "move": "gripper",
+  "command_per_finger_m": 0.0,
+  "measured_m": [
+   0.0,
+   -0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "arm",
+  "target": "home",
+  "command": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "measured": [
+   0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "arm",
+  "target": "ready",
+  "command": [
+   0.0,
+   0.3491,
+   1.0472,
+   1.3963,
+   0.0
+  ],
+  "measured": [
+   0.0,
+   0.3491,
+   1.0472,
+   1.3963,
+   0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "arm",
+  "target": "pre_grasp",
+  "command": [
+   0.0,
+   1.1367,
+   1.3367,
+   0.6682,
+   0.0
+  ],
+  "measured": [
+   0.0,
+   1.1367,
+   1.3367,
+   0.6682,
+   0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "arm",
+  "target": "transfer",
+  "command": [
+   1.5708,
+   1.095,
+   1.3463,
+   0.7003,
+   0.0
+  ],
+  "measured": [
+   1.5708,
+   1.095,
+   1.3463,
+   0.7003,
+   0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "arm",
+  "target": "showcase",
+  "command": [
+   -0.7854,
+   0.35,
+   0.7,
+   0.6,
+   0.9
+  ],
+  "measured": [
+   -0.7854,
+   0.35,
+   0.7,
+   0.6,
+   0.9
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "arm",
+  "target": "ready",
+  "command": [
+   0.0,
+   0.3491,
+   1.0472,
+   1.3963,
+   0.0
+  ],
+  "measured": [
+   -0.0,
+   0.3491,
+   1.0472,
+   1.3963,
+   0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "gripper",
+  "command_per_finger_m": 0.024,
+  "measured_m": [
+   -0.0,
+   0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "gripper",
+  "command_per_finger_m": 0.0,
+  "measured_m": [
+   -0.0,
+   0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "gripper",
+  "command_per_finger_m": 0.024,
+  "measured_m": [
+   -0.0,
+   0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "gripper",
+  "command_per_finger_m": 0.0,
+  "measured_m": [
+   -0.0,
+   0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "arm",
+  "target": "home",
+  "command": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "measured": [
+   -0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "arm",
+  "target": "ready",
+  "command": [
+   0.0,
+   0.3491,
+   1.0472,
+   1.3963,
+   0.0
+  ],
+  "measured": [
+   0.0,
+   0.3491,
+   1.0472,
+   1.3963,
+   0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "gripper",
+  "command_per_finger_m": 0.024,
+  "measured_m": [
+   -0.0,
+   0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "arm",
+  "target": "pre_grasp",
+  "command": [
+   0.0,
+   1.1367,
+   1.3367,
+   0.6682,
+   0.0
+  ],
+  "measured": [
+   0.0,
+   1.1367,
+   1.3367,
+   0.6682,
+   0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "arm",
+  "target": "grasp",
+  "command": [
+   0.0,
+   1.4983,
+   1.123,
+   0.5203,
+   0.0
+  ],
+  "measured": [
+   0.0174,
+   1.3825,
+   1.123,
+   0.5203,
+   0.8551
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "gripper",
+  "command_per_finger_m": 0.0,
+  "measured_m": [
+   0.0,
+   0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "arm",
+  "target": "lift",
+  "command": [
+   0.0,
+   1.095,
+   1.3463,
+   0.7003,
+   0.0
+  ],
+  "measured": [
+   0.0,
+   1.095,
+   1.3463,
+   0.7003,
+   -0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "arm",
+  "target": "transfer",
+  "command": [
+   1.5708,
+   1.095,
+   1.3463,
+   0.7003,
+   0.0
+  ],
+  "measured": [
+   1.5708,
+   1.095,
+   1.3463,
+   0.7003,
+   0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "arm",
+  "target": "place",
+  "command": [
+   1.5708,
+   1.4882,
+   1.1319,
+   0.5215,
+   0.0
+  ],
+  "measured": [
+   1.5708,
+   1.4882,
+   1.1319,
+   0.5215,
+   0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "gripper",
+  "command_per_finger_m": 0.024,
+  "measured_m": [
+   -0.0,
+   0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "arm",
+  "target": "retreat",
+  "command": [
+   1.5708,
+   1.095,
+   1.3463,
+   0.7003,
+   0.0
+  ],
+  "measured": [
+   1.5708,
+   1.095,
+   1.3463,
+   0.7003,
+   0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "arm",
+  "target": "home",
+  "command": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "measured": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "move": "gripper",
+  "command_per_finger_m": 0.0,
+  "measured_m": [
+   0.0,
+   0.0
+  ],
+  "error_code": 0
+ }
+]

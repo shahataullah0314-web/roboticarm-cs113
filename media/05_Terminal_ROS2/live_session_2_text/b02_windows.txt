@@ -1,0 +1,7 @@
+0x200106 '/tmp/cs113_ws/install/cs113_arm_description/share/cs113_arm_description/rviz/cs113_arm.rviz - RViz' 1400 900
+0x200013 'rviz2' 924 809
+0x800008 'joint_state_publisher_gui' 1 1
+0x800006 'Joint State Publisher' 258 610
+0x800004 'Qt Selection Owner for joint_state_publisher_gui' 3 3
+0x200008 'rviz2' 1 1
+0x200004 'Qt Selection Owner for rviz2' 3 3

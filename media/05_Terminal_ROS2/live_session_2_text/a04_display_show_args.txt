@@ -1,0 +1,6 @@
+$ ros2 launch cs113_arm_description display.launch.py --show-args
+Arguments (pass arguments as '<name>:=<value>'):
+
+    'gui':
+        Show the joint slider GUI
+        (default: 'true')

@@ -1,0 +1,5 @@
+$ cd /tmp/cs113_build && colcon build --symlink-install --event-handlers console_direct- 2>&1 | tail -25
+Starting >>> cs113_arm_description
+Finished <<< cs113_arm_description [15.5s]
+
+Summary: 1 package finished [16.2s]

@@ -1,0 +1,15 @@
+$ gz topic -e -t /world/cs113_world/stats -n 1
+sim_time {
+  sec: 94
+  nsec: 753000000
+}
+real_time {
+  sec: 142
+  nsec: 609499180
+}
+iterations: 94753
+real_time_factor: 0.84416110645884546
+step_size {
+  nsec: 1000000
+}
+

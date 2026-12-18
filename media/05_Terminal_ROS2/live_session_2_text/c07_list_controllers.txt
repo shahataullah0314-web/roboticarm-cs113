@@ -1,0 +1,10 @@
+$ ros2 service call /controller_manager/list_controllers controller_manager_msgs/srv/ListControllers | tr ',' '\n' | grep -E "name=|state=|type=" | grep -vE "interface|chain" | head -40
+controller_manager_msgs.srv.ListControllers_Response(controller=[controller_manager_msgs.msg.ControllerState(name='joint_state_broadcaster'
+ state='active'
+ type='joint_state_broadcaster/JointStateBroadcaster'
+ controller_manager_msgs.msg.ControllerState(name='arm_controller'
+ state='active'
+ type='joint_trajectory_controller/JointTrajectoryController'
+ controller_manager_msgs.msg.ControllerState(name='gripper_controller'
+ state='active'
+ type='joint_trajectory_controller/JointTrajectoryController'

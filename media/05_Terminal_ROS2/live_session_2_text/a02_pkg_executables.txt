@@ -1,0 +1,2 @@
+$ ros2 pkg executables cs113_arm_description
+cs113_arm_description arm_demo.py

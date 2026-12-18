@@ -1,0 +1,5 @@
+$ ros2 node list --no-daemon
+/joint_state_publisher
+/robot_state_publisher
+/rviz
+/transform_listener_impl_5a0fb22e85d0

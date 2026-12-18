@@ -1,0 +1,6 @@
+$ ros2 topic echo /joint_states --once --no-daemon --field name
+A message was lost!!!
+	total count change:1
+	total count: 1---
+['elbow_joint', 'left_finger_joint', 'right_finger_joint', 'shoulder_joint', 'waist_joint', 'wrist_pitch_joint', 'wrist_roll_joint']
+---

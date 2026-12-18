@@ -1,0 +1,71 @@
+$ ros2 interface show control_msgs/action/FollowJointTrajectory | grep -v '^\s*#' | grep -v '^\s*$' | head -70
+trajectory_msgs/JointTrajectory trajectory
+	std_msgs/Header header
+		builtin_interfaces/Time stamp
+			int32 sec
+			uint32 nanosec
+		string frame_id
+	string[] joint_names
+	JointTrajectoryPoint[] points
+		float64[] positions
+		float64[] velocities
+		float64[] accelerations
+		float64[] effort
+		builtin_interfaces/Duration time_from_start
+			int32 sec
+			uint32 nanosec
+trajectory_msgs/MultiDOFJointTrajectory multi_dof_trajectory
+	std_msgs/Header header
+		builtin_interfaces/Time stamp
+			int32 sec
+			uint32 nanosec
+		string frame_id
+	string[] joint_names
+	MultiDOFJointTrajectoryPoint[] points
+		geometry_msgs/Transform[] transforms
+			Vector3 translation
+				float64 x
+				float64 y
+				float64 z
+			Quaternion rotation
+				float64 x 0
+				float64 y 0
+				float64 z 0
+				float64 w 1
+		geometry_msgs/Twist[] velocities
+			Vector3  linear
+				float64 x
+				float64 y
+				float64 z
+			Vector3  angular
+				float64 x
+				float64 y
+				float64 z
+		geometry_msgs/Twist[] accelerations
+			Vector3  linear
+				float64 x
+				float64 y
+				float64 z
+			Vector3  angular
+				float64 x
+				float64 y
+				float64 z
+		builtin_interfaces/Duration time_from_start
+			int32 sec
+			uint32 nanosec
+JointTolerance[] path_tolerance
+	string name
+	float64 position  #
+	float64 velocity  #
+	float64 acceleration  #
+JointComponentTolerance[] component_path_tolerance
+	uint16 X_AXIS=1
+	uint16 Y_AXIS=2
+	uint16 Z_AXIS=3
+	uint16 TRANSLATION=4
+	uint16 ROTATION=5
+	string joint_name
+	uint16 component
+	float64 position
+	float64 velocity
+	float64 acceleration

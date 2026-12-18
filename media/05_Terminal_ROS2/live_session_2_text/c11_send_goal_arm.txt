@@ -1,0 +1,51 @@
+$ ros2 action send_goal /arm_controller/follow_joint_trajectory control_msgs/action/FollowJointTrajectory "{trajectory: {joint_names: [waist_joint, shoulder_joint, elbow_joint, wrist_pitch_joint, wrist_roll_joint], points: [{positions: [0.6, 0.5, 0.9, 0.6, 0.0], time_from_start: {sec: 3}}]}}"
+Waiting for an action server to become available...
+Sending goal:
+     trajectory:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: ''
+  joint_names:
+  - waist_joint
+  - shoulder_joint
+  - elbow_joint
+  - wrist_pitch_joint
+  - wrist_roll_joint
+  points:
+  - positions:
+    - 0.6
+    - 0.5
+    - 0.9
+    - 0.6
+    - 0.0
+    velocities: []
+    accelerations: []
+    effort: []
+    time_from_start:
+      sec: 3
+      nanosec: 0
+multi_dof_trajectory:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: ''
+  joint_names: []
+  points: []
+path_tolerance: []
+component_path_tolerance: []
+goal_tolerance: []
+component_goal_tolerance: []
+goal_time_tolerance:
+  sec: 0
+  nanosec: 0
+
+Goal accepted with ID: 2a3ed663a9594f3289ed18e222273536
+
+Result:
+    error_code: 0
+error_string: Goal successfully reached!
+
+Goal finished with status: SUCCEEDED
