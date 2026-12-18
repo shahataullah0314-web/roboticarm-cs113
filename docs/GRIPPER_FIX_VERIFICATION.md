@@ -60,6 +60,10 @@ Final demo run (headless Gazebo, `arm_demo.py`): all 13 steps succeeded, `cube g
 The cube moved from (0.260, 0.000, 0.020) m to (-0.001, 0.260, 0.020) m. The same run with the Gazebo window and
 RViz2 open, mock hardware, and a workspace path containing a space (RViz2 and mock) also passed.
 
+![After the fix: commanded and measured jaw gap during one open/close cycle](CS113_gripper_opening_test_after_fix.png)
+
+The measured gap trails the command by at most 2.3 mm while moving (the position loop of gz_ros2_control) and settles at 50.0 mm and 0.0 mm.
+
 ![After the fix: the cube held between the pads and lifted](CS113_gripper_grasp_verified.png)
 
 ## Reproduce
