@@ -1,14 +1,46 @@
 [
  {
+  "phase": "gripper_test",
   "move": "gripper",
-  "command_per_finger_m": 0.0,
+  "command_per_finger_m": 0.024,
   "measured_m": [
-   0.0,
-   -0.0
+   0.024,
+   0.024
   ],
   "error_code": 0
  },
  {
+  "phase": "gripper_test",
+  "move": "gripper",
+  "command_per_finger_m": 0.0,
+  "measured_m": [
+   0.0,
+   0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "phase": "gripper_test",
+  "move": "gripper",
+  "command_per_finger_m": 0.024,
+  "measured_m": [
+   0.024,
+   0.024
+  ],
+  "error_code": 0
+ },
+ {
+  "phase": "gripper_test",
+  "move": "gripper",
+  "command_per_finger_m": 0.0,
+  "measured_m": [
+   0.0,
+   0.0
+  ],
+  "error_code": 0
+ },
+ {
+  "phase": "sequence",
   "move": "arm",
   "target": "home",
   "command": [
@@ -25,9 +57,15 @@
    -0.0,
    -0.0
   ],
-  "error_code": 0
+  "error_code": 0,
+  "cube_m": [
+   0.26,
+   -0.0,
+   0.02
+  ]
  },
  {
+  "phase": "sequence",
   "move": "arm",
   "target": "ready",
   "command": [
@@ -44,9 +82,30 @@
    1.3963,
    0.0
   ],
-  "error_code": 0
+  "error_code": 0,
+  "cube_m": [
+   0.26,
+   -0.0,
+   0.02
+  ]
  },
  {
+  "phase": "sequence",
+  "move": "gripper",
+  "command_per_finger_m": 0.024,
+  "measured_m": [
+   0.024,
+   0.024
+  ],
+  "error_code": 0,
+  "cube_m": [
+   0.26,
+   -0.0,
+   0.02
+  ]
+ },
+ {
+  "phase": "sequence",
   "move": "arm",
   "target": "pre_grasp",
   "command": [
@@ -63,168 +122,15 @@
    0.6682,
    0.0
   ],
-  "error_code": 0
- },
- {
-  "move": "arm",
-  "target": "transfer",
-  "command": [
-   1.5708,
-   1.095,
-   1.3463,
-   0.7003,
-   0.0
-  ],
-  "measured": [
-   1.5708,
-   1.095,
-   1.3463,
-   0.7003,
-   0.0
-  ],
-  "error_code": 0
- },
- {
-  "move": "arm",
-  "target": "showcase",
-  "command": [
-   -0.7854,
-   0.35,
-   0.7,
-   0.6,
-   0.9
-  ],
-  "measured": [
-   -0.7854,
-   0.35,
-   0.7,
-   0.6,
-   0.9
-  ],
-  "error_code": 0
- },
- {
-  "move": "arm",
-  "target": "ready",
-  "command": [
-   0.0,
-   0.3491,
-   1.0472,
-   1.3963,
-   0.0
-  ],
-  "measured": [
+  "error_code": 0,
+  "cube_m": [
+   0.26,
    -0.0,
-   0.3491,
-   1.0472,
-   1.3963,
-   0.0
-  ],
-  "error_code": 0
+   0.02
+  ]
  },
  {
-  "move": "gripper",
-  "command_per_finger_m": 0.024,
-  "measured_m": [
-   -0.0,
-   0.0
-  ],
-  "error_code": 0
- },
- {
-  "move": "gripper",
-  "command_per_finger_m": 0.0,
-  "measured_m": [
-   -0.0,
-   0.0
-  ],
-  "error_code": 0
- },
- {
-  "move": "gripper",
-  "command_per_finger_m": 0.024,
-  "measured_m": [
-   -0.0,
-   0.0
-  ],
-  "error_code": 0
- },
- {
-  "move": "gripper",
-  "command_per_finger_m": 0.0,
-  "measured_m": [
-   -0.0,
-   0.0
-  ],
-  "error_code": 0
- },
- {
-  "move": "arm",
-  "target": "home",
-  "command": [
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0
-  ],
-  "measured": [
-   -0.0,
-   0.0,
-   0.0,
-   0.0,
-   -0.0
-  ],
-  "error_code": 0
- },
- {
-  "move": "arm",
-  "target": "ready",
-  "command": [
-   0.0,
-   0.3491,
-   1.0472,
-   1.3963,
-   0.0
-  ],
-  "measured": [
-   0.0,
-   0.3491,
-   1.0472,
-   1.3963,
-   0.0
-  ],
-  "error_code": 0
- },
- {
-  "move": "gripper",
-  "command_per_finger_m": 0.024,
-  "measured_m": [
-   -0.0,
-   0.0
-  ],
-  "error_code": 0
- },
- {
-  "move": "arm",
-  "target": "pre_grasp",
-  "command": [
-   0.0,
-   1.1367,
-   1.3367,
-   0.6682,
-   0.0
-  ],
-  "measured": [
-   0.0,
-   1.1367,
-   1.3367,
-   0.6682,
-   0.0
-  ],
-  "error_code": 0
- },
- {
+  "phase": "sequence",
   "move": "arm",
   "target": "grasp",
   "command": [
@@ -235,24 +141,36 @@
    0.0
   ],
   "measured": [
-   0.0174,
-   1.3825,
+   0.0,
+   1.4983,
    1.123,
    0.5203,
-   0.8551
-  ],
-  "error_code": 0
- },
- {
-  "move": "gripper",
-  "command_per_finger_m": 0.0,
-  "measured_m": [
-   0.0,
    0.0
   ],
-  "error_code": 0
+  "error_code": 0,
+  "cube_m": [
+   0.26,
+   -0.0,
+   0.02
+  ]
  },
  {
+  "phase": "sequence",
+  "move": "gripper",
+  "command_per_finger_m": 0.017,
+  "measured_m": [
+   0.02,
+   0.02
+  ],
+  "error_code": 0,
+  "cube_m": [
+   0.26,
+   -0.0,
+   0.02
+  ]
+ },
+ {
+  "phase": "sequence",
   "move": "arm",
   "target": "lift",
   "command": [
@@ -264,14 +182,20 @@
   ],
   "measured": [
    0.0,
-   1.095,
+   1.0951,
    1.3463,
    0.7003,
-   -0.0
+   0.0
   ],
-  "error_code": 0
+  "error_code": 0,
+  "cube_m": [
+   0.26,
+   -0.0,
+   0.108
+  ]
  },
  {
+  "phase": "sequence",
   "move": "arm",
   "target": "transfer",
   "command": [
@@ -282,15 +206,21 @@
    0.0
   ],
   "measured": [
-   1.5708,
+   1.5706,
    1.095,
    1.3463,
    0.7003,
-   0.0
+   -0.0
   ],
-  "error_code": 0
+  "error_code": 0,
+  "cube_m": [
+   -0.0008,
+   0.2598,
+   0.1082
+  ]
  },
  {
+  "phase": "sequence",
   "move": "arm",
   "target": "place",
   "command": [
@@ -302,23 +232,35 @@
   ],
   "measured": [
    1.5708,
-   1.4882,
+   1.4881,
    1.1319,
    0.5215,
-   0.0
+   -0.0
   ],
-  "error_code": 0
+  "error_code": 0,
+  "cube_m": [
+   -0.0013,
+   0.2596,
+   0.0224
+  ]
  },
  {
+  "phase": "sequence",
   "move": "gripper",
   "command_per_finger_m": 0.024,
   "measured_m": [
-   -0.0,
-   0.0
+   0.024,
+   0.024
   ],
-  "error_code": 0
+  "error_code": 0,
+  "cube_m": [
+   -0.0007,
+   0.2594,
+   0.02
+  ]
  },
  {
+  "phase": "sequence",
   "move": "arm",
   "target": "retreat",
   "command": [
@@ -335,9 +277,15 @@
    0.7003,
    0.0
   ],
-  "error_code": 0
+  "error_code": 0,
+  "cube_m": [
+   -0.0007,
+   0.2594,
+   0.02
+  ]
  },
  {
+  "phase": "sequence",
   "move": "arm",
   "target": "home",
   "command": [
@@ -354,15 +302,26 @@
    0.0,
    -0.0
   ],
-  "error_code": 0
+  "error_code": 0,
+  "cube_m": [
+   -0.0007,
+   0.2594,
+   0.02
+  ]
  },
  {
+  "phase": "sequence",
   "move": "gripper",
   "command_per_finger_m": 0.0,
   "measured_m": [
    0.0,
    0.0
   ],
-  "error_code": 0
+  "error_code": 0,
+  "cube_m": [
+   -0.0007,
+   0.2594,
+   0.02
+  ]
  }
 ]

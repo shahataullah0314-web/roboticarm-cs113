@@ -31,6 +31,13 @@ arm_controller:
     constraints:
       stopped_velocity_tolerance: 0.05
       goal_time: 1.0
+      # a goal only reports success when every joint ends within 0.02 rad (1.1 deg) of its target;
+      # otherwise the action returns GOAL_TOLERANCE_VIOLATED (-5) instead of a false success
+      waist_joint: {trajectory: 0.0, goal: 0.02}
+      shoulder_joint: {trajectory: 0.0, goal: 0.02}
+      elbow_joint: {trajectory: 0.0, goal: 0.02}
+      wrist_pitch_joint: {trajectory: 0.0, goal: 0.02}
+      wrist_roll_joint: {trajectory: 0.0, goal: 0.02}
 
 gripper_controller:
   ros__parameters:
@@ -48,3 +55,8 @@ gripper_controller:
     constraints:
       stopped_velocity_tolerance: 0.05
       goal_time: 1.0
+      # each finger must end within 5 mm of its target (metres): a gripper that does not move is
+      # reported (-5), while an object may stop the pads up to 5 mm short. The demo closes to 17 mm
+      # on the 40 mm cube; the pads stop at 20 mm and the goal succeeds with the cube squeezed.
+      left_finger_joint: {trajectory: 0.0, goal: 0.005}
+      right_finger_joint: {trajectory: 0.0, goal: 0.005}

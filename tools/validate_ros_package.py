@@ -106,13 +106,23 @@ for mode, text in expanded.items():
         check("ros2_control hardware plugin (%s)" % mode, plugin == expected, str(plugin))
         check("ros2_control joints (%s)" % mode, len(rc_joints) == 7, str(rc_joints))
         urdf_limits = {j.get("name"): (float(j.find("limit").get("lower")), float(j.find("limit").get("upper"))) for j in movable}
+        # in the physics simulators the finger joint stops sit 1 mm beyond the commanded 0..25 mm travel
+        # (DART pins a position-controlled joint that rests on its own limit); everything else must match
+        overtravel = 0.001 if mode in ("gz", "classic") else 0.0
         mism = []
         for j in rc[0].findall("joint"):
             params = {p.get("name"): float(p.text) for p in j.find("command_interface").findall("param")}
             lo, hi = urdf_limits[j.get("name")]
-            if abs(params["min"] - lo) > 1e-4 or abs(params["max"] - hi) > 1e-4:
+            margin = overtravel if "finger" in j.get("name") else 0.0
+            if abs(params["min"] - margin - lo) > 1e-4 or abs(params["max"] + margin - hi) > 1e-4:
                 mism.append(j.get("name"))
-        check("ros2_control limits == URDF limits (%s)" % mode, not mism, str(mism))
+        check("ros2_control limits == URDF limits (%s%s)" % (mode, ", fingers 1 mm over-travel" if overtravel else ""),
+              not mism, str(mism))
+        finger_stops = {name: urdf_limits[name] for name in ("left_finger_joint", "right_finger_joint")}
+        expected_stops = (-overtravel, 0.025 + overtravel)
+        check("finger joint stops (%s)" % mode,
+              all(abs(lo - expected_stops[0]) < 1e-9 and abs(hi - expected_stops[1]) < 1e-9 for lo, hi in finger_stops.values()),
+              str(finger_stops))
     plugins = [p.get("filename") for g in root.findall("gazebo") for p in g.findall("plugin")]
     if mode == "gz":
         check("gz_ros2_control system plugin present", plugins == ["gz_ros2_control-system"], str(plugins))

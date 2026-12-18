@@ -19,6 +19,17 @@ export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST
 ros2 launch cs113_arm_description gazebo.launch.py rviz:=true
 ```
 
+When the controllers are active (about 15 s), run the pick-and-place demo in a second
+terminal (source the workspace there too):
+
+```bash
+ros2 run cs113_arm_description arm_demo.py --ros-args -p use_sim_time:=true
+```
+
+Add `gui:=false` to the launch command to run Gazebo without its window. On WSL2,
+if the robot never spawns or nodes cannot see each other, run
+`export FASTDDS_BUILTIN_TRANSPORTS=SHM` in every terminal.
+
 To use RViz2 with joint sliders instead of Gazebo, start a separate display-only
 session with `ros2 launch cs113_arm_description display.launch.py`. Do not start
 both joint publishers on the same ROS graph. The Gazebo world by itself contains
@@ -57,14 +68,36 @@ ros2 run ros_gz_sim create -world cs113_world -name cs113_arm -allow_renaming=fa
 
 ## Test status
 
-The model was inspected in Gazebo Sim 8.15 and RViz2 on ROS 2 Jazzy. Xacro
-expansion was checked for none, gz, mock and classic. Legacy and mock modes
-were not tested live. No physical hardware is required or validated.
+Tested on 18 Dec 2026 with ROS 2 Jazzy and Gazebo Sim 8.15 on Ubuntu 24.04 (WSL2):
 
-This is a visual revision. An earlier unloaded simulation test measured a zero
-opening when 50 mm was commanded. The gripper issue has not been fixed or retested
-by this update. The pick-and-place program is an example, not a validated grasp.
-The effort and speed inputs are nominal limits, not proof of real performance.
+* Gripper: four open/close cycles (0 ↔ 25 mm per finger) reached their targets on
+  both fingers with controller result 0.
+* Pick-and-place: `arm_demo.py` finished all 13 steps. The pads stopped on the
+  40 mm cube at 40.0 mm, the cube was lifted 88 mm and set down at
+  x = −0.001 m, y = 0.260 m (target 0, 0.260 m). The arm joints ended within
+  0.03° of their targets.
+* Launch files: `gazebo.launch.py` with and without the Gazebo window and with
+  RViz2; `display.launch.py` and `mock_control.launch.py` (demo exit code 0),
+  both also from a workspace path that contains a space.
+* Xacro expansion for none, mock, gz and classic. Gazebo Classic itself was not
+  run (it is not available on Jazzy).
+
+No physical hardware has been built or tested. The effort and speed inputs are
+nominal catalogue limits, not proof of real performance.
+
+### Gripper fix (simulation only)
+
+Earlier versions left both fingers at 0 mm in Gazebo while the controller
+reported success. The fingers rested exactly on their 0 mm joint limit, and
+Gazebo's DART engine keeps a position-controlled joint that sits on its limit
+pinned there. In the gz and classic modes the finger joint stops now sit 1 mm
+outside the commanded range (−1…26 mm). The controllers still command 0…25 mm,
+and the RViz2 and mock description keeps 0…25 mm.
+
+`config/controllers.yaml` now has goal tolerances (0.02 rad for the arm joints,
+5 mm per finger), so a joint that does not arrive makes the action fail with
+error −5 instead of reporting success. The demo closes to 17 mm per finger on the
+40 mm cube, checks the measured pad gap and stops with exit code 1 on any error.
 
 ## Asset provenance
 
@@ -85,6 +118,6 @@ Frames follow REP-103 (x forward, y left, z up); the zero pose is the arm straig
 | `elbow_joint` | revolute | upper_arm_link → forearm_link | z 0.1907 m (L2) | y | −10…90° | 3.0 N·m | 1.64 rad/s | StepperOnline 17HS19-1684S-PG19 |
 | `wrist_pitch_joint` | revolute | forearm_link → wrist_link | z 0.1404 m (L3) | y | −90…90° | 1.08 N·m | 7.48 rad/s | TowerPro MG996R @ 6 V |
 | `wrist_roll_joint` | revolute | wrist_link → gripper_base_link | z 0.048 m | z | −180…180° | 0.16 N·m | 31.4 rad/s | StepperOnline 17HS08-1004S pancake, direct |
-| `left_finger_joint` | prismatic | gripper_base_link → left_finger_link | 0 | +y | 0…25 mm | 53.9 N | 0.075 m/s | MG996R + Ø20 mm pinion (m1, z20) on two racks |
-| `right_finger_joint` | prismatic | gripper_base_link → right_finger_link | 0, yaw 180° | +y | 0…25 mm | 53.9 N | 0.075 m/s | (same servo) |
+| `left_finger_joint` | prismatic | gripper_base_link → left_finger_link | 0 | +y | 0…25 mm (Gazebo stops −1…26 mm) | 53.9 N | 0.075 m/s | MG996R + Ø20 mm pinion (m1, z20) on two racks |
+| `right_finger_joint` | prismatic | gripper_base_link → right_finger_link | 0, yaw 180° | +y | 0…25 mm (Gazebo stops −1…26 mm) | 53.9 N | 0.075 m/s | (same servo) |
 | `tool0_joint` | fixed | gripper_base_link → tool0 | z 0.052 m | – | – | – | – | – |

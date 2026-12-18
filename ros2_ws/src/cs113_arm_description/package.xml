@@ -32,7 +32,9 @@
   <exec_depend condition="$ROS_DISTRO == humble">gazebo_ros2_control</exec_depend>
 
   <exec_depend>rclpy</exec_depend>
+  <exec_depend>rcl_interfaces</exec_depend>
   <exec_depend>control_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
   <exec_depend>trajectory_msgs</exec_depend>
   <exec_depend>builtin_interfaces</exec_depend>
 

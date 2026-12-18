@@ -1,0 +1,6 @@
+$ ros2 topic echo /joint_states --once --no-daemon --field position
+A message was lost!!!
+	total count change:1
+	total count: 1---
+array('d', [-1.5358765179801339e-12, 3.046674697410714e-15, 3.046668406445201e-15, -1.4074044154491866e-13, 1.08930464474965e-15, -7.795191116310366e-12, -2.5530852171967737e-14])
+---

@@ -21,7 +21,8 @@ servos) and turned into a **ROS 2 Jazzy** description package that runs in **RVi
   textured meshes, ros2_control with `joint_state_broadcaster` and two `JointTrajectoryController`s, a Gazebo world
   and a Python pick-and-place demo.
 - **Verified**: forward kinematics from `tf2_echo` matches a hand calculation to the millimetre; 8,580 + 456 sampled
-  poses showed no link-to-link collision; all five arm joints reach commanded poses in Gazebo.
+  poses showed no link-to-link collision; all five arm joints reach commanded poses in Gazebo; the gripper opens and
+  closes on command and the pick-and-place demo lifts the 40 mm cube and sets it down 1 mm from its target.
 - **Documentation**: a beginner quick-start guide, a full technical guide with real terminal output, dimensioned drawings
   and over 1,000 screenshots.
 
@@ -40,12 +41,23 @@ ros2 launch cs113_arm_description gazebo.launch.py            # Gazebo + control
 ros2 run cs113_arm_description arm_demo.py --ros-args -p use_sim_time:=true   # pick-and-place demo
 ```
 
+Add `gui:=false` to run Gazebo without its window. The demo reports every step, stops with exit code 1 when a goal
+fails, and confirms the grasp from the measured finger positions (`cube grasped: pads stopped at 40.0 mm`).
+
 Move the arm from a second terminal (five angles in radians: waist, shoulder, elbow, wrist pitch, wrist roll):
 
 ```bash
 ros2 action send_goal /arm_controller/follow_joint_trajectory control_msgs/action/FollowJointTrajectory "{
   trajectory: {joint_names: [waist_joint, shoulder_joint, elbow_joint, wrist_pitch_joint, wrist_roll_joint],
   points: [{positions: [0.00, 0.35, 1.05, 1.40, 0.00], time_from_start: {sec: 3}}]}}"
+```
+
+Open the gripper (`0.0` closes it):
+
+```bash
+ros2 action send_goal /gripper_controller/follow_joint_trajectory control_msgs/action/FollowJointTrajectory "{
+  trajectory: {joint_names: [left_finger_joint, right_finger_joint],
+  points: [{positions: [0.024, 0.024], time_from_start: {sec: 2}}]}}"
 ```
 
 > **Windows / WSL2 users:** if the robot never spawns in Gazebo or nodes cannot see each other, run
@@ -56,9 +68,10 @@ ros2 action send_goal /arm_controller/follow_joint_trajectory control_msgs/actio
 
 | Document | What it covers |
 |---|---|
-| [`docs/CS113_ROS2_Quick_Start_Guide.pdf`](docs/CS113_ROS2_Quick_Start_Guide.pdf) | 10 pages for ROS 2 beginners: setup, RViz2, Gazebo, ready-made pose commands, demo, troubleshooting |
-| [`docs/CS113_ROS2_Technical_Guide.pdf`](docs/CS113_ROS2_Technical_Guide.pdf) | 48 pages: architecture, kinematics, units and scales, dimensioned drawings, every file and command with real output |
-| [`docs/CS113_Robotic_Arm_Complete_Report.pdf`](docs/CS113_Robotic_Arm_Complete_Report.pdf) | 72-page illustrated report: design review, parts, actuators, Gazebo/RViz2 galleries, code |
+| [`docs/CS113_ROS2_Quick_Start_Guide.pdf`](docs/CS113_ROS2_Quick_Start_Guide.pdf) | 11 pages for ROS 2 beginners: setup, RViz2, Gazebo, ready-made pose commands, gripper, demo, troubleshooting |
+| [`docs/CS113_ROS2_Technical_Guide.pdf`](docs/CS113_ROS2_Technical_Guide.pdf) | 50 pages: architecture, kinematics, units and scales, dimensioned drawings, every file and command with real output |
+| [`docs/CS113_Robotic_Arm_Complete_Report.pdf`](docs/CS113_Robotic_Arm_Complete_Report.pdf) | 74-page illustrated report: design review, parts, actuators, Gazebo/RViz2 galleries, gripper test, code |
+| [`docs/GRIPPER_FIX_VERIFICATION.md`](docs/GRIPPER_FIX_VERIFICATION.md) | Why the fingers did not move in Gazebo, the fix, and the measured before/after tests |
 | [`docs/DESIGN_REVIEW.md`](docs/DESIGN_REVIEW.md) | Problems in the original design, fixes, actuator torque/speed, stability, motion verification |
 | [`ros2_ws/src/cs113_arm_description/README.md`](ros2_ws/src/cs113_arm_description/README.md) | Package details, joint reference, asset provenance |
 
@@ -71,7 +84,7 @@ ros2 action send_goal /arm_controller/follow_joint_trajectory control_msgs/actio
 | elbow | revolute, y | -10 .. 90 deg | 17HS19-1684S-PG19 | 3.0 N·m | 1.64 rad/s |
 | wrist pitch | revolute, y | -90 .. 90 deg | TowerPro MG996R | 1.08 N·m | 7.48 rad/s |
 | wrist roll | revolute, z | -180 .. 180 deg | 17HS08-1004S pancake | 0.16 N·m | 31.4 rad/s |
-| fingers (2) | prismatic, y | 0 .. 25 mm each | MG996R + rack and pinion | 53.9 N | 0.075 m/s |
+| fingers (2) | prismatic, y | 0 .. 25 mm each (Gazebo stops -1 .. 26 mm) | MG996R + rack and pinion | 53.9 N | 0.075 m/s |
 
 Link lengths L1 / L2 / L3 = 160 / 190.7 / 140.4 mm, tool 100 mm, reach 431 mm from the shoulder axis,
 tool height 671 mm at the zero pose, total mass 5.27 kg, recommended payload up to 0.2 kg.
@@ -87,16 +100,21 @@ cad/
   _superseded/           earlier placeholder actuator parts (kept for history)
 ros2_ws/src/cs113_arm_description/   ROS 2 package (URDF/Xacro, meshes, launch, config, worlds, rviz, demo)
 docs/                    PDF guides, design review, images, portfolio case study
-tools/                   package validation, collision sweep, screenshot/guide pipeline
+tools/                   package validation, collision sweep, Gazebo gripper test, screenshot/guide pipeline
 media/                   1,000+ PNG renders and screenshots (CAD views, Gazebo, RViz2, code, dimensioned drawings)
 ```
 
 ## Status and known issues
 
-- Tested on Ubuntu 24.04 (WSL2) with ROS 2 Jazzy and Gazebo Sim 8.15. Gazebo Classic and mock-hardware modes were
-  checked by Xacro expansion only.
-- **Gripper:** in Gazebo the finger joints stay at 0 mm although the gripper controller reports success, so the
-  pick-and-place demo does not actually lift the cube yet. Likely causes are described in the technical guide.
+- Tested on Ubuntu 24.04 (WSL2) with ROS 2 Jazzy and Gazebo Sim 8.15: RViz2 display, Gazebo with and without its
+  window, mock hardware and the pick-and-place demo. Gazebo Classic (not available on Jazzy) was checked by Xacro
+  expansion only.
+- **Gripper, fixed 18 Dec 2026:** earlier versions left the fingers at 0 mm in Gazebo while the controller reported
+  success. The fingers rested on their 0 mm joint limit, which Gazebo's DART engine holds. The finger joints now
+  have 1 mm of simulated over-travel, and every joint has a goal tolerance. See
+  [`docs/GRIPPER_FIX_VERIFICATION.md`](docs/GRIPPER_FIX_VERIFICATION.md) for the measurements, and run
+  `tools/gazebo_gripper_test.py` to repeat them.
+- RViz2 and mock hardware also work from a workspace path containing spaces; for Gazebo use a path without spaces.
 - This is a design concept checked for geometry, kinematics, interference, torque and stability. No physical
   hardware has been built or tested; effort and speed limits are nominal catalogue values.
 

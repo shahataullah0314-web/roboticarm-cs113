@@ -3,6 +3,7 @@
     ros2 launch cs113_arm_description gazebo_classic.launch.py
 """
 import os
+import shlex
 
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
@@ -25,8 +26,9 @@ def generate_launch_description():
     world = LaunchConfiguration("world")
     use_rviz = LaunchConfiguration("rviz")
 
+    # quoted, so a workspace path with spaces still works
     robot_description = ParameterValue(
-        Command([FindExecutable(name="xacro"), " ", xacro_file, " sim_mode:=classic"]), value_type=str)
+        Command([FindExecutable(name="xacro"), " ", shlex.quote(xacro_file), " sim_mode:=classic"]), value_type=str)
 
     gazebo = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(

@@ -3,23 +3,27 @@
     ros2 launch cs113_arm_description display.launch.py            # with slider GUI
     ros2 launch cs113_arm_description display.launch.py gui:=false
 """
+import os
+import shlex
+
+from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
 from launch.actions import DeclareLaunchArgument
 from launch.conditions import IfCondition, UnlessCondition
-from launch.substitutions import Command, FindExecutable, LaunchConfiguration, PathJoinSubstitution
+from launch.substitutions import Command, FindExecutable, LaunchConfiguration
 from launch_ros.actions import Node
 from launch_ros.parameter_descriptions import ParameterValue
-from launch_ros.substitutions import FindPackageShare
 
 
 def generate_launch_description():
-    share = FindPackageShare("cs113_arm_description")
-    xacro_file = PathJoinSubstitution([share, "urdf", "cs113_arm.urdf.xacro"])
-    rviz_config = PathJoinSubstitution([share, "rviz", "cs113_arm.rviz"])
+    share = get_package_share_directory("cs113_arm_description")
+    xacro_file = os.path.join(share, "urdf", "cs113_arm.urdf.xacro")
+    rviz_config = os.path.join(share, "rviz", "cs113_arm.rviz")
     gui = LaunchConfiguration("gui")
 
+    # quoted, so a workspace path with spaces still works
     robot_description = ParameterValue(
-        Command([FindExecutable(name="xacro"), " ", xacro_file, " sim_mode:=none"]), value_type=str)
+        Command([FindExecutable(name="xacro"), " ", shlex.quote(xacro_file), " sim_mode:=none"]), value_type=str)
 
     return LaunchDescription([
         DeclareLaunchArgument("gui", default_value="true", description="Show the joint slider GUI"),

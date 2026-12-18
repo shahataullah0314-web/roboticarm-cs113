@@ -1,0 +1,174 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>CS-113 ROS 2 quick start</title><style>
+@page { size: A4; margin: 13mm 13mm 14mm 13mm;
+  @bottom-left { content: "CS-113 Robotic Arm - ROS 2 quick start"; font: 8pt "Segoe UI"; color: #8a949e; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 8pt "Segoe UI"; color: #8a949e; } }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.4pt; line-height: 1.45; color: #1b2a3a; }
+h1 { font-size: 24pt; margin: 0 0 1mm 0; }
+.subtitle { font-size: 12pt; color: #5b6770; margin-bottom: 4mm; }
+.bar { height: 4px; background: linear-gradient(90deg, #2e9e4f 0 70%, #c0392b 70% 100%); margin: 2mm 0 4mm 0; }
+h2 { font-size: 15pt; margin: 5mm 0 2mm 0; padding: 1.5mm 3mm; background: #1b2a3a; color: #fff; border-radius: 4px; break-after: avoid; }
+h2 .step { color: #a6e22e; margin-right: 2mm; }
+h3 { font-size: 11.5pt; margin: 3.5mm 0 1.2mm 0; color: #2e9e4f; break-after: avoid; }
+p { margin: 0 0 2mm 0; }
+ul, ol { margin: 0 0 2mm 0; padding-left: 6mm; }
+li { margin-bottom: 0.8mm; }
+code { font-family: "Cascadia Mono", Consolas, monospace; font-size: 9pt; background: #eef1f4; padding: 0 2px; border-radius: 2px; }
+.cmd { background: #1e1f1c; border-radius: 5px; margin: 1.5mm 0 2.5mm 0; break-inside: avoid; }
+.cmd .label { font-size: 7.6pt; color: #a6e22e; padding: 1mm 3mm 0 3mm; font-weight: 700; letter-spacing: 0.3px; }
+.cmd pre { margin: 0; padding: 1.2mm 3mm 2.4mm 3mm; color: #ffffff; font-family: "Cascadia Mono", Consolas, monospace; font-size: 7.5pt; line-height: 1.4; white-space: pre; }
+.out { background: #f3f5f7; border: 1px dashed #b9c3cc; border-radius: 5px; margin: 1mm 0 3mm 0; break-inside: avoid; }
+.out .label { font-size: 7.6pt; color: #5b6770; padding: 1mm 3mm 0 3mm; font-weight: 700; }
+.out pre { margin: 0; padding: 1mm 3mm 2mm 3mm; color: #2c3a46; font-family: "Cascadia Mono", Consolas, monospace; font-size: 7.4pt; line-height: 1.35; white-space: pre-wrap; }
+table { border-collapse: collapse; width: 100%; margin: 1.5mm 0 3mm 0; font-size: 9.2pt; break-inside: avoid; }
+th { background: #2e9e4f; color: #fff; text-align: left; padding: 1.3mm 2mm; }
+td { padding: 1.2mm 2mm; border-bottom: 1px solid #e3e8ec; vertical-align: top; }
+tr:nth-child(even) td { background: #f4f7fa; }
+.tip { background: #eef6f0; border-left: 4px solid #2e9e4f; padding: 2mm 3mm; border-radius: 4px; margin: 2mm 0 3mm 0; font-size: 9.6pt; break-inside: avoid; }
+.warn { background: #fdf0ee; border-left: 4px solid #c0392b; padding: 2mm 3mm; border-radius: 4px; margin: 2mm 0 3mm 0; font-size: 9.6pt; break-inside: avoid; }
+figure { margin: 1.5mm 0 3mm 0; text-align: center; break-inside: avoid; }
+figure img { width: 100%; border: 1px solid #dde3e8; border-radius: 4px; }
+figcaption { font-size: 8.5pt; color: #5b6770; margin-top: 1mm; }
+.row { display: flex; gap: 3mm; break-inside: avoid; }
+.row > figure { flex: 1; }
+.pose { display: flex; gap: 4mm; align-items: center; break-inside: avoid; margin-bottom: 1mm; }
+.pose img { width: 44mm; border: 1px solid #dde3e8; border-radius: 4px; }
+.pose .body { flex: 1; min-width: 0; }
+.pose h3 { margin-top: 0; }
+.newpage { break-before: page; }
+.card td:first-child { width: 36%; font-weight: 600; }
+
+.posewrap { break-inside: avoid; margin-bottom: 2mm; }
+.pose img { width: 38mm; }
+</style></head><body><h1>CS-113 Robotic Arm</h1><div class="subtitle">Quick start with ROS 2 &mdash; copy, paste and watch the arm move. Written for beginners.</div><div class="bar"></div>
+<div class="row"><div style="flex:1.25"><h3>What you will do</h3><ol><li>Set up the robot workspace once (5 minutes).</li><li>Look at the robot in RViz2 and move every joint with sliders.</li><li>Start the physics simulation in Gazebo.</li><li>Move the arm to ready-made poses with one command each.</li><li>Open and close the gripper, let the robot pick up the cube and check what it is doing.</li></ol><h3>What you need</h3><p>This PC already has everything: <b>Ubuntu 24.04</b> (inside Windows), <b>ROS 2 Jazzy</b>, <b>Gazebo Harmonic</b> and <b>RViz2</b>. Every command in this guide was tested on it on 18 December 2026.</p></div><figure style="flex:1"><img src="file:///C:/Users/Ataulah%20Shah/Downloads/CS113_Screenshots/02_Gazebo_Harmonic/01_Gallery_5_Poses_x_12_Views/CS113_Gazebo_02_ready_view01.png"><figcaption>The arm in the Gazebo simulator</figcaption></figure></div>
+<h3>Terminal basics (read this first)</h3><table><tr><th>To do this</th><th>Do this</th></tr><tr><td>Open a terminal</td><td>Windows Start menu &rarr; type <b>Ubuntu</b> &rarr; open <b>Ubuntu 24.04</b>. A black window with a line like <code>ataulah_shah@Ataullah:~$</code> appears. That line is the <i>prompt</i>; you type commands after it.</td></tr><tr><td>Open a second terminal</td><td>Open <b>Ubuntu 24.04</b> from the Start menu again. This guide calls them <b>Terminal 1</b> and <b>Terminal 2</b>.</td></tr><tr><td>Paste a command</td><td>Copy the text from a dark box in this PDF, then <b>right-click</b> in the terminal (or press <b>Ctrl+Shift+V</b>) and press <b>Enter</b>. Always copy the <b>whole</b> box.</td></tr><tr><td>Stop a running program</td><td>Click its terminal and press <b>Ctrl+C</b>.</td></tr></table>
+<h3>ROS 2 in one minute</h3><table><tr><th>Word</th><th>Meaning</th></tr><tr><td>Node</td><td>One running program, for example the arm controller or RViz2.</td></tr><tr><td>Topic</td><td>A live stream of data. <code>/joint_states</code> carries the current angle of every joint, about 90 times a second.</td></tr><tr><td>Action</td><td>A request that takes time and reports when it is done: &ldquo;move the arm to these angles in 3 seconds&rdquo;.</td></tr><tr><td>Launch file</td><td>Starts many nodes with one command (<code>ros2 launch ...</code>).</td></tr><tr><td>Workspace</td><td>The folder that holds the robot package: <code>~/cs113_ws</code> (<code>~</code> means your Linux home folder).</td></tr><tr><td>Radians</td><td>ROS measures angles in radians: <b>degrees &times; 0.01745</b>. 90&deg; = 1.57, 45&deg; = 0.79, 30&deg; = 0.52.</td></tr></table>
+<figure><img src="simple.svg" style="border:none"><figcaption>How a command from you reaches the robot and the screen</figcaption></figure>
+<h2 class="newpage"><span class="step">STEP 1</span>One-time setup</h2>
+<p>Do this only once. It copies the robot package into a folder without spaces in its name (ROS tools do not like spaces) and builds it.</p>
+<h3>1a. Copy the robot package</h3><div class="cmd"><div class="label">COPY AND RUN</div><pre>mkdir -p ~/cs113_ws/src
+cd &quot;/mnt/c/Users/Ataulah Shah/Downloads/vieopro/Untitled project/ros2_ws/src&quot;
+cp -r cs113_arm_description ~/cs113_ws/src/</pre></div>
+<h3>1b. Build it</h3><div class="cmd"><div class="label">COPY AND RUN</div><pre>cd ~/cs113_ws
+colcon build --symlink-install</pre></div><div class="out"><div class="label">YOU SHOULD SEE</div><pre>Starting &gt;&gt;&gt; cs113_arm_description
+Finished &lt;&lt;&lt; cs113_arm_description [11.4s]
+
+Summary: 1 package finished [11.9s]</pre></div>
+<h3>1c. Make every new terminal ready automatically</h3><p>These lines add two settings to <code>~/.bashrc</code>, a file Ubuntu runs each time a terminal opens. The first tells ROS where the robot package is. The second is needed on this PC so the ROS programs can talk to each other inside Windows' Ubuntu.</p><div class="cmd"><div class="label">COPY AND RUN</div><pre>echo &#x27;source ~/cs113_ws/install/setup.bash&#x27; &gt;&gt; ~/.bashrc
+echo &#x27;export FASTDDS_BUILTIN_TRANSPORTS=SHM&#x27; &gt;&gt; ~/.bashrc
+source ~/.bashrc</pre></div>
+<h3>1d. Check it worked</h3><div class="cmd"><div class="label">COPY AND RUN</div><pre>ros2 pkg prefix cs113_arm_description</pre></div><div class="out"><div class="label">YOU SHOULD SEE</div><pre>/home/ataulah_shah/cs113_ws/install/cs113_arm_description</pre></div>
+<div class="tip"><b>Done.</b> From now on, every new terminal is ready for the robot. If you change files in the package later, run <code>cd ~/cs113_ws &amp;&amp; colcon build --symlink-install</code> again.</div>
+<h2><span class="step">STEP 2</span>Look at the robot and move it with sliders</h2>
+<p>This shows the robot model without physics. A window with one slider per joint lets you move it by hand.</p><div class="cmd"><div class="label">TERMINAL 1</div><pre>ros2 launch cs113_arm_description display.launch.py</pre></div>
+<p>After about 10 seconds two windows open: <b>RViz2</b> (the 3D view) and <b>Joint State Publisher</b> (the sliders). Drag a slider and watch the joint move. <b>Center</b> puts every joint back to 0; <b>Randomize</b> picks random angles. Hold the right mouse button in RViz2 to zoom and the left button to rotate the view.</p>
+<figure style="width:86%; margin-left:auto; margin-right:auto"><img src="file:///C:/Users/Ataulah%20Shah/Downloads/CS113_Screenshots/03_RViz2/CS113_RViz2_display_launch_with_joint_sliders.png"><figcaption>RViz2 (left) and the joint sliders (right)</figcaption></figure>
+<div class="tip">When you are finished, click Terminal 1 and press <b>Ctrl+C</b>. Both windows close.</div>
+<h2 class="newpage"><span class="step">STEP 3</span>Start the simulation</h2>
+<p>Gazebo simulates the arm with real physics, motors and gravity. RViz2 opens too and shows the same robot.</p><div class="cmd"><div class="label">TERMINAL 1</div><pre>ros2 launch cs113_arm_description gazebo.launch.py</pre></div>
+<p>Wait until Terminal 1 prints this line (about 15&ndash;30 seconds). Then the robot is ready to move. <b>Leave Terminal 1 running</b> the whole time.</p><div class="out"><div class="label">WAIT FOR THIS LINE</div><pre>[spawner-7] [INFO] [...] [spawner_arm_controller]: Configured and activated arm_controller</pre></div>
+<div class="row"><figure style="width:100%"><img src="file:///C:/Users/Ataulah%20Shah/Downloads/CS113_Screenshots/02_Gazebo_Harmonic/01_Gallery_5_Poses_x_12_Views/CS113_Gazebo_02_ready_view01.png"><figcaption>Gazebo: the simulated robot, floor and a green cube</figcaption></figure><figure style="width:100%"><img src="file:///C:/Users/Ataulah%20Shah/Downloads/CS113_Screenshots/03_RViz2/01_Gallery_5_Poses_x_12_Views/CS113_RViz2_02_ready_view01.png"><figcaption>RViz2: the same robot, updated live</figcaption></figure></div>
+<div class="tip"><b>Gazebo controls:</b> left mouse button drag = move the view, right button drag or the scroll wheel = zoom, middle button = rotate. The orange play button at the bottom left must show <i>pause</i> (two bars), which means the simulation is running.</div>
+<h2 class="newpage"><span class="step">STEP 4</span>Move the arm</h2>
+<p>Open <b>Terminal 2</b> and paste <b>one</b> of the commands below. The arm moves there in 3 seconds, in Gazebo and RViz2 at the same time. Each command lists five angles in radians in this order: <b>waist, shoulder, elbow, wrist pitch, wrist roll</b>.</p>
+<div class="out"><div class="label">AFTER EACH COMMAND YOU SHOULD SEE (last lines)</div><pre>Goal accepted with ID: 2a3ed663a9594f3289ed18e222273536
+
+Result:
+    error_code: 0
+error_string: Goal successfully reached!
+
+Goal finished with status: SUCCEEDED</pre></div>
+<div class="posewrap"><div class="pose"><img src="assets/pose_home.jpg"><div class="body"><h3>Home &mdash; Straight up (all joints 0)</h3><p style="margin:0; font-size:9pt; color:#5b6770">Angles (waist / shoulder / elbow / wrist pitch / wrist roll): 0&deg; / 0&deg; / 0&deg; / 0&deg; / 0&deg;</p></div></div><div class="cmd"><div class="label">TERMINAL 2</div><pre>ros2 action send_goal /arm_controller/follow_joint_trajectory control_msgs/action/FollowJointTrajectory &quot;{
+  trajectory: {joint_names: [waist_joint, shoulder_joint, elbow_joint, wrist_pitch_joint, wrist_roll_joint],
+  points: [{positions: [0.00, 0.00, 0.00, 0.00, 0.00], time_from_start: {sec: 3}}]}}&quot;</pre></div></div>
+<div class="posewrap"><div class="pose"><img src="assets/pose_ready.jpg"><div class="body"><h3>Ready &mdash; Ready position, gripper pointing down</h3><p style="margin:0; font-size:9pt; color:#5b6770">Angles (waist / shoulder / elbow / wrist pitch / wrist roll): 0&deg; / 20&deg; / 60&deg; / 80&deg; / 0&deg;</p></div></div><div class="cmd"><div class="label">TERMINAL 2</div><pre>ros2 action send_goal /arm_controller/follow_joint_trajectory control_msgs/action/FollowJointTrajectory &quot;{
+  trajectory: {joint_names: [waist_joint, shoulder_joint, elbow_joint, wrist_pitch_joint, wrist_roll_joint],
+  points: [{positions: [0.00, 0.35, 1.05, 1.40, 0.00], time_from_start: {sec: 3}}]}}&quot;</pre></div></div>
+<div class="posewrap"><div class="pose"><img src="assets/pose_reach.jpg"><div class="body"><h3>Reach forward &mdash; Reach forward towards the green cube</h3><p style="margin:0; font-size:9pt; color:#5b6770">Angles (waist / shoulder / elbow / wrist pitch / wrist roll): 0&deg; / 65&deg; / 77&deg; / 38&deg; / 0&deg;</p></div></div><div class="cmd"><div class="label">TERMINAL 2</div><pre>ros2 action send_goal /arm_controller/follow_joint_trajectory control_msgs/action/FollowJointTrajectory &quot;{
+  trajectory: {joint_names: [waist_joint, shoulder_joint, elbow_joint, wrist_pitch_joint, wrist_roll_joint],
+  points: [{positions: [0.00, 1.14, 1.34, 0.67, 0.00], time_from_start: {sec: 3}}]}}&quot;</pre></div></div>
+<div class="posewrap"><div class="pose"><img src="assets/pose_left.jpg"><div class="body"><h3>Turn left &mdash; Turn left 90 degrees and hold the arm out</h3><p style="margin:0; font-size:9pt; color:#5b6770">Angles (waist / shoulder / elbow / wrist pitch / wrist roll): 90&deg; / 63&deg; / 77&deg; / 40&deg; / 0&deg;</p></div></div><div class="cmd"><div class="label">TERMINAL 2</div><pre>ros2 action send_goal /arm_controller/follow_joint_trajectory control_msgs/action/FollowJointTrajectory &quot;{
+  trajectory: {joint_names: [waist_joint, shoulder_joint, elbow_joint, wrist_pitch_joint, wrist_roll_joint],
+  points: [{positions: [1.57, 1.10, 1.35, 0.70, 0.00], time_from_start: {sec: 3}}]}}&quot;</pre></div></div>
+<div class="posewrap"><div class="pose"><div class="body"><h3>Diagonal with wrist roll &mdash; Turned 34 degrees left, wrist rolled</h3><p style="margin:0; font-size:9pt; color:#5b6770">Angles (waist / shoulder / elbow / wrist pitch / wrist roll): 34&deg; / 29&deg; / 52&deg; / 34&deg; / 46&deg;</p></div></div><div class="cmd"><div class="label">TERMINAL 2</div><pre>ros2 action send_goal /arm_controller/follow_joint_trajectory control_msgs/action/FollowJointTrajectory &quot;{
+  trajectory: {joint_names: [waist_joint, shoulder_joint, elbow_joint, wrist_pitch_joint, wrist_roll_joint],
+  points: [{positions: [0.60, 0.50, 0.90, 0.60, 0.80], time_from_start: {sec: 3}}]}}&quot;</pre></div></div>
+<h3>Make your own pose</h3><p>Copy any pose command and change only the five numbers after <code>positions:</code>. Stay inside these limits (a value outside a limit simply stops at the limit):</p><table><tr><th>Joint (order in the command)</th><th>Allowed range</th><th>In radians</th><th>What it does</th></tr><tr><td>1. waist</td><td>-180&deg; to 180&deg;</td><td>-3.14 to 3.14</td><td>turns the whole arm left (+) or right (-)</td></tr><tr><td>2. shoulder</td><td>-30&deg; to 110&deg;</td><td>-0.52 to 1.92</td><td>tilts the upper arm forward (+)</td></tr><tr><td>3. elbow</td><td>-10&deg; to 90&deg;</td><td>-0.17 to 1.57</td><td>bends the forearm forward (+)</td></tr><tr><td>4. wrist pitch</td><td>-90&deg; to 90&deg;</td><td>-1.57 to 1.57</td><td>tilts the gripper</td></tr><tr><td>5. wrist roll</td><td>-180&deg; to 180&deg;</td><td>-3.14 to 3.14</td><td>rotates the gripper</td></tr></table>
+<div class="warn"><b>Careful:</b> large shoulder and elbow angles together can push the hand into the table or the robot base. Start from the <i>Ready</i> pose and change one number at a time by small steps. To move more slowly, change <code>sec: 3</code> to <code>sec: 6</code>.</div>
+<h2 class="newpage"><span class="step">STEP 5</span>Use the gripper and pick up the cube</h2>
+<h3>Open and close the gripper</h3>
+<p>Each finger moves 0 to 0.025 m. <b>0.024</b> opens the gripper to 48 mm, <b>0.0</b> closes it.</p>
+<div class="cmd"><div class="label">TERMINAL 2</div><pre>ros2 action send_goal /gripper_controller/follow_joint_trajectory control_msgs/action/FollowJointTrajectory &quot;{
+  trajectory: {joint_names: [left_finger_joint, right_finger_joint],
+  points: [{positions: [0.024, 0.024], time_from_start: {sec: 2}}]}}&quot;</pre></div>
+<div class="cmd"><div class="label">TERMINAL 2</div><pre>ros2 action send_goal /gripper_controller/follow_joint_trajectory control_msgs/action/FollowJointTrajectory &quot;{
+  trajectory: {joint_names: [left_finger_joint, right_finger_joint],
+  points: [{positions: [0.0, 0.0], time_from_start: {sec: 2}}]}}&quot;</pre></div>
+<div class="out"><div class="label">YOU SHOULD SEE</div><pre>Goal accepted with ID: ...
+
+Result:
+    error_code: 0
+error_string: Goal successfully reached!
+
+Goal finished with status: SUCCEEDED</pre></div>
+<h3>Pick up the cube</h3>
+<p>The demo moves through 13 steps: home, ready, open gripper, reach down to the cube, close on the cube, lift, turn left, put it down, open, retreat and home. Watch Gazebo: the fingers grip the green cube and the arm carries it to the left.</p>
+<div class="cmd"><div class="label">TERMINAL 2</div><pre>ros2 run cs113_arm_description arm_demo.py --ros-args -p use_sim_time:=true</pre></div>
+<div class="out"><div class="label">YOU SHOULD SEE</div><pre>[INFO] [...] [cs113_arm_demo]: waiting for arm_controller ...
+[INFO] [...] [cs113_arm_demo]: [1/13] arm -&gt; home
+[INFO] [...] [cs113_arm_demo]: [2/13] arm -&gt; ready
+[INFO] [...] [cs113_arm_demo]: [3/13] gripper -&gt; 48 mm opening
+   ...
+[INFO] [...] [cs113_arm_demo]: [6/13] gripper -&gt; grasp (closing to 34 mm)
+[INFO] [...] [cs113_arm_demo]: cube grasped: pads stopped at 40.0 mm
+   ...
+[INFO] [...] [cs113_arm_demo]: demo finished: all 13 steps succeeded</pre></div>
+<figure style="width:62%; margin-left:auto; margin-right:auto"><img src="assets/grasp.jpg"><figcaption>Step 7 of the demo: the cube held between the fingers and lifted</figcaption></figure>
+<div class="tip"><b>Running the demo again?</b> The cube now sits on the left, so the gripper would close on air and the demo stops with <i>nothing grasped</i>. Put the cube back first (or restart step 3):</div>
+<div class="cmd"><div class="label">TERMINAL 2</div><pre>gz service -s /world/cs113_world/set_pose --reqtype gz.msgs.Pose --reptype gz.msgs.Boolean --req '
+name: &quot;target_cube&quot;, position: {x: 0.26, y: 0.0, z: 0.02}, orientation: {w: 1.0}' --timeout 5000</pre></div>
+<h2><span class="step">STEP 6</span>See what the robot is doing</h2>
+<h3>Which programs are running?</h3><div class="cmd"><div class="label">TERMINAL 2</div><pre>ros2 node list --no-daemon</pre></div><div class="out"><div class="label">YOU SHOULD SEE</div><pre>/arm_controller
+/controller_manager
+/gripper_controller
+/gz_ros_control
+/joint_state_broadcaster
+/robot_state_publisher
+/ros_gz_bridge
+/rviz
+/transform_listener_impl_63253962f530</pre></div>
+<p>Each name is one ROS 2 node. <code>/arm_controller</code> moves the arm, <code>/gripper_controller</code> the fingers, <code>/joint_state_broadcaster</code> reports the angles and <code>/rviz</code> is the 3D view.</p>
+<h3>What are the joint angles right now?</h3><div class="cmd"><div class="label">TERMINAL 2</div><pre>ros2 topic echo /joint_states --once --no-daemon</pre></div><div class="out"><div class="label">YOU SHOULD SEE</div><pre>header:
+  stamp:
+    sec: 44
+    nanosec: 936000000
+  frame_id: base_link
+name:
+- elbow_joint
+- left_finger_joint
+- right_finger_joint
+- shoulder_joint
+- waist_joint
+- wrist_pitch_joint
+- wrist_roll_joint
+position:
+- 0.9000000000314268
+- -7.136327509947677e-15
+- 4.245815210374065e-11
+- 0.5000000000057077
+- 0.6000000000000126
+- 0.6000000000591177
+- 0.8000000000127326
+...</pre></div>
+<p>The <code>name</code> list and the <code>position</code> list are in the same order, so the first position belongs to the first name (here <code>elbow_joint</code> = 0.90 rad). Numbers like <code>-7.1e-15</code> mean zero. A first line <code>A message was lost!!!</code> is harmless.</p>
+<h3>Where is the gripper in space?</h3><div class="cmd"><div class="label">TERMINAL 2</div><pre>ros2 run tf2_ros tf2_echo world tool0</pre></div><div class="out"><div class="label">YOU SHOULD SEE</div><pre>At time 46.660000000
+- Translation: [0.265, 0.181, 0.390]
+- Rotation: in Quaternion (xyzw) [0.084, 0.837, 0.348, 0.413]
+...</pre></div>
+<p><b>Translation</b> is the position of the gripper tip in metres: 0.265 m forward, 0.181 m to the left and 0.390 m above the floor. It updates every second; press <b>Ctrl+C</b> to stop. A first message saying a frame <i>does not exist</i> just means it is still starting.</p>
+<h2 class="newpage"><span class="step">STEP 7</span>Stop everything</h2>
+<p>Click <b>Terminal 1</b> and press <b>Ctrl+C</b>. Wait a few seconds until Gazebo and RViz2 close. If a window stays open, run this in any terminal:</p><div class="cmd"><div class="label">COPY AND RUN</div><pre>pkill -f &quot;gz sim&quot;; pkill -f rviz2</pre></div>
+<h2>If something goes wrong</h2><table><tr><th>What you see</th><th>What to do</th></tr><tr><td><code>Package 'cs113_arm_description' not found</code></td><td>The terminal does not know the workspace. Run <code>source ~/cs113_ws/install/setup.bash</code>, or repeat step 1c.</td></tr><tr><td>The robot never appears in Gazebo and Terminal 1 keeps printing <code>Waiting messages on topic [robot_description]</code></td><td>The setting from step 1c is missing. Press Ctrl+C, run <code>source ~/.bashrc</code> and start step 3 again.</td></tr><tr><td>A move command stays at <code>Waiting for an action server to become available...</code></td><td>The simulation is not ready yet. Wait for <code>Configured and activated arm_controller</code> in Terminal 1.</td></tr><tr><td><code>ros2 node list</code> (without <code>--no-daemon</code>) never finishes</td><td>Press Ctrl+C and add <code>--no-daemon</code>, as in this guide.</td></tr><tr><td>The Gazebo window is black or empty</td><td>Stop with Ctrl+C and start it with software graphics: <code>LIBGL_ALWAYS_SOFTWARE=1 ros2 launch cs113_arm_description gazebo.launch.py</code> (slower, but reliable).</td></tr><tr><td>The arm stops before the angle you asked for</td><td>The number is outside that joint's limit (see the table in step 4).</td></tr><tr><td>An error right after pasting, such as <code>unexpected EOF</code></td><td>Part of the command was not copied. Copy the whole box again; a move command must end with <code>}}"</code>.</td></tr><tr><td>The demo stops with <code>nothing grasped</code></td><td>The cube is not where the demo expects it (an earlier run moved it). Put it back with the last command in step 5, or restart step 3.</td></tr><tr><td><code>[ERROR] [rviz2]: process has died ... exit code -11</code> after Ctrl+C</td><td>Harmless: RViz2 crashed while closing. Nothing to fix.</td></tr></table>
+<h2>Cheat sheet</h2><table class="card"><tr><th>Goal</th><th>Command</th></tr><tr><td>Robot + sliders (no physics)</td><td><code>ros2 launch cs113_arm_description display.launch.py</code></td></tr><tr><td>Start the simulation</td><td><code>ros2 launch cs113_arm_description gazebo.launch.py</code></td></tr><tr><td>Simulation without RViz2</td><td><code>ros2 launch cs113_arm_description gazebo.launch.py rviz:=false</code></td></tr><tr><td>Simulation without the Gazebo window</td><td><code>ros2 launch cs113_arm_description gazebo.launch.py gui:=false</code></td></tr><tr><td>Open / close the gripper</td><td>commands at the start of step 5</td></tr><tr><td>Pick-and-place demo</td><td><code>ros2 run cs113_arm_description arm_demo.py --ros-args -p use_sim_time:=true</code></td></tr><tr><td>Move the arm</td><td>pose commands in step 4</td></tr><tr><td>Running programs</td><td><code>ros2 node list --no-daemon</code></td></tr><tr><td>All data streams</td><td><code>ros2 topic list --no-daemon</code></td></tr><tr><td>Joint angles</td><td><code>ros2 topic echo /joint_states --once --no-daemon</code></td></tr><tr><td>Gripper position</td><td><code>ros2 run tf2_ros tf2_echo world tool0</code></td></tr><tr><td>Rebuild after editing</td><td><code>cd ~/cs113_ws &amp;&amp; colcon build --symlink-install</code></td></tr><tr><td>Stop a program</td><td><b>Ctrl+C</b> in its terminal</td></tr></table>
+<p class="small" style="font-size:8.5pt;color:#5b6770">More detail on every file and command: <b>CS113_ROS2_Technical_Guide.pdf</b>. All expected outputs above were captured from real runs on this PC (ROS 2 Jazzy, Gazebo Sim 8.15, Ubuntu 24.04 in WSL2).</p></body></html>

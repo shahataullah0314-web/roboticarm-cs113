@@ -87,6 +87,11 @@
       "detail": "[]"
     },
     {
+      "check": "finger joint stops (mock)",
+      "pass": true,
+      "detail": "{'left_finger_joint': (0.0, 0.025), 'right_finger_joint': (0.0, 0.025)}"
+    },
+    {
       "check": "no gazebo plugin (mock)",
       "pass": true,
       "detail": "[]"
@@ -117,9 +122,14 @@
       "detail": "['waist_joint', 'shoulder_joint', 'elbow_joint', 'wrist_pitch_joint', 'wrist_roll_joint', 'left_finger_joint', 'right_finger_joint']"
     },
     {
-      "check": "ros2_control limits == URDF limits (gz)",
+      "check": "ros2_control limits == URDF limits (gz, fingers 1 mm over-travel)",
       "pass": true,
       "detail": "[]"
+    },
+    {
+      "check": "finger joint stops (gz)",
+      "pass": true,
+      "detail": "{'left_finger_joint': (-0.001, 0.026), 'right_finger_joint': (-0.001, 0.026)}"
     },
     {
       "check": "gz_ros2_control system plugin present",
@@ -152,9 +162,14 @@
       "detail": "['waist_joint', 'shoulder_joint', 'elbow_joint', 'wrist_pitch_joint', 'wrist_roll_joint', 'left_finger_joint', 'right_finger_joint']"
     },
     {
-      "check": "ros2_control limits == URDF limits (classic)",
+      "check": "ros2_control limits == URDF limits (classic, fingers 1 mm over-travel)",
       "pass": true,
       "detail": "[]"
+    },
+    {
+      "check": "finger joint stops (classic)",
+      "pass": true,
+      "detail": "{'left_finger_joint': (-0.001, 0.026), 'right_finger_joint': (-0.001, 0.026)}"
     },
     {
       "check": "gazebo_ros2_control plugin present",

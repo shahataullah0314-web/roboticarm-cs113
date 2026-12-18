@@ -1,0 +1,14 @@
+digraph simple {
+  rankdir=LR; nodesep=0.4; ranksep=0.55;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=13, color="#1b2a3a", fillcolor="#ffffff", margin="0.2,0.1"];
+  edge [fontname="Helvetica", fontsize=11, color="#1b2a3a", penwidth=1.4];
+  you [label="You\n(Terminal 2)", fillcolor="#fdecea"];
+  ctrl [label="arm_controller\n(moves the joints)", fillcolor="#eef6f0"];
+  gz [label="Gazebo\n(simulated robot\nwith physics)", fillcolor="#eef6f0"];
+  rsp [label="robot_state_publisher\n(works out where\nevery part is)", fillcolor="#eef6f0"];
+  rviz [label="RViz2\n(shows the robot)", fillcolor="#eef6f0"];
+  you -> ctrl [label=" goal: \"go to\n these angles\""];
+  ctrl -> gz [label=" motor\n commands"];
+  gz -> rsp [label=" /joint_states\n (angles now)"];
+  rsp -> rviz [label=" /tf\n (positions)"];
+}

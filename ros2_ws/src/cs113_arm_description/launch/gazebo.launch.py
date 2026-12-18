@@ -5,8 +5,10 @@ loads joint_state_broadcaster + arm_controller + gripper_controller, bridges /cl
 
     ros2 launch cs113_arm_description gazebo.launch.py
     ros2 launch cs113_arm_description gazebo.launch.py rviz:=false
+    ros2 launch cs113_arm_description gazebo.launch.py gui:=false rviz:=false   # headless (server only)
 """
 import os
+import shlex
 
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
@@ -14,7 +16,7 @@ from launch.actions import DeclareLaunchArgument, IncludeLaunchDescription, Regi
 from launch.conditions import IfCondition
 from launch.event_handlers import OnProcessExit
 from launch.launch_description_sources import PythonLaunchDescriptionSource
-from launch.substitutions import Command, FindExecutable, LaunchConfiguration
+from launch.substitutions import Command, FindExecutable, LaunchConfiguration, PythonExpression
 from launch_ros.actions import Node
 from launch_ros.parameter_descriptions import ParameterValue
 
@@ -33,14 +35,18 @@ def generate_launch_description():
 
     world = LaunchConfiguration("world")
     use_rviz = LaunchConfiguration("rviz")
+    use_gui = LaunchConfiguration("gui")
 
+    # quoted, so a workspace path with spaces still works
     robot_description = ParameterValue(
-        Command([FindExecutable(name="xacro"), " ", xacro_file, " sim_mode:=gz"]), value_type=str)
+        Command([FindExecutable(name="xacro"), " ", shlex.quote(xacro_file), " sim_mode:=gz"]), value_type=str)
 
+    # -r: start running, -s: server only (no Gazebo window)
+    gz_flags = PythonExpression(["'-r -v 3' if '", use_gui, "'.lower() in ('true', '1') else '-r -s -v 3'"])
     gazebo = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
             os.path.join(get_package_share_directory("ros_gz_sim"), "launch", "gz_sim.launch.py")),
-        launch_arguments={"gz_args": ["-r -v 3 ", world]}.items(),
+        launch_arguments={"gz_args": [gz_flags, " '", world, "'"]}.items(),
     )
 
     robot_state_publisher = Node(
@@ -92,6 +98,7 @@ def generate_launch_description():
     return LaunchDescription([
         DeclareLaunchArgument("world", default_value=default_world, description="Gazebo world file (SDF)"),
         DeclareLaunchArgument("rviz", default_value="true", description="Also open RViz2"),
+        DeclareLaunchArgument("gui", default_value="true", description="Open the Gazebo window (false = headless server)"),
         # meshes use file:// URIs, these paths are only a fallback for package:// lookups
         SetEnvironmentVariable("GZ_SIM_RESOURCE_PATH", _with_path("GZ_SIM_RESOURCE_PATH", os.path.dirname(share))),
         SetEnvironmentVariable("IGN_GAZEBO_RESOURCE_PATH", _with_path("IGN_GAZEBO_RESOURCE_PATH", os.path.dirname(share))),

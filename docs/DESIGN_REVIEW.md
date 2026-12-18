@@ -108,14 +108,16 @@ plus a 16 × 9 mm cable slot, palm shaft bore deepened to 17.5 mm (20 mm pancake
 
 ## 7. Assumptions and limits
 
-- The actuator models were drawn natively in SOLIDWORKS from the manufacturers' published dimensions (frame, lengths,
-  pilot, shaft, mounting holes, connector, ears, spline) and given their catalogue mass. Vendor/GrabCAD STEP files were
-  not used because those downloads need a login; internal gears are not modelled.
+- The stepper models were drawn natively in SOLIDWORKS from the manufacturers' published dimensions (frame, lengths,
+  pilot, shaft, mounting holes, connector) and given their catalogue mass; the MG996R servo geometry is based on a
+  community STEP model (see THIRD_PARTY_NOTICES.md in the repository). Internal gears are not modelled.
 - Motor speed for the limits is an assumed operating point (300 rpm, 24 V); torque falls at higher speed.
 - Shaft-to-link torque transfer (D-flat / clamp hub) and the gripper rack-and-pinion are concept-level.
 - Printed links are modelled as solid ABS (no PLA in the SOLIDWORKS library; PLA ≈ +20 % mass, infill reduces it).
 - SOLIDWORKS revolute joints are left free so they can be dragged; the joint limits live in the URDF/ros2_control.
 - The ROS package was validated offline (xacro in all modes, URDF parse, forward kinematics, inertias, limits = actuator
-  data, file syntax); it has not been run in ROS/Gazebo on this PC because ROS is not installed here.
+  data, file syntax) and run in ROS 2 Jazzy with Gazebo Sim 8.15 (WSL2): the gripper opens and closes on command and
+  the pick-and-place demo lifts the 40 mm cube and sets it down 1 mm from its target. In Gazebo the finger joint stops
+  sit 1 mm beyond the 0–25 mm travel, because the physics engine pins a position-controlled joint that rests on its limit.
 - This is a design concept checked for geometry, kinematics, interference, torque and stability — not a
   production-ready or load-tested design.

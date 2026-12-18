@@ -1,0 +1,9 @@
+$ gz model -m target_cube -p
+
+Requesting state for world [cs113_world]...
+
+Model: [8]
+  - Name: target_cube
+  - Pose [ XYZ (m) ] [ RPY (rad) ]:
+    [0.260000 -0.000000 0.020000]
+    [0.000000 -0.000000 -0.000000]
