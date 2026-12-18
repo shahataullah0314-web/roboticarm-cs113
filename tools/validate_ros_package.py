@@ -186,7 +186,8 @@ arm_joints = ctrl["arm_controller"]["ros__parameters"]["joints"]
 grip_joints = ctrl["gripper_controller"]["ros__parameters"]["joints"]
 check("controller joints match URDF", arm_joints + grip_joints == names, str(arm_joints + grip_joints))
 for rel in ("launch/display.launch.py", "launch/gazebo.launch.py", "launch/gazebo_classic.launch.py",
-            "launch/mock_control.launch.py", "scripts/arm_demo.py", "tools/generate_from_cad.py"):
+            "launch/mock_control.launch.py", "scripts/arm_demo.py", "scripts/cube_task.py",
+            "tools/generate_from_cad.py"):
     try:
         py_compile.compile(str(PKG / rel), doraise=True)
         check("python compiles %s" % rel, True)
@@ -196,6 +197,8 @@ crlf = [str(p.relative_to(PKG)) for p in PKG.rglob("*") if p.is_file() and p.suf
         and b"\r\n" in p.read_bytes()]
 check("LF line endings everywhere", not crlf, str(crlf))
 check("demo script has shebang", (PKG / "scripts/arm_demo.py").read_bytes().startswith(b"#!/usr/bin/env python3\n"))
+check("cube task script has shebang", (PKG / "scripts/cube_task.py").read_bytes().startswith(b"#!/usr/bin/env python3\n"))
+check("cube task script installed", "scripts/cube_task.py" in (PKG / "CMakeLists.txt").read_text())
 
 out = ROOT / "_tools" / "validation_report.json"
 out.write_text(json.dumps(report, indent=2))

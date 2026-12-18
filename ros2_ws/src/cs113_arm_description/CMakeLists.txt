@@ -9,7 +9,7 @@ install(
 )
 
 install(
-  PROGRAMS scripts/arm_demo.py
+  PROGRAMS scripts/arm_demo.py scripts/cube_task.py
   DESTINATION lib/${PROJECT_NAME}
 )
 

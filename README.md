@@ -42,7 +42,15 @@ colcon build --symlink-install && source install/setup.bash
 ros2 launch cs113_arm_description display.launch.py           # RViz2 + joint sliders
 ros2 launch cs113_arm_description gazebo.launch.py            # Gazebo + controllers + RViz2
 ros2 run cs113_arm_description arm_demo.py --ros-args -p use_sim_time:=true   # pick-and-place demo (second terminal)
+
+ros2 run cs113_arm_description cube_task.py where            # where is the cube? (prints the pick command)
+ros2 run cs113_arm_description cube_task.py pick             # pick it up where it is (or: pick X Y)
+ros2 run cs113_arm_description cube_task.py place 0.0 0.26   # drop it at any X Y 0.22–0.30 m from the robot
+ros2 run cs113_arm_description cube_task.py home             # arm straight up
 ```
+
+`cube_task.py` reads the live cube position from Gazebo, so you can drag the cube to a new spot and pick it from
+there; `place` prints the measured landing spot (`Dropped here: cube at x = 0.000 m, y = 0.260 m`).
 
 Add `gui:=false` to run Gazebo without its window. The demo reports every step, stops with exit code 1 when a goal
 fails, and confirms the grasp from the measured finger positions (`cube grasped: pads stopped at 40.0 mm`).

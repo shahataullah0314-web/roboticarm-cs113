@@ -26,6 +26,23 @@ terminal (source the workspace there too):
 ros2 run cs113_arm_description arm_demo.py --ros-args -p use_sim_time:=true
 ```
 
+### Find the cube, pick it, drop it where you choose
+
+With `gazebo.launch.py` running, use `cube_task.py` in a second terminal (workspace sourced):
+
+```bash
+ros2 run cs113_arm_description cube_task.py where            # prints the cube position and the pick command
+ros2 run cs113_arm_description cube_task.py pick             # picks the cube where it is now (or: pick X Y)
+ros2 run cs113_arm_description cube_task.py place 0.0 0.26   # carries it to X Y, drops it, prints where it landed
+ros2 run cs113_arm_description cube_task.py home             # arm straight up, gripper closed
+```
+
+X and Y are world coordinates in metres: the robot axis is at 0, 0, x points forward and y to the left.
+The arm picks and drops 0.22 to 0.30 m from its axis in any direction; other points are refused with a
+message and exit code 1. The cube position is read live from Gazebo (`gz model -m target_cube -p`), so
+you can drag the cube somewhere else in Gazebo and run `where` again. A turned cube is gripped across its
+faces (the wrist roll follows the cube's yaw). `use_sim_time` is not needed for this script.
+
 Add `gui:=false` to the launch command to run Gazebo without its window. On WSL2,
 if the robot never spawns or nodes cannot see each other, run
 `export FASTDDS_BUILTIN_TRANSPORTS=SHM` in every terminal.
@@ -76,6 +93,10 @@ Tested on 18 Dec 2026 with ROS 2 Jazzy and Gazebo Sim 8.15 on Ubuntu 24.04 (WSL2
   40 mm cube at 40.0 mm, the cube was lifted 88 mm and set down at
   x = −0.001 m, y = 0.260 m (target 0, 0.260 m). The arm joints ended within
   0.03° of their targets.
+* Cube task: `cube_task.py` picked the cube at (0.26, 0), at (0, 0.26) and turned 29° at
+  (−0.15, 0.20) (pads at 40.0 mm each time), and dropped it at (0, 0.26), (0.20, −0.15) and
+  (0.25, 0). The measured landing spots were within 1 mm of the requested points. `place`
+  without a held cube and an out-of-reach `pick 0.10 0.0` were refused with exit code 1.
 * Launch files: `gazebo.launch.py` with and without the Gazebo window and with
   RViz2; `display.launch.py` and `mock_control.launch.py` (demo exit code 0),
   both also from a workspace path that contains a space.
