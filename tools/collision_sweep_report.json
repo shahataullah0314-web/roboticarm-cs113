@@ -1,0 +1,8037 @@
+{
+  "voxel_mm": 1.0,
+  "pairs": 28,
+  "checks": {
+    "control: wrist pitch 150 deg (cup into forearm)": [
+      [
+        "wrist_link",
+        "forearm_link",
+        1004
+      ],
+      [
+        "gripper_base_link",
+        "forearm_link",
+        126
+      ]
+    ],
+    "control: elbow 170 deg (forearm folds into upper arm)": [
+      [
+        "gripper_base_link",
+        "turret_link",
+        570
+      ],
+      [
+        "forearm_link",
+        "upper_arm_link",
+        260
+      ],
+      [
+        "wrist_link",
+        "upper_arm_link",
+        3210
+      ],
+      [
+        "gripper_base_link",
+        "upper_arm_link",
+        1104
+      ]
+    ],
+    "A arm sweep poses": 8580,
+    "A self-collisions": [
+      {
+        "pose_deg_mm": [
+          0,
+          80,
+          90,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            114
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            114
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          80,
+          90,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            46
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            46
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          70,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            92
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            92
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          80,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            106
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            106
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          80,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            96
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            96
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          80,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            150
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            150
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          90,
+          30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            46
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            46
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          90,
+          45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            219
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            219
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          90,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            1120
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            106
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            106
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          90,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            946
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            238
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            238
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          90,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            314
+          ],
+          [
+            "left_finger_link",
+            "turret_link",
+            36
+          ],
+          [
+            "right_finger_link",
+            "turret_link",
+            36
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          60,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            98
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            98
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          70,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            48
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            48
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          70,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            94
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            94
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          70,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            90
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            90
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          80,
+          45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            330
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            108
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            108
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          80,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            550
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            92
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            92
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          80,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            16
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            904
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          80,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            16
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            764
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            88
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            88
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          90,
+          15,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            494
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            718
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            14
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            14
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          90,
+          30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            455
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            536
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            58
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            58
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          90,
+          45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            480
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            470
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          90,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            793
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            286
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          90,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            521
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            384
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          90,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            501
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            460
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            506
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            506
+          ],
+          [
+            "left_finger_link",
+            "turret_link",
+            386
+          ],
+          [
+            "right_finger_link",
+            "turret_link",
+            386
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          50,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            72
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            72
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          60,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            122
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            122
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          60,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            330
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            330
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          70,
+          45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            280
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          70,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            56
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            432
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          70,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            16
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            868
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          70,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            16
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            502
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          80,
+          0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            487
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          80,
+          15,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            295
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          80,
+          30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            305
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          80,
+          45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            286
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          80,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            585
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          80,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            532
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          80,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            754
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          -90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            230
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          -75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            268
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          -60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            355
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          -45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            709
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          -30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            402
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          -15,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            406
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            382
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          15,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            580
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            433
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            290
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            238
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            336
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            336
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            218
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            324
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            324
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            715
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            663
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            493
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            493
+          ],
+          [
+            "left_finger_link",
+            "turret_link",
+            64
+          ],
+          [
+            "right_finger_link",
+            "turret_link",
+            64
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          80,
+          90,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            114
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            114
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          80,
+          90,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            46
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            46
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          70,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            92
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            92
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          80,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            106
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            106
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          80,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            96
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            96
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          80,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            150
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            150
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          90,
+          30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            46
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            46
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          90,
+          45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            219
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            219
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          90,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            1120
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            106
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            106
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          90,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            946
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            238
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            238
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          90,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            314
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          60,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            98
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            98
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          70,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            48
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            48
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          70,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            94
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            94
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          70,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            90
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            90
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          80,
+          45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            330
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            108
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            108
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          80,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            550
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            92
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            92
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          80,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            16
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            904
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          80,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            16
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            764
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            88
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            88
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          90,
+          15,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            494
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            718
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            14
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            14
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          90,
+          30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            455
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            536
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            58
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            58
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          90,
+          45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            480
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            470
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          90,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            793
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            286
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          90,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            521
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            384
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          90,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            501
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            460
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            569
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            569
+          ],
+          [
+            "left_finger_link",
+            "turret_link",
+            302
+          ],
+          [
+            "right_finger_link",
+            "turret_link",
+            302
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          50,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            72
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            72
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          60,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            122
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            122
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          60,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            330
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            330
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          70,
+          45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            280
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          70,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            56
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            432
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          70,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            16
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            868
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          70,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            16
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            502
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          80,
+          0,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            487
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          80,
+          15,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            295
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          80,
+          30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            305
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          80,
+          45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            286
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          80,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            585
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          80,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            532
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          80,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            754
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          -90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            230
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          -75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            268
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          -60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            355
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          -45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            709
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          -30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            402
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          -15,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            406
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          0,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            382
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          15,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            580
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            433
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            290
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            238
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            218
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          110,
+          90,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            715
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            715
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            663
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            508
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            508
+          ],
+          [
+            "left_finger_link",
+            "turret_link",
+            64
+          ],
+          [
+            "right_finger_link",
+            "turret_link",
+            64
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          70,
+          90,
+          45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            84
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            84
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          70,
+          90,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            38
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            38
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          80,
+          70,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            97
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            97
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          80,
+          80,
+          45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            3
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            3
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          80,
+          80,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            151
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            151
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          80,
+          80,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            128
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            128
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          80,
+          90,
+          30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            116
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            255
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            255
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          80,
+          90,
+          45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            222
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            193
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            193
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          80,
+          90,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            166
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            209
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            209
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          80,
+          90,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            245
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            46
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            46
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          80,
+          90,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            238
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          60,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            82
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            82
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          60,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            127
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            127
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          70,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            163
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            163
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          70,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            108
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            208
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            208
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          70,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            72
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            316
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            316
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          80,
+          30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            14
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            122
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            163
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            163
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          80,
+          45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            193
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            400
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            130
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            130
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          80,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            91
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            816
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            45
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            45
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          80,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            131
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            761
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            126
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            126
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          80,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            127
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            621
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            279
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            279
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          90,
+          -15,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            176
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          90,
+          0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            338
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            180
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            52
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            52
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          90,
+          15,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            505
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            462
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            163
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            163
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          90,
+          30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            450
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            718
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            14
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            14
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          90,
+          45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            489
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            808
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          90,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            496
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            1118
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          90,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            588
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            737
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            238
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            238
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          90,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            494
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            238
+          ],
+          [
+            "left_finger_link",
+            "turret_link",
+            36
+          ],
+          [
+            "right_finger_link",
+            "turret_link",
+            36
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          50,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            76
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            76
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          50,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            114
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            114
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          60,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            10
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            127
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            127
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          60,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            272
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            171
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            171
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          60,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            20
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            418
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            95
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            95
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          70,
+          30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            148
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            162
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            36
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            36
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          70,
+          45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            367
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            438
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            75
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            75
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          70,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            373
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            692
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            8
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            8
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          70,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            456
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            829
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          70,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            380
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            1096
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          -90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            158
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          -75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            143
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          -60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            142
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          -45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            124
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          -30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            137
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          -15,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            436
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            558
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            138
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          15,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            666
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            308
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            637
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            625
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            764
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            599
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            939
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            466
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            1539
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            73
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            1152
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            384
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            88
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            88
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          -90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            286
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          -75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            535
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          -60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            637
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          -45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            852
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            6
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          -30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            835
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            200
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          -15,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            945
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            410
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            1047
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            428
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          15,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            868
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            396
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            629
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            163
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            399
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            979
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            730
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            384
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            712
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            460
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            511
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            511
+          ],
+          [
+            "left_finger_link",
+            "turret_link",
+            386
+          ],
+          [
+            "right_finger_link",
+            "turret_link",
+            386
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          30,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            3
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            3
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          40,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            133
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            133
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          50,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            104
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          50,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            73
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            330
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            1
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            1
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          50,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            124
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            621
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            2
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            2
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          60,
+          15,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            116
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          60,
+          30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            244
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          60,
+          45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            348
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            50
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          60,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            405
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            246
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          60,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            493
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            408
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          60,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            671
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            572
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          -90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            268
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          -75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            288
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          -60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            290
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          -45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            303
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          -30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            417
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          -15,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            428
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            549
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          15,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            485
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            531
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            723
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            732
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            545
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            287
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          -90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            298
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          -75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            331
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          -60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            380
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          -45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            299
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          -30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            261
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          -15,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            317
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            256
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          15,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            158
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            3
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          -90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            886
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            132
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          -75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            803
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            186
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          -60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            646
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            164
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          -45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            483
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            101
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          -30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            249
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          -15,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          15,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          30,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          45,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          60,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            516
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            516
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          75,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            425
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            425
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          90,
+          0.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            479
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            662
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            495
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            495
+          ],
+          [
+            "left_finger_link",
+            "turret_link",
+            64
+          ],
+          [
+            "right_finger_link",
+            "turret_link",
+            64
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          70,
+          90,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            1
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            1
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          80,
+          80,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            20
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            20
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          80,
+          80,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            131
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            131
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          80,
+          90,
+          30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            116
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          80,
+          90,
+          45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            222
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            208
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            208
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          80,
+          90,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            166
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            147
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            147
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          80,
+          90,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            245
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            46
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            46
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          80,
+          90,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            238
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          60,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            11
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            11
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          70,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            108
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            150
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            150
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          70,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            72
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            187
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            187
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          80,
+          30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            14
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            122
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          80,
+          45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            193
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            400
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            171
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            171
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          80,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            91
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            816
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            189
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            189
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          80,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            131
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            761
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            255
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            255
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          80,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            127
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            621
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            286
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            286
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          90,
+          -15,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            176
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          90,
+          0,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            338
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            180
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          90,
+          15,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            505
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            462
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            1
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            1
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          90,
+          30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            450
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            718
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            225
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            225
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          90,
+          45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            489
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            808
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            82
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            82
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          90,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            496
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            1118
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          90,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            588
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            737
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            238
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            238
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          90,
+          90,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            494
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            238
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          50,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            52
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            52
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          60,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            10
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          60,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            272
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            154
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            154
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          60,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            20
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            418
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            132
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            132
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          70,
+          30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            148
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            162
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          70,
+          45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            367
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            438
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            4
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            4
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          70,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            373
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            692
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            187
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            187
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          70,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            456
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            829
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            185
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            185
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          70,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            380
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            1096
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            63
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            63
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          -90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            158
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          -75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            143
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          -60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            142
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          -45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            124
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          -30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            137
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          -15,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            436
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          0,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            558
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            138
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          15,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            666
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            308
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            637
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            625
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            71
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            71
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            764
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            599
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            68
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            68
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            939
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            466
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            1539
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            73
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          80,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            1152
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            384
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            88
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            88
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          -90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            286
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          -75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            535
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          -60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            637
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          -45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            852
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            6
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          -30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            835
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            200
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          -15,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            945
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            410
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          0,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            1047
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            428
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            1
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            1
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          15,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            868
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            396
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            3
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            3
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            629
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            163
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            399
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            979
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            730
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            384
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          100,
+          90,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            464
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            712
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            460
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            562
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            562
+          ],
+          [
+            "left_finger_link",
+            "turret_link",
+            302
+          ],
+          [
+            "right_finger_link",
+            "turret_link",
+            302
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          40,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "left_finger_link",
+            "base_link",
+            50
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            50
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          50,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "gripper_base_link",
+            "base_link",
+            104
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          50,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            73
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            330
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            18
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            18
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          50,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            124
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            621
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            162
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            162
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          60,
+          15,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            116
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          60,
+          30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            244
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          60,
+          45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            348
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            50
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          60,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            405
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            246
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            1
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            1
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          60,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            493
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            408
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          60,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "wrist_link",
+            "base_link",
+            671
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            572
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          -90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            268
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          -75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            288
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          -60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            290
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          -45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            303
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          -30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            417
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          -15,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            428
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          0,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            549
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          15,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            485
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            531
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            723
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            732
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            545
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          70,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            692
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            287
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          -90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            298
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          -75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            331
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          -60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            380
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          -45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            299
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          -30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            261
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          -15,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            317
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          0,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            256
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          15,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            158
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            3
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          80,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            1220
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          -90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            886
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            132
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          -75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            803
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            186
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          -60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            646
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            164
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          -45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            483
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            101
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          -30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            249
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          -15,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          0,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          15,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          30,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          45,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          60,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          75,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ]
+        ]
+      },
+      {
+        "pose_deg_mm": [
+          45,
+          110,
+          90,
+          90,
+          25.0
+        ],
+        "pairs": [
+          [
+            "forearm_link",
+            "base_link",
+            747
+          ],
+          [
+            "wrist_link",
+            "base_link",
+            479
+          ],
+          [
+            "gripper_base_link",
+            "base_link",
+            662
+          ],
+          [
+            "left_finger_link",
+            "base_link",
+            500
+          ],
+          [
+            "right_finger_link",
+            "base_link",
+            498
+          ],
+          [
+            "left_finger_link",
+            "turret_link",
+            64
+          ],
+          [
+            "right_finger_link",
+            "turret_link",
+            64
+          ]
+        ]
+      }
+    ],
+    "A floor penetrations": [
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          70,
+          0,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -6.2,
+          "right_finger_link": -6.2
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          70,
+          15,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -10.7,
+          "right_finger_link": -10.7
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          70,
+          30,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -10.1,
+          "right_finger_link": -10.1
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          70,
+          45,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -2.9,
+          "right_finger_link": -2.9
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          80,
+          -15,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -9.3,
+          "right_finger_link": -9.3
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          80,
+          0,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -16.4,
+          "right_finger_link": -16.4
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          80,
+          15,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -17.1,
+          "right_finger_link": -17.1
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          80,
+          30,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -12.5,
+          "right_finger_link": -12.5
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          90,
+          -30,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -7.3,
+          "right_finger_link": -7.3
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          90,
+          -15,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -17.1,
+          "right_finger_link": -17.1
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          90,
+          0,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -18.9,
+          "right_finger_link": -18.9
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          90,
+          15,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -17.1,
+          "right_finger_link": -17.1
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          90,
+          90,
+          30,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -7.3,
+          "right_finger_link": -7.3
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          30,
+          45,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -2.2,
+          "right_finger_link": -2.2
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          30,
+          60,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -1.5,
+          "right_finger_link": -1.5
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          40,
+          15,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -11.7,
+          "right_finger_link": -11.7
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          40,
+          30,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -18.8,
+          "right_finger_link": -18.8
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          40,
+          45,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -19.5,
+          "right_finger_link": -19.5
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          40,
+          60,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -14.9,
+          "right_finger_link": -14.9
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          40,
+          75,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -2.6,
+          "right_finger_link": -2.6
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          50,
+          -15,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -4.5,
+          "right_finger_link": -4.5
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          50,
+          0,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -21.6,
+          "right_finger_link": -21.6
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          50,
+          15,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -31.4,
+          "right_finger_link": -31.4
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          50,
+          30,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -33.2,
+          "right_finger_link": -33.2
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          50,
+          45,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -31.4,
+          "right_finger_link": -31.4
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          50,
+          60,
+          0.0
+        ],
+        "below_floor_mm": {
+          "gripper_base_link": -1.0,
+          "left_finger_link": -21.6,
+          "right_finger_link": -21.6
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          50,
+          75,
+          0.0
+        ],
+        "below_floor_mm": {
+          "gripper_base_link": -1.8,
+          "left_finger_link": -4.5,
+          "right_finger_link": -4.5
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          60,
+          -30,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -7.7,
+          "right_finger_link": -7.7
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          60,
+          -15,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -27.0,
+          "right_finger_link": -27.0
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          60,
+          0,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -39.3,
+          "right_finger_link": -39.3
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          60,
+          15,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -43.8,
+          "right_finger_link": -43.8
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          60,
+          30,
+          0.0
+        ],
+        "below_floor_mm": {
+          "gripper_base_link": -1.9,
+          "left_finger_link": -43.2,
+          "right_finger_link": -43.2
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          60,
+          45,
+          0.0
+        ],
+        "below_floor_mm": {
+          "gripper_base_link": -9.9,
+          "left_finger_link": -36.0,
+          "right_finger_link": -36.0
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          60,
+          60,
+          0.0
+        ],
+        "below_floor_mm": {
+          "gripper_base_link": -12.5,
+          "left_finger_link": -21.3,
+          "right_finger_link": -21.3
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          60,
+          75,
+          0.0
+        ],
+        "below_floor_mm": {
+          "gripper_base_link": -9.3
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          70,
+          -45,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -6.3,
+          "right_finger_link": -6.3
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          70,
+          -30,
+          0.0
+        ],
+        "below_floor_mm": {
+          "left_finger_link": -27.6,
+          "right_finger_link": -27.6
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          70,
+          -15,
+          0.0
+        ],
+        "below_floor_mm": {
+          "gripper_base_link": -0.5,
+          "left_finger_link": -42.4,
+          "right_finger_link": -42.4
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          70,
+          0,
+          0.0
+        ],
+        "below_floor_mm": {
+          "gripper_base_link": -4.7,
+          "left_finger_link": -49.6,
+          "right_finger_link": -49.6
+        }
+      },
+      {
+        "pose_deg_mm": [
+          0,
+          100,
+          70,
+          15,
+          0.0
+        ],
+        "below_floor_mm": {
+          "gripper_base_link": -5.1,
+          "left_finger_link": -50.2,
+          "right_finger_link": -50.2
+        }
+      }
+    ],
+    "A floor penetration count": 588,
+    "B wrist sweep poses": 456,
+    "B self-collisions": [],
+    "C first self-contact (deg, others at 0)": {
+      "wrist_pitch_joint +": 105,
+      "wrist_pitch_joint -": -105,
+      "elbow_joint +": 163,
+      "elbow_joint -": -118,
+      "shoulder_joint +": 136,
+      "shoulder_joint -": -136
+    },
+    "A contacts between arm links (design errors)": [],
+    "A hand folded onto own base/turret (planner must avoid)": 327,
+    "A base/turret contact envelope (min shoulder, min elbow deg)": [
+      70.0,
+      30.0
+    ]
+  },
+  "elapsed_s": 313.5
+}

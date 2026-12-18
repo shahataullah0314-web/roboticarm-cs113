@@ -1,0 +1,8 @@
+voxelised 8 links in 2.8 s: {'base_link': np.float64(742.3), 'turret_link': np.float64(586.1), 'upper_arm_link': np.float64(361.1), 'forearm_link': np.float64(133.7), 'wrist_link': np.float64(78.0), 'gripper_base_link': np.float64(95.5), 'left_finger_link': np.float64(10.8), 'right_finger_link': np.float64(10.8)}
+control wrist pitch 150 deg (cup into forearm) -> [('wrist_link', 'forearm_link', 1004), ('gripper_base_link', 'forearm_link', 126)]
+control elbow 170 deg (forearm folds into upper arm) -> [('gripper_base_link', 'turret_link', 570), ('forearm_link', 'upper_arm_link', 260), ('wrist_link', 'upper_arm_link', 3210)]
+A) 8580 poses, 327 self-collision poses, 588 below-floor poses
+B) 456 poses, 0 self-collision poses
+C) first contact: {'wrist_pitch_joint +': 105, 'wrist_pitch_joint -': -105, 'elbow_joint +': 163, 'elbow_joint -': -118, 'shoulder_joint +': 136, 'shoulder_joint -': -136}
+A) contacts between arm links: 0 poses; hand on own base/turret: 327 poses
+report: C:\Users\Ataulah Shah\Downloads\vieopro\Untitled project\_tools\collision_sweep_report.json elapsed 313.5 s

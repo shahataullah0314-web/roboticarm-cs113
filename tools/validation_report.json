@@ -1,0 +1,315 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "check": "xacro expands (sim_mode=none)",
+      "pass": true,
+      "detail": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\_tools\\expanded\\cs113_arm_none.urdf"
+    },
+    {
+      "check": "xacro expands (sim_mode=mock)",
+      "pass": true,
+      "detail": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\_tools\\expanded\\cs113_arm_mock.urdf"
+    },
+    {
+      "check": "xacro expands (sim_mode=gz)",
+      "pass": true,
+      "detail": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\_tools\\expanded\\cs113_arm_gz.urdf"
+    },
+    {
+      "check": "xacro expands (sim_mode=classic)",
+      "pass": true,
+      "detail": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\_tools\\expanded\\cs113_arm_classic.urdf"
+    },
+    {
+      "check": "link count (none)",
+      "pass": true,
+      "detail": "['world', 'base_link', 'turret_link', 'upper_arm_link', 'forearm_link', 'wrist_link', 'gripper_base_link', 'left_finger_link', 'right_finger_link', 'tool0']"
+    },
+    {
+      "check": "movable joints (none)",
+      "pass": true,
+      "detail": "['waist_joint', 'shoulder_joint', 'elbow_joint', 'wrist_pitch_joint', 'wrist_roll_joint', 'left_finger_joint', 'right_finger_joint']"
+    },
+    {
+      "check": "all mesh files exist (none)",
+      "pass": true,
+      "detail": "32 meshes, missing []"
+    },
+    {
+      "check": "URDF effort/velocity = catalogue actuator data",
+      "pass": true,
+      "detail": "waist_joint 1.68 N(m) 6.065 /s; shoulder_joint 6 N(m) 1.637 /s; elbow_joint 3 N(m) 1.637 /s; wrist_pitch_joint 1.079 N(m) 7.48 /s; wrist_roll_joint 0.16 N(m) 31.416 /s; left_finger_joint 53.9 N(m) 0.0748 /s; right_finger_joint 53.9 N(m) 0.0748 /s"
+    },
+    {
+      "check": "catalogue actuator meshes used, no placeholders",
+      "pass": true,
+      "detail": "['CS113_Base', 'CS113_Forearm', 'CS113_Gripper_Finger', 'CS113_Gripper_Palm', 'CS113_Servo_MG996R', 'CS113_Stepper_17HS08-1004S', 'CS113_Stepper_17HS15-1684S-PG5', 'CS113_Stepper_17HS19-1684S-PG19', 'CS113_Turret', 'CS113_Upper_Arm', 'CS113_Waist_Bearing', 'CS113_Wrist']"
+    },
+    {
+      "check": "no ros2_control block for RViz-only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "no gazebo plugin (none)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "link count (mock)",
+      "pass": true,
+      "detail": "['world', 'base_link', 'turret_link', 'upper_arm_link', 'forearm_link', 'wrist_link', 'gripper_base_link', 'left_finger_link', 'right_finger_link', 'tool0']"
+    },
+    {
+      "check": "movable joints (mock)",
+      "pass": true,
+      "detail": "['waist_joint', 'shoulder_joint', 'elbow_joint', 'wrist_pitch_joint', 'wrist_roll_joint', 'left_finger_joint', 'right_finger_joint']"
+    },
+    {
+      "check": "all mesh files exist (mock)",
+      "pass": true,
+      "detail": "32 meshes, missing []"
+    },
+    {
+      "check": "ros2_control hardware plugin (mock)",
+      "pass": true,
+      "detail": "mock_components/GenericSystem"
+    },
+    {
+      "check": "ros2_control joints (mock)",
+      "pass": true,
+      "detail": "['waist_joint', 'shoulder_joint', 'elbow_joint', 'wrist_pitch_joint', 'wrist_roll_joint', 'left_finger_joint', 'right_finger_joint']"
+    },
+    {
+      "check": "ros2_control limits == URDF limits (mock)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "no gazebo plugin (mock)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "link count (gz)",
+      "pass": true,
+      "detail": "['world', 'base_link', 'turret_link', 'upper_arm_link', 'forearm_link', 'wrist_link', 'gripper_base_link', 'left_finger_link', 'right_finger_link', 'tool0']"
+    },
+    {
+      "check": "movable joints (gz)",
+      "pass": true,
+      "detail": "['waist_joint', 'shoulder_joint', 'elbow_joint', 'wrist_pitch_joint', 'wrist_roll_joint', 'left_finger_joint', 'right_finger_joint']"
+    },
+    {
+      "check": "all mesh files exist (gz)",
+      "pass": true,
+      "detail": "32 meshes, missing []"
+    },
+    {
+      "check": "ros2_control hardware plugin (gz)",
+      "pass": true,
+      "detail": "gz_ros2_control/GazeboSimSystem"
+    },
+    {
+      "check": "ros2_control joints (gz)",
+      "pass": true,
+      "detail": "['waist_joint', 'shoulder_joint', 'elbow_joint', 'wrist_pitch_joint', 'wrist_roll_joint', 'left_finger_joint', 'right_finger_joint']"
+    },
+    {
+      "check": "ros2_control limits == URDF limits (gz)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "gz_ros2_control system plugin present",
+      "pass": true,
+      "detail": "['gz_ros2_control-system']"
+    },
+    {
+      "check": "link count (classic)",
+      "pass": true,
+      "detail": "['world', 'base_link', 'turret_link', 'upper_arm_link', 'forearm_link', 'wrist_link', 'gripper_base_link', 'left_finger_link', 'right_finger_link', 'tool0']"
+    },
+    {
+      "check": "movable joints (classic)",
+      "pass": true,
+      "detail": "['waist_joint', 'shoulder_joint', 'elbow_joint', 'wrist_pitch_joint', 'wrist_roll_joint', 'left_finger_joint', 'right_finger_joint']"
+    },
+    {
+      "check": "all mesh files exist (classic)",
+      "pass": true,
+      "detail": "32 meshes, missing []"
+    },
+    {
+      "check": "ros2_control hardware plugin (classic)",
+      "pass": true,
+      "detail": "gazebo_ros2_control/GazeboSystem"
+    },
+    {
+      "check": "ros2_control joints (classic)",
+      "pass": true,
+      "detail": "['waist_joint', 'shoulder_joint', 'elbow_joint', 'wrist_pitch_joint', 'wrist_roll_joint', 'left_finger_joint', 'right_finger_joint']"
+    },
+    {
+      "check": "ros2_control limits == URDF limits (classic)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "gazebo_ros2_control plugin present",
+      "pass": true,
+      "detail": "['libgazebo_ros2_control.so']"
+    },
+    {
+      "check": "URDF validates (yourdfpy)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "actuated joints order",
+      "pass": true,
+      "detail": "['waist_joint', 'shoulder_joint', 'elbow_joint', 'wrist_pitch_joint', 'wrist_roll_joint', 'left_finger_joint', 'right_finger_joint']"
+    },
+    {
+      "check": "FK tool0 home",
+      "pass": true,
+      "detail": "tcp=[0.0, 0.0, 0.6711] err=0.0000 m"
+    },
+    {
+      "check": "FK tool0 grasp",
+      "pass": true,
+      "detail": "tcp=[0.26, 0.0, 0.032] err=0.0000 m"
+    },
+    {
+      "check": "FK tool0 place",
+      "pass": true,
+      "detail": "tcp=[-0.0, 0.26, 0.034] err=0.0000 m"
+    },
+    {
+      "check": "fingers open symmetrically (+y left, -y right)",
+      "pass": true,
+      "detail": "[0.   0.02 0.  ] [ 6.92820413e-09 -2.00000000e-02  0.00000000e+00]"
+    },
+    {
+      "check": "inertia valid base_link",
+      "pass": true,
+      "detail": "m=2.5200 eig=[0.015885078, 0.015941019, 0.028449345]"
+    },
+    {
+      "check": "inertia valid turret_link",
+      "pass": true,
+      "detail": "m=1.4639 eig=[0.004376284, 0.008515612, 0.012016269]"
+    },
+    {
+      "check": "inertia valid upper_arm_link",
+      "pass": true,
+      "detail": "m=0.8009 eig=[0.000658881, 0.004731762, 0.005138092]"
+    },
+    {
+      "check": "inertia valid forearm_link",
+      "pass": true,
+      "detail": "m=0.1604 eig=[6.0497e-05, 0.000533233, 0.000565742]"
+    },
+    {
+      "check": "inertia valid wrist_link",
+      "pass": true,
+      "detail": "m=0.1825 eig=[5.2959e-05, 5.3014e-05, 5.3207e-05]"
+    },
+    {
+      "check": "inertia valid gripper_base_link",
+      "pass": true,
+      "detail": "m=0.1209 eig=[4.6545e-05, 7.1577e-05, 0.000109714]"
+    },
+    {
+      "check": "inertia valid left_finger_link",
+      "pass": true,
+      "detail": "m=0.0110 eig=[7.82e-07, 2.67e-06, 3.161e-06]"
+    },
+    {
+      "check": "inertia valid right_finger_link",
+      "pass": true,
+      "detail": "m=0.0110 eig=[7.82e-07, 2.67e-06, 3.161e-06]"
+    },
+    {
+      "check": "total mass plausible",
+      "pass": true,
+      "detail": "5.271 kg"
+    },
+    {
+      "check": "plain URDF validates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "XML well-formed worlds/cs113_world.sdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "XML well-formed worlds/cs113_world_classic.world",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "XML well-formed package.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "YAML parses config/controllers.yaml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "YAML parses rviz/cs113_arm.rviz",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "controller joints match URDF",
+      "pass": true,
+      "detail": "['waist_joint', 'shoulder_joint', 'elbow_joint', 'wrist_pitch_joint', 'wrist_roll_joint', 'left_finger_joint', 'right_finger_joint']"
+    },
+    {
+      "check": "python compiles launch/display.launch.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "python compiles launch/gazebo.launch.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "python compiles launch/gazebo_classic.launch.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "python compiles launch/mock_control.launch.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "python compiles scripts/arm_demo.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "python compiles tools/generate_from_cad.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "LF line endings everywhere",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "demo script has shebang",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

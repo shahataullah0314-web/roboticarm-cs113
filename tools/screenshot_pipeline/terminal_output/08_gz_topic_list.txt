@@ -1,0 +1,16 @@
+ataulah_shah@Ataullah:~/cs113_ws$ gz topic -l
+/clock
+/gazebo/resource_paths
+/gui/camera/pose
+/gui/currently_tracked
+/gui/track
+/stats
+/world/cs113_world/clock
+/world/cs113_world/dynamic_pose/info
+/world/cs113_world/pose/info
+/world/cs113_world/scene/deletion
+/world/cs113_world/scene/info
+/world/cs113_world/state
+/world/cs113_world/stats
+/world/cs113_world/light_config
+/world/cs113_world/material_color

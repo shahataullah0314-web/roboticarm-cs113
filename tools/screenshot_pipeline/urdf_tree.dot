@@ -1,0 +1,24 @@
+digraph urdf {
+  rankdir=TB; nodesep=0.35; ranksep=0.32;
+  node [shape=box, style="rounded,filled", fillcolor="#eef6f0", color="#2e9e4f", fontname="Helvetica", fontsize=12];
+  edge [color="#1b2a3a", fontname="Helvetica", fontsize=10];
+  "world" [fillcolor="#eceff2"];
+  "base_link" [fillcolor="#eceff2"];
+  "turret_link" [fillcolor="#eef6f0"];
+  "upper_arm_link" [fillcolor="#fdecea"];
+  "forearm_link" [fillcolor="#eef6f0"];
+  "wrist_link" [fillcolor="#fdecea"];
+  "gripper_base_link" [fillcolor="#eef6f0"];
+  "left_finger_link" [fillcolor="#fdecea"];
+  "right_finger_link" [fillcolor="#fdecea"];
+  "tool0" [fillcolor="#eceff2"];
+  "world" -> "base_link" [label="world_to_base\nfixed\nxyz [0 0 0] m"];
+  "base_link" -> "turret_link" [label="waist_joint\nrevolute, axis 0 0 1\nxyz [0 0 0.08] m\n-180 .. 180 deg"];
+  "turret_link" -> "upper_arm_link" [label="shoulder_joint\nrevolute, axis 0 1 0\nxyz [0 0 0.16] m\n-30 .. 110 deg"];
+  "upper_arm_link" -> "forearm_link" [label="elbow_joint\nrevolute, axis 0 1 0\nxyz [0 0 0.1907] m\n-10 .. 90 deg"];
+  "forearm_link" -> "wrist_link" [label="wrist_pitch_joint\nrevolute, axis 0 1 0\nxyz [0 0 0.1404] m\n-90 .. 90 deg"];
+  "wrist_link" -> "gripper_base_link" [label="wrist_roll_joint\nrevolute, axis 0 0 1\nxyz [0 0 0.048] m\n-180 .. 180 deg"];
+  "gripper_base_link" -> "left_finger_link" [label="left_finger_joint\nprismatic, axis 0 1 0\nxyz [0 0 0] m\n0 .. 25 mm"];
+  "gripper_base_link" -> "right_finger_link" [label="right_finger_joint\nprismatic, axis 0 1 0\nxyz [0 0 0] m\n0 .. 25 mm"];
+  "gripper_base_link" -> "tool0" [label="tool0_joint\nfixed\nxyz [0 0 0.052] m"];
+}

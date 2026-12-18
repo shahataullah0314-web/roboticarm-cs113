@@ -1,0 +1,16 @@
+# ROS 2 / colcon
+build/
+install/
+log/
+# Python
+__pycache__/
+*.pyc
+.venv/
+# SOLIDWORKS temporary and lock files
+~$*
+*.SLDBAK
+*.swp
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,26 @@
+# CS-113 Gazebo run - commanded vs measured joint positions (from /joint_states)
+# arm: [waist, shoulder, elbow, wrist_pitch, wrist_roll] rad   gripper: [left, right] m
+gripper  close      cmd 0.000 m/finger  meas [0.0, -0.0]  code 0
+arm      home       cmd [0.0, 0.0, 0.0, 0.0, 0.0]  meas [0.0, -0.0, -0.0, -0.0, -0.0]  code 0
+arm      ready      cmd [0.0, 0.3491, 1.0472, 1.3963, 0.0]  meas [0.0, 0.3491, 1.0472, 1.3963, 0.0]  code 0
+arm      pre_grasp  cmd [0.0, 1.1367, 1.3367, 0.6682, 0.0]  meas [0.0, 1.1367, 1.3367, 0.6682, 0.0]  code 0
+arm      transfer   cmd [1.5708, 1.095, 1.3463, 0.7003, 0.0]  meas [1.5708, 1.095, 1.3463, 0.7003, 0.0]  code 0
+arm      showcase   cmd [-0.7854, 0.35, 0.7, 0.6, 0.9]  meas [-0.7854, 0.35, 0.7, 0.6, 0.9]  code 0
+arm      ready      cmd [0.0, 0.3491, 1.0472, 1.3963, 0.0]  meas [-0.0, 0.3491, 1.0472, 1.3963, 0.0]  code 0
+gripper  open       cmd 0.024 m/finger  meas [-0.0, 0.0]  code 0
+gripper  close      cmd 0.000 m/finger  meas [-0.0, 0.0]  code 0
+gripper  open       cmd 0.024 m/finger  meas [-0.0, 0.0]  code 0
+gripper  close      cmd 0.000 m/finger  meas [-0.0, 0.0]  code 0
+arm      home       cmd [0.0, 0.0, 0.0, 0.0, 0.0]  meas [-0.0, 0.0, 0.0, 0.0, -0.0]  code 0
+arm      ready      cmd [0.0, 0.3491, 1.0472, 1.3963, 0.0]  meas [0.0, 0.3491, 1.0472, 1.3963, 0.0]  code 0
+gripper  open       cmd 0.024 m/finger  meas [-0.0, 0.0]  code 0
+arm      pre_grasp  cmd [0.0, 1.1367, 1.3367, 0.6682, 0.0]  meas [0.0, 1.1367, 1.3367, 0.6682, 0.0]  code 0
+arm      grasp      cmd [0.0, 1.4983, 1.123, 0.5203, 0.0]  meas [0.0174, 1.3825, 1.123, 0.5203, 0.8551]  code 0
+gripper  close      cmd 0.000 m/finger  meas [0.0, 0.0]  code 0
+arm      lift       cmd [0.0, 1.095, 1.3463, 0.7003, 0.0]  meas [0.0, 1.095, 1.3463, 0.7003, -0.0]  code 0
+arm      transfer   cmd [1.5708, 1.095, 1.3463, 0.7003, 0.0]  meas [1.5708, 1.095, 1.3463, 0.7003, 0.0]  code 0
+arm      place      cmd [1.5708, 1.4882, 1.1319, 0.5215, 0.0]  meas [1.5708, 1.4882, 1.1319, 0.5215, 0.0]  code 0
+gripper  open       cmd 0.024 m/finger  meas [-0.0, 0.0]  code 0
+arm      retreat    cmd [1.5708, 1.095, 1.3463, 0.7003, 0.0]  meas [1.5708, 1.095, 1.3463, 0.7003, 0.0]  code 0
+arm      home       cmd [0.0, 0.0, 0.0, 0.0, 0.0]  meas [0.0, 0.0, 0.0, 0.0, -0.0]  code 0
+gripper  close      cmd 0.000 m/finger  meas [0.0, 0.0]  code 0

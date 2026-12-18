@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<!-- Gazebo plugins and contact settings. gz = Gazebo Fortress (Humble) / Harmonic (Jazzy); classic = Gazebo 11 (Humble). -->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:if value="${sim_mode == 'gz'}">
+    <gazebo>
+      <plugin filename="gz_ros2_control-system" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+        <parameters>$(find cs113_arm_description)/config/controllers.yaml</parameters>
+      </plugin>
+    </gazebo>
+  </xacro:if>
+
+  <xacro:if value="${sim_mode == 'classic'}">
+    <gazebo>
+      <plugin filename="libgazebo_ros2_control.so" name="gazebo_ros2_control">
+        <parameters>$(find cs113_arm_description)/config/controllers.yaml</parameters>
+      </plugin>
+    </gazebo>
+  </xacro:if>
+
+  <xacro:if value="${sim_mode in ['gz', 'classic']}">
+    <!-- grippy finger pads so the fingers can hold the cube -->
+    <xacro:macro name="cs113_finger_contact" params="link">
+      <gazebo reference="${link}">
+        <mu1>1.5</mu1>
+        <mu2>1.5</mu2>
+        <kp>1000000.0</kp>
+        <kd>100.0</kd>
+        <minDepth>0.001</minDepth>
+        <maxVel>0.1</maxVel>
+      </gazebo>
+    </xacro:macro>
+    <xacro:cs113_finger_contact link="left_finger_link"/>
+    <xacro:cs113_finger_contact link="right_finger_link"/>
+  </xacro:if>
+</robot>

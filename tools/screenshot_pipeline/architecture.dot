@@ -1,0 +1,41 @@
+digraph arch {
+  rankdir=TB; nodesep=0.35; ranksep=0.5; newrank=true;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, color="#1b2a3a", fillcolor="#ffffff", margin="0.15,0.07"];
+  edge [fontname="Helvetica", fontsize=10, color="#1b2a3a"];
+  subgraph cluster_cad { label="1. Design - SOLIDWORKS 2023 (Windows)"; style="rounded,filled"; fillcolor="#eef6f0"; color="#2e9e4f"; fontname="Helvetica-Bold"; fontsize=13;
+    params [label="design_parameters.json\nL1, L2, L3, limits, colours"];
+    sw [label="CS113_Arm_Assembly\n12 parts, 16 instances, 43 mates"];
+    gen [label="tools/generate_from_cad.py\nexports meshes in metres, writes URDF/Xacro"]; }
+  subgraph cluster_pkg { label="2. ROS 2 package cs113_arm_description"; style="rounded,filled"; fillcolor="#f4f7fa"; color="#6e7882"; fontname="Helvetica-Bold"; fontsize=13;
+    xacro [label="urdf/*.xacro + meshes"];
+    yaml [label="config/controllers.yaml"];
+    world [label="worlds/cs113_world.sdf"];
+    demo [label="scripts/arm_demo.py"]; }
+  subgraph cluster_rt { label="3. Runtime - ROS 2 Jazzy + Gazebo Harmonic (Ubuntu 24.04)"; style="rounded,filled"; fillcolor="#fdf3f2"; color="#c0392b"; fontname="Helvetica-Bold"; fontsize=13;
+    rsp [label="robot_state_publisher\npublishes /robot_description and /tf"];
+    create [label="ros_gz_sim create\nspawns cs113_arm"];
+    subgraph cluster_gz { label="Gazebo Sim 8.15 process"; style="rounded,filled"; fillcolor="#ffffff"; color="#1b2a3a"; fontname="Helvetica-Bold";
+      phys [label="DART physics, 1 ms step\nworld cs113_world"];
+      gzr2c [label="gz_ros2_control plugin\nGazeboSimSystem (7 joints)"];
+      cm [label="controller_manager\n100 Hz update"]; }
+    jsb [label="joint_state_broadcaster"];
+    arm [label="arm_controller\n5 joints"];
+    grip [label="gripper_controller\n2 fingers"];
+    rviz [label="RViz2"];
+    bridge [label="ros_gz_bridge  /clock"]; }
+  params -> sw -> gen;
+  gen -> xacro;
+  xacro -> rsp [label=" xacro sim_mode:=gz"];
+  world -> phys;
+  yaml -> cm [label=" parameters"];
+  rsp -> create [label=" /robot_description"];
+  create -> phys [label=" spawn"];
+  phys -> gzr2c -> cm;
+  cm -> jsb; cm -> arm; cm -> grip;
+  jsb -> rsp [label=" /joint_states", constraint=false];
+  rsp -> rviz [label=" /tf"];
+  demo -> arm [label=" FollowJointTrajectory goals"];
+  demo -> grip;
+  phys -> bridge [style=dashed, label=" sim clock"];
+  { rank=same; xacro; yaml; world; demo; }
+}

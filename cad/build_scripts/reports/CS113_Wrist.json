@@ -1,0 +1,71 @@
+{
+  "path": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\CS113_Wrist.SLDPRT",
+  "material": [
+    "ABS",
+    "SOLIDWORKS Materials"
+  ],
+  "pocket_floor_found": true,
+  "measure": {
+    "bodies": 1,
+    "volume_cm3": 36.598,
+    "mass_g": 37.33,
+    "box_mm": [
+      -24.4,
+      -14.0,
+      -24.4,
+      24.4,
+      46.0,
+      24.4
+    ],
+    "errors": []
+  },
+  "mass": {
+    "mass_kg": 0.037329914021857646,
+    "volume_m3": 3.659795492338985e-05,
+    "density_kg_m3": 1020.0,
+    "com_m": [
+      0.0,
+      0.01848605078479255,
+      -1.6518861025936242e-18
+    ],
+    "inertia_com_kgm2": [
+      1.5064159140641362e-05,
+      -0.0,
+      -1.7999450129153866e-23,
+      -0.0,
+      1.289556864278584e-05,
+      -1.3853446925425547e-21,
+      -1.7999450129153866e-23,
+      -1.3853446925425547e-21,
+      1.558260989094069e-05
+    ]
+  },
+  "cylinders": [
+    {
+      "axis_point_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "axis_dir": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "diameter_mm": 28.0
+    },
+    {
+      "axis_point_mm": [
+        0.0,
+        0.0,
+        24.4
+      ],
+      "axis_dir": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "diameter_mm": 6.0
+    }
+  ]
+}

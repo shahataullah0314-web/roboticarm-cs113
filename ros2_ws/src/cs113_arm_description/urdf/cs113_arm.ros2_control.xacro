@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<!-- ros2_control interface for the CS-113 arm. Included by cs113_arm.urdf.xacro; active when sim_mode != none. -->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:macro name="cs113_position_joint" params="name lower upper initial">
+    <joint name="${name}">
+      <command_interface name="position">
+        <param name="min">${lower}</param>
+        <param name="max">${upper}</param>
+      </command_interface>
+      <state_interface name="position">
+        <param name="initial_value">${initial}</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+    </joint>
+  </xacro:macro>
+
+  <xacro:unless value="${sim_mode == 'none'}">
+    <ros2_control name="CS113ArmSystem" type="system">
+      <hardware>
+        <xacro:if value="${sim_mode == 'gz'}">
+          <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+          <param name="hold_joints">true</param>
+        </xacro:if>
+        <xacro:if value="${sim_mode == 'classic'}">
+          <plugin>gazebo_ros2_control/GazeboSystem</plugin>
+        </xacro:if>
+        <xacro:if value="${sim_mode == 'mock'}">
+          <plugin>mock_components/GenericSystem</plugin>
+        </xacro:if>
+      </hardware>
+      <!-- limits (rad / m) match the URDF joint limits -->
+      <xacro:cs113_position_joint name="waist_joint" lower="${radians(-180)}" upper="${radians(180)}" initial="0.0"/>
+      <xacro:cs113_position_joint name="shoulder_joint" lower="${radians(-30)}" upper="${radians(110)}" initial="0.0"/>
+      <xacro:cs113_position_joint name="elbow_joint" lower="${radians(-10)}" upper="${radians(90)}" initial="0.0"/>
+      <xacro:cs113_position_joint name="wrist_pitch_joint" lower="${radians(-90)}" upper="${radians(90)}" initial="0.0"/>
+      <xacro:cs113_position_joint name="wrist_roll_joint" lower="${radians(-180)}" upper="${radians(180)}" initial="0.0"/>
+      <xacro:cs113_position_joint name="left_finger_joint" lower="0.0" upper="0.025" initial="0.0"/>
+      <xacro:cs113_position_joint name="right_finger_joint" lower="0.0" upper="0.025" initial="0.0"/>
+    </ros2_control>
+  </xacro:unless>
+</robot>

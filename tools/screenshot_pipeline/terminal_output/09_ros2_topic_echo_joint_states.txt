@@ -1,0 +1,42 @@
+ataulah_shah@Ataullah:~/cs113_ws$ ros2 topic echo /joint_states --once --no-daemon
+A message was lost!!!
+	total count change:1
+	total count: 1---
+header:
+  stamp:
+    sec: 90
+    nanosec: 550000000
+  frame_id: base_link
+name:
+- elbow_joint
+- left_finger_joint
+- right_finger_joint
+- shoulder_joint
+- waist_joint
+- wrist_pitch_joint
+- wrist_roll_joint
+position:
+- -1.5358777461645015e-12
+- 2.0955178040333644e-21
+- -6.312587485667844e-23
+- -1.407403979057827e-13
+- 1.0893113125927674e-15
+- -7.795189930633487e-12
+- -2.553059543289179e-14
+velocity:
+- -5.204170427930421e-18
+- 2.7955406240189335e-26
+- -4.1359030627651384e-25
+- 7.318364664277155e-19
+- -4.336808689942018e-19
+- 1.3877787807814457e-17
+- -8.673617379884035e-19
+effort:
+- .nan
+- .nan
+- .nan
+- .nan
+- .nan
+- .nan
+- .nan
+---

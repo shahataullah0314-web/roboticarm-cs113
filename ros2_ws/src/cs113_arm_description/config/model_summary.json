@@ -1,0 +1,382 @@
+{
+  "links": {
+    "base_link": {
+      "mass_kg": 2.51999,
+      "com_m": [
+        0.000172,
+        7e-06,
+        0.059054
+      ],
+      "inertia_kgm2": [
+        [
+          0.015941024,
+          3e-09,
+          8.275e-06
+        ],
+        [
+          3e-09,
+          0.015885078,
+          7.74e-07
+        ],
+        [
+          8.275e-06,
+          7.74e-07,
+          0.028449339
+        ]
+      ]
+    },
+    "turret_link": {
+      "mass_kg": 1.46388,
+      "com_m": [
+        -0.0,
+        0.0,
+        0.13563
+      ],
+      "inertia_kgm2": [
+        [
+          0.012016269,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.004376284,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          0.008515612
+        ]
+      ]
+    },
+    "upper_arm_link": {
+      "mass_kg": 0.80087,
+      "com_m": [
+        -0.000755,
+        -0.04936,
+        0.152066
+      ],
+      "inertia_kgm2": [
+        [
+          0.005137262,
+          2.9853e-05,
+          -3.6721e-05
+        ],
+        [
+          2.9853e-05,
+          0.004044735,
+          0.001525477
+        ],
+        [
+          -3.6721e-05,
+          0.001525477,
+          0.001346738
+        ]
+      ]
+    },
+    "forearm_link": {
+      "mass_kg": 0.16038,
+      "com_m": [
+        -0.00121,
+        -0.012482,
+        0.077496
+      ],
+      "inertia_kgm2": [
+        [
+          0.000565618,
+          2.422e-06,
+          -1.998e-06
+        ],
+        [
+          2.422e-06,
+          0.000508869,
+          0.000104757
+        ],
+        [
+          -1.998e-06,
+          0.000104757,
+          8.4985e-05
+        ]
+      ]
+    },
+    "wrist_link": {
+      "mass_kg": 0.18249,
+      "com_m": [
+        0.000174,
+        1e-06,
+        0.034052
+      ],
+      "inertia_kgm2": [
+        [
+          5.3056e-05,
+          0.0,
+          8e-08
+        ],
+        [
+          0.0,
+          5.2959e-05,
+          -3e-09
+        ],
+        [
+          8e-08,
+          -3e-09,
+          5.3164e-05
+        ]
+      ]
+    },
+    "gripper_base_link": {
+      "mass_kg": 0.12094,
+      "com_m": [
+        -0.017148,
+        -0.004613,
+        0.012613
+      ],
+      "inertia_kgm2": [
+        [
+          5.5191e-05,
+          -1.1888e-05,
+          -1.271e-06
+        ],
+        [
+          -1.1888e-05,
+          6.2961e-05,
+          -3.42e-07
+        ],
+        [
+          -1.271e-06,
+          -3.42e-07,
+          0.000109684
+        ]
+      ]
+    },
+    "left_finger_link": {
+      "mass_kg": 0.01099,
+      "com_m": [
+        -0.0,
+        0.005682,
+        0.042106
+      ],
+      "inertia_kgm2": [
+        [
+          2.67e-06,
+          -0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          3.131e-06,
+          2.65e-07
+        ],
+        [
+          0.0,
+          2.65e-07,
+          8.12e-07
+        ]
+      ]
+    },
+    "right_finger_link": {
+      "mass_kg": 0.01099,
+      "com_m": [
+        -0.0,
+        0.005682,
+        0.042106
+      ],
+      "inertia_kgm2": [
+        [
+          2.67e-06,
+          -0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          3.131e-06,
+          2.65e-07
+        ],
+        [
+          0.0,
+          2.65e-07,
+          8.12e-07
+        ]
+      ]
+    }
+  },
+  "joints": [
+    {
+      "name": "waist_joint",
+      "type": "revolute",
+      "parent": "base_link",
+      "child": "turret_link",
+      "xyz": [
+        0,
+        0,
+        0.08
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "lower": -3.141593,
+      "upper": 3.141593,
+      "effort": 1.68,
+      "velocity": 6.065
+    },
+    {
+      "name": "shoulder_joint",
+      "type": "revolute",
+      "parent": "turret_link",
+      "child": "upper_arm_link",
+      "xyz": [
+        0,
+        0,
+        0.16
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "lower": -0.523599,
+      "upper": 1.919862,
+      "effort": 6.0,
+      "velocity": 1.637
+    },
+    {
+      "name": "elbow_joint",
+      "type": "revolute",
+      "parent": "upper_arm_link",
+      "child": "forearm_link",
+      "xyz": [
+        0,
+        0,
+        0.1907
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "lower": -0.174533,
+      "upper": 1.570796,
+      "effort": 3.0,
+      "velocity": 1.637
+    },
+    {
+      "name": "wrist_pitch_joint",
+      "type": "revolute",
+      "parent": "forearm_link",
+      "child": "wrist_link",
+      "xyz": [
+        0,
+        0,
+        0.1404
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "lower": -1.570796,
+      "upper": 1.570796,
+      "effort": 1.079,
+      "velocity": 7.48
+    },
+    {
+      "name": "wrist_roll_joint",
+      "type": "revolute",
+      "parent": "wrist_link",
+      "child": "gripper_base_link",
+      "xyz": [
+        0,
+        0,
+        0.048
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "lower": -3.141593,
+      "upper": 3.141593,
+      "effort": 0.16,
+      "velocity": 31.416
+    },
+    {
+      "name": "left_finger_joint",
+      "type": "prismatic",
+      "parent": "gripper_base_link",
+      "child": "left_finger_link",
+      "xyz": [
+        0,
+        0,
+        0
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "lower": 0.0,
+      "upper": 0.025,
+      "effort": 53.9,
+      "velocity": 0.0748
+    },
+    {
+      "name": "right_finger_joint",
+      "type": "prismatic",
+      "parent": "gripper_base_link",
+      "child": "right_finger_link",
+      "xyz": [
+        0,
+        0,
+        0
+      ],
+      "rpy": [
+        0,
+        0,
+        3.141593
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "lower": 0.0,
+      "upper": 0.025,
+      "effort": 53.9,
+      "velocity": 0.0748
+    }
+  ],
+  "tcp_offset_m": 0.052000000000000005
+}

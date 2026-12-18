@@ -1,0 +1,8 @@
+ataulah_shah@Ataullah:~/cs113_ws$ ros2 node list --no-daemon
+/arm_controller
+/controller_manager
+/gripper_controller
+/gz_ros_control
+/joint_state_broadcaster
+/robot_state_publisher
+/ros_gz_bridge

@@ -1,0 +1,240 @@
+{
+  "path": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\CS113_Stepper_17HS08-1004S.SLDPRT",
+  "catalogue": {
+    "name": "CS113_Stepper_17HS08-1004S",
+    "body_length": 20.0,
+    "holding_torque_nm": 0.16,
+    "rated_current_a": 1.0,
+    "mass_g": 140.0
+  },
+  "density": 3949.3,
+  "measure": {
+    "bodies": 1,
+    "volume_cm3": 35.449,
+    "mass_g": 140.0,
+    "box_mm": [
+      -21.15,
+      -20.0,
+      -21.15,
+      21.15,
+      20.0,
+      21.15
+    ],
+    "errors": []
+  },
+  "mass": {
+    "mass_kg": 0.14,
+    "volume_m3": 3.544945767023676e-05,
+    "density_kg_m3": 3949.2846774224004,
+    "com_m": [
+      0.00015467373439115542,
+      -0.00949939746026617,
+      -9.439810017460914e-07
+    ],
+    "inertia_com_kgm2": [
+      2.5009652121370993e-05,
+      -1.6025503641957044e-07,
+      2.04412693273446e-11,
+      -1.6025503641957044e-07,
+      3.8799707094902384e-05,
+      -2.899017365637158e-09,
+      2.04412693273446e-11,
+      -2.899017365637158e-09,
+      2.4619259613497176e-05
+    ]
+  },
+  "cylinders": [
+    {
+      "axis_point_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.0
+    },
+    {
+      "axis_point_mm": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 22.0
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -4.5,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -4.5,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -4.5,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -4.5,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -19.2,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -19.2,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -19.2,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -19.2,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -17.7,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -17.7,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -17.7,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -17.7,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    }
+  ],
+  "files": {
+    "step": [
+      "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\STEP\\CS113_Stepper_17HS08-1004S.step",
+      192478
+    ],
+    "stl": [
+      "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\_build\\stl_sw_mm\\CS113_Stepper_17HS08-1004S.STL",
+      118584
+    ]
+  }
+}

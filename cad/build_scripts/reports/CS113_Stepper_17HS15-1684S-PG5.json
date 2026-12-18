@@ -1,0 +1,376 @@
+{
+  "path": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\CS113_Stepper_17HS15-1684S-PG5.SLDPRT",
+  "catalogue": {
+    "motor": "17HS15-1684S",
+    "motor_length": 40.0,
+    "holding_torque_nm": 0.36,
+    "rated_current_a": 1.68,
+    "ratio": 5.18,
+    "efficiency": 0.9,
+    "gearbox_length": 27.3,
+    "stages": 1,
+    "max_permissible_torque_nm": 3.0,
+    "momentary_torque_nm": 5.0,
+    "mass_g": 460.0
+  },
+  "density": 4457.4,
+  "measure": {
+    "bodies": 1,
+    "volume_cm3": 103.199,
+    "mass_g": 460.0,
+    "box_mm": [
+      -21.15,
+      -67.3,
+      -24.15,
+      21.15,
+      20.0,
+      21.15
+    ],
+    "errors": []
+  },
+  "mass": {
+    "mass_kg": 0.4600000000000001,
+    "volume_m3": 0.00010319942566220316,
+    "density_kg_m3": 4457.389147742857,
+    "com_m": [
+      6.986143511375252e-13,
+      -0.03661513798380975,
+      -3.7403685830045296e-05
+    ],
+    "inertia_com_kgm2": [
+      0.00022348033878977843,
+      1.550942536868241e-14,
+      1.0512111026431268e-15,
+      1.550942536868241e-14,
+      0.00011837085297179516,
+      4.3514418475730373e-07,
+      1.0512111026431268e-15,
+      4.3514418475730373e-07,
+      0.00022311967048835944
+    ]
+  },
+  "cylinders": [
+    {
+      "axis_point_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 8.0
+    },
+    {
+      "axis_point_mm": [
+        0.0,
+        -4.0,
+        0.0
+      ],
+      "axis_dir": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "diameter_mm": 34.0
+    },
+    {
+      "axis_point_mm": [
+        0.0,
+        -21.3,
+        0.0
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 36.0
+    },
+    {
+      "axis_point_mm": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 22.0
+    },
+    {
+      "axis_point_mm": [
+        9.899,
+        -6.0,
+        9.899
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        -9.899,
+        -6.0,
+        9.899
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        -9.899,
+        -6.0,
+        -9.899
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        9.899,
+        -6.0,
+        -9.899
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -18.3,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -18.3,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -18.3,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -18.3,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -20.3,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -20.3,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -20.3,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -20.3,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -66.5,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -66.5,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -66.5,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -66.5,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -65.0,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -65.0,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -65.0,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -65.0,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    }
+  ],
+  "files": {
+    "step": [
+      "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\STEP\\CS113_Stepper_17HS15-1684S-PG5.step",
+      294906
+    ],
+    "stl": [
+      "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\_build\\stl_sw_mm\\CS113_Stepper_17HS15-1684S-PG5.STL",
+      197584
+    ]
+  }
+}

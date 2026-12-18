@@ -1,0 +1,402 @@
+{
+  "path": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\CS113_Stepper_17HS19-1684S-PG19.SLDPRT",
+  "catalogue": {
+    "motor": "17HS19-1684S",
+    "motor_length": 48.0,
+    "holding_torque_nm": 0.52,
+    "rated_current_a": 1.68,
+    "ratio": 19.19,
+    "efficiency": 0.8,
+    "gearbox_length": 35.0,
+    "stages": 2,
+    "max_permissible_torque_nm": 3.0,
+    "momentary_torque_nm": 5.0,
+    "mass_g": 560.0
+  },
+  "density": 4481.8,
+  "measure": {
+    "bodies": 1,
+    "volume_cm3": 124.949,
+    "mass_g": 560.0,
+    "box_mm": [
+      -21.15,
+      -83.0,
+      -24.15,
+      21.15,
+      20.0,
+      21.15
+    ],
+    "errors": []
+  },
+  "mass": {
+    "mass_kg": 0.56,
+    "volume_m3": 0.0001249493077359619,
+    "density_kg_m3": 4481.817547828042,
+    "com_m": [
+      6.650331291073311e-13,
+      -0.045600432739955364,
+      -3.089283973265198e-05
+    ],
+    "inertia_com_kgm2": [
+      0.00037259996399968226,
+      2.0750153169176337e-14,
+      1.2180535001854666e-15,
+      2.0750153169176337e-14,
+      0.0001427092770292274,
+      5.486876305175838e-07,
+      1.2180535001854666e-15,
+      5.486876305175838e-07,
+      0.0003722372064457162
+    ]
+  },
+  "cylinders": [
+    {
+      "axis_point_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 8.0
+    },
+    {
+      "axis_point_mm": [
+        0.0,
+        -4.0,
+        0.0
+      ],
+      "axis_dir": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "diameter_mm": 34.0
+    },
+    {
+      "axis_point_mm": [
+        0.0,
+        -16.0,
+        0.0
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 36.0
+    },
+    {
+      "axis_point_mm": [
+        0.0,
+        -17.0,
+        0.0
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 35.0
+    },
+    {
+      "axis_point_mm": [
+        0.0,
+        -29.0,
+        0.0
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 36.0
+    },
+    {
+      "axis_point_mm": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 22.0
+    },
+    {
+      "axis_point_mm": [
+        9.899,
+        -6.0,
+        9.899
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        -9.899,
+        -6.0,
+        9.899
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        -9.899,
+        -6.0,
+        -9.899
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        9.899,
+        -6.0,
+        -9.899
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -26.0,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -26.0,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -26.0,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -26.0,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -28.0,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -28.0,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -28.0,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -28.0,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -82.2,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -82.2,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -82.2,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -82.2,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -80.7,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -80.7,
+        -15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        -15.5,
+        -80.7,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        15.5,
+        -80.7,
+        15.5
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    }
+  ],
+  "files": {
+    "step": [
+      "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\STEP\\CS113_Stepper_17HS19-1684S-PG19.step",
+      306826
+    ],
+    "stl": [
+      "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\_build\\stl_sw_mm\\CS113_Stepper_17HS19-1684S-PG19.STL",
+      212584
+    ]
+  }
+}

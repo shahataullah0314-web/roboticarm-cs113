@@ -1,0 +1,176 @@
+{
+  "path": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\CS113_Servo_MG996R.SLDPRT",
+  "catalogue": {
+    "name": "CS113_Servo_MG996R",
+    "mass_g": 55.0,
+    "stall_torque_kgfcm_6v": 11.0,
+    "stall_torque_kgfcm_4v8": 9.4,
+    "speed_s_per_60deg_6v": 0.14,
+    "speed_s_per_60deg_4v8": 0.17
+  },
+  "density": 1812.9,
+  "measure": {
+    "bodies": 1,
+    "volume_cm3": 30.339,
+    "mass_g": 55.0,
+    "box_mm": [
+      -16.8,
+      -37.0,
+      -9.85,
+      39.05,
+      6.0,
+      9.85
+    ],
+    "errors": []
+  },
+  "mass": {
+    "mass_kg": 0.055,
+    "volume_m3": 3.0338561719615202e-05,
+    "density_kg_m3": 1812.8743382201967,
+    "com_m": [
+      0.01014406960104673,
+      -0.018134599613795262,
+      -1.8403868932003394e-19
+    ],
+    "inertia_com_kgm2": [
+      8.108581578314254e-06,
+      -1.7941908097030128e-07,
+      4.71835979241925e-23,
+      -1.7941908097030128e-07,
+      9.725057531705124e-06,
+      -6.897973210026613e-24,
+      4.71835979241925e-23,
+      -6.897973210026613e-24,
+      1.4363698920604752e-05
+    ]
+  },
+  "cylinders": [
+    {
+      "axis_point_mm": [
+        -13.8,
+        -37.0,
+        0.0
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 4.4
+    },
+    {
+      "axis_point_mm": [
+        34.2,
+        -37.0,
+        0.0
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 4.4
+    },
+    {
+      "axis_point_mm": [
+        0.0,
+        2.2,
+        0.0
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 13.0
+    },
+    {
+      "axis_point_mm": [
+        0.0,
+        6.0,
+        0.0
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 5.9
+    },
+    {
+      "axis_point_mm": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "axis_dir": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.5
+    },
+    {
+      "axis_point_mm": [
+        -6.95,
+        -35.5,
+        6.85
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.2
+    },
+    {
+      "axis_point_mm": [
+        27.35,
+        -35.5,
+        6.85
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.2
+    },
+    {
+      "axis_point_mm": [
+        27.35,
+        -35.5,
+        -6.85
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.2
+    },
+    {
+      "axis_point_mm": [
+        -6.95,
+        -35.5,
+        -6.85
+      ],
+      "axis_dir": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "diameter_mm": 2.2
+    }
+  ],
+  "files": {
+    "step": [
+      "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\STEP\\CS113_Servo_MG996R.step",
+      129909
+    ],
+    "stl": [
+      "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\_build\\stl_sw_mm\\CS113_Servo_MG996R.STL",
+      77284
+    ]
+  }
+}

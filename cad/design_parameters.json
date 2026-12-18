@@ -1,0 +1,330 @@
+{
+  "_note": "CS-113 robotic arm redesign. Millimetres unless noted. Kinematic lengths L1-L3 are taken from the project Progress Report (Links Measurement) so CAD, URDF and the MATLAB rigid-body tree agree. SOLIDWORKS frames: X forward, Y up, Z to the robot's right. ROS frames: X forward, Y left, Z up (ros = Rx(+90deg) * sw).",
+  "kinematics": {
+    "base_height_waist_plane": 80.0,
+    "L1_waist_to_shoulder": 160.0,
+    "L2_shoulder_to_elbow": 190.7,
+    "L3_elbow_to_wrist_pitch": 140.4,
+    "d5_wrist_pitch_to_roll_flange": 48.0,
+    "d6_roll_flange_to_tcp": 52.0,
+    "finger_stroke_each_side": 25.0
+  },
+  "joint_limits_deg": {
+    "waist_joint": [
+      -180,
+      180
+    ],
+    "shoulder_joint": [
+      -30,
+      110
+    ],
+    "elbow_joint": [
+      -10,
+      90
+    ],
+    "wrist_pitch_joint": [
+      -90,
+      90
+    ],
+    "wrist_roll_joint": [
+      -180,
+      180
+    ],
+    "finger_joint_mm": [
+      0,
+      25
+    ],
+    "_sources": "waist 360 deg per report; shoulder/elbow ranges = team Simulink model (140 / 100 deg, same spans as paper table); wrist 180 deg tilt and 360 deg roll per paper table"
+  },
+  "base": {
+    "size": 260.0,
+    "height": 80.0,
+    "wall": 4.0,
+    "corner_radius": 10.0,
+    "center_hole": 22.5,
+    "screw_pcd": 28.0,
+    "screw_hole": 3.4
+  },
+  "waist_bearing": {
+    "od": 150.0,
+    "id": 110.0,
+    "height": 8.0,
+    "type": "lazy-susan / slewing ring envelope"
+  },
+  "turret": {
+    "disc_d": 150.0,
+    "disc_bottom": 8.0,
+    "disc_thickness": 8.0,
+    "hub_d": 36.0,
+    "hub_bottom": 2.0,
+    "hub_bore": 8.0,
+    "cheek_thickness": 8.0,
+    "cheek_gap": 52.0,
+    "cheek_base_width": 90.0,
+    "cheek_top_radius": 30.0,
+    "shoulder_bore": 22.0,
+    "gearbox_screw_holes": "4 x D3.4 on PCD 28 in BOTH cheeks (left set = mirror feature) for the dual shoulder drive"
+  },
+  "upper_arm": {
+    "width_z": 50.0,
+    "depth_x": 50.0,
+    "end_radius": 25.0,
+    "plate": 6.0,
+    "web": 5.0,
+    "boss_top": 22.0,
+    "web_stop_below_elbow": 30.0,
+    "shoulder_bore": 8.0,
+    "elbow_bore": 22.0
+  },
+  "forearm": {
+    "width_z": 36.0,
+    "depth_x": 36.0,
+    "end_radius": 18.0,
+    "plate": 5.0,
+    "web": 5.0,
+    "boss_top": 20.0,
+    "web_stop_below_wrist": 26.0,
+    "elbow_bore": 8.0,
+    "servo_hole": 14.0,
+    "pin_hole": 6.0,
+    "servo_pad_height": 7.8
+  },
+  "wrist": {
+    "block_width_z": 20.0,
+    "block_depth_x": 28.0,
+    "block_top": 22.0,
+    "cup_outer": 48.8,
+    "cup_inner": 42.8,
+    "cup_floor": 6.0,
+    "cup_top": 46.0,
+    "pivot_hole": 6.0,
+    "pocket_floor": 28.0,
+    "cable_slot": {
+      "width": 16.0,
+      "height": 9.0,
+      "side": "-X",
+      "floor": "= cup top - pocket depth (equation)"
+    }
+  },
+  "gripper": {
+    "palm_depth_x": 40.0,
+    "palm_bottom": 3.0,
+    "palm_top": 21.0,
+    "palm_width_z": 84.0,
+    "rail_width": 12.0,
+    "rail_height": 6.0,
+    "shaft_bore": 5.0,
+    "servo_hole": 14.0,
+    "carriage_depth_x": 30.0,
+    "carriage_top": 33.0,
+    "carriage_length_z": 16.0,
+    "blade_depth_x": 20.0,
+    "blade_thickness_z": 8.0,
+    "finger_tip": 72.0,
+    "shaft_bore_depth": 17.5
+  },
+  "actuators": {
+    "_note": "Catalogue purchased parts, modelled natively in SOLIDWORKS from the manufacturers' drawings (GrabCAD/StepperOnline STEP downloads need a login, so they were not used). Frame of each part: origin on the output axis in the mounting face, +Y along the output shaft.",
+    "CS113_Stepper_17HS15-1684S-PG5": {
+      "supplier": "StepperOnline",
+      "part_number": "17HS15-1684S-PG5",
+      "type": "NEMA17 bipolar 1.8 deg, L=40 mm + 1-stage planetary gearbox",
+      "rated_current_a": 1.68,
+      "holding_torque_nm": 0.36,
+      "ratio": 5.18,
+      "efficiency": 0.9,
+      "gearbox_max_permissible_torque_nm": 3.0,
+      "gearbox_momentary_torque_nm": 5.0,
+      "backlash_deg": 3.0,
+      "frame_mm": 42.3,
+      "motor_length_mm": 40.0,
+      "gearbox_length_mm": 27.3,
+      "output_shaft": "D8 x 20 mm, D-flat",
+      "pilot": "D22 x 2 mm",
+      "mounting": "4 x M3 on PCD 28 (45 deg)",
+      "mass_g": 460
+    },
+    "CS113_Stepper_17HS19-1684S-PG19": {
+      "supplier": "StepperOnline",
+      "part_number": "17HS19-1684S-PG19",
+      "type": "NEMA17 bipolar 1.8 deg, L=48 mm + 2-stage planetary gearbox",
+      "rated_current_a": 1.68,
+      "holding_torque_nm": 0.52,
+      "ratio": 19.19,
+      "efficiency": 0.8,
+      "gearbox_max_permissible_torque_nm": 3.0,
+      "gearbox_momentary_torque_nm": 5.0,
+      "backlash_deg": 3.0,
+      "frame_mm": 42.3,
+      "motor_length_mm": 48.0,
+      "gearbox_length_mm": 35.0,
+      "output_shaft": "D8 x 20 mm, D-flat",
+      "pilot": "D22 x 2 mm",
+      "mounting": "4 x M3 on PCD 28 (45 deg)",
+      "mass_g": 560
+    },
+    "CS113_Stepper_17HS08-1004S": {
+      "supplier": "StepperOnline",
+      "part_number": "17HS08-1004S",
+      "type": "NEMA17 pancake bipolar 1.8 deg, L=20 mm, direct drive",
+      "rated_current_a": 1.0,
+      "holding_torque_nm": 0.16,
+      "ratio": 1.0,
+      "efficiency": 1.0,
+      "frame_mm": 42.3,
+      "motor_length_mm": 20.0,
+      "output_shaft": "D5 x 20 mm, D-flat",
+      "pilot": "D22 x 2 mm",
+      "mounting": "4 x M3 on 31 mm square",
+      "mass_g": 140
+    },
+    "CS113_Servo_MG996R": {
+      "supplier": "TowerPro",
+      "part_number": "MG996R",
+      "type": "standard-size metal-gear servo, 180 deg",
+      "stall_torque_kgfcm": {
+        "4.8V": 9.4,
+        "6.0V": 11.0
+      },
+      "speed_s_per_60deg": {
+        "4.8V": 0.17,
+        "6.0V": 0.14
+      },
+      "case_mm": [
+        40.7,
+        19.7,
+        37.0
+      ],
+      "ear_span_mm": 54.0,
+      "ear_hole_spacing_mm": 48.0,
+      "spline": "25T, D5.9",
+      "output_axis_from_case_end_mm": 10.15,
+      "mass_g": 55
+    }
+  },
+  "materials": {
+    "printed_parts": "ABS (SOLIDWORKS library)",
+    "base": "6061 Alloy",
+    "waist_bearing": "Plain Carbon Steel",
+    "actuators": "equivalent density so each purchased part has its catalogue mass"
+  },
+  "colors_rgb": {
+    "_note": "User request: red, green and light colours, no black. Same values are used for the URDF materials.",
+    "CS113_Base": [
+      0.88,
+      0.89,
+      0.91
+    ],
+    "CS113_Waist_Bearing": [
+      0.76,
+      0.78,
+      0.81
+    ],
+    "CS113_Turret": [
+      0.35,
+      0.82,
+      0.42
+    ],
+    "CS113_Upper_Arm": [
+      0.95,
+      0.3,
+      0.3
+    ],
+    "CS113_Forearm": [
+      0.35,
+      0.82,
+      0.42
+    ],
+    "CS113_Wrist": [
+      0.95,
+      0.3,
+      0.3
+    ],
+    "CS113_Gripper_Palm": [
+      0.6,
+      0.88,
+      0.62
+    ],
+    "CS113_Gripper_Finger": [
+      0.96,
+      0.55,
+      0.55
+    ],
+    "CS113_Stepper_17HS15-1684S-PG5": [
+      0.8,
+      0.82,
+      0.85
+    ],
+    "CS113_Stepper_17HS19-1684S-PG19": [
+      0.8,
+      0.82,
+      0.85
+    ],
+    "CS113_Stepper_17HS08-1004S": [
+      0.84,
+      0.86,
+      0.89
+    ],
+    "CS113_Servo_MG996R": [
+      0.93,
+      0.93,
+      0.95
+    ]
+  },
+  "joint_actuation": {
+    "_method": "effort = min(holding torque x ratio x efficiency, gearbox max. permissible torque) x motors on the joint; velocity = 300 rpm motor speed / ratio (24 V supply, microstepping driver: about 1000 full steps/s, where a 1.68 A NEMA17 still gives roughly 80 % of its holding torque). MG996R: stall torque and no-load speed at 6.0 V. Gripper: MG996R driving a module-1, 20-tooth pinion (r = 10 mm) between two racks, so each finger gets T/(2r) and moves at omega*r.",
+    "waist_joint": {
+      "actuator": "1 x StepperOnline 17HS15-1684S-PG5",
+      "part": "CS113_Stepper_17HS15-1684S-PG5",
+      "motors": 1,
+      "output_torque_per_motor_nm": 1.678,
+      "limited_by": "motor holding torque x ratio x efficiency",
+      "effort": 1.68,
+      "velocity": 6.065
+    },
+    "shoulder_joint": {
+      "actuator": "2 x StepperOnline 17HS19-1684S-PG19 (one per turret cheek, same step/dir, mirrored direction)",
+      "part": "CS113_Stepper_17HS19-1684S-PG19",
+      "motors": 2,
+      "output_torque_per_motor_nm": 3.0,
+      "limited_by": "gearbox max. permissible torque",
+      "effort": 6.0,
+      "velocity": 1.637
+    },
+    "elbow_joint": {
+      "actuator": "1 x StepperOnline 17HS19-1684S-PG19",
+      "part": "CS113_Stepper_17HS19-1684S-PG19",
+      "motors": 1,
+      "output_torque_per_motor_nm": 3.0,
+      "limited_by": "gearbox max. permissible torque",
+      "effort": 3.0,
+      "velocity": 1.637
+    },
+    "wrist_pitch_joint": {
+      "actuator": "1 x TowerPro MG996R @ 6.0 V",
+      "part": "CS113_Servo_MG996R",
+      "motors": 1,
+      "effort": 1.079,
+      "velocity": 7.48,
+      "limited_by": "stall torque 11 kgf.cm, no-load speed 0.14 s/60 deg"
+    },
+    "wrist_roll_joint": {
+      "actuator": "1 x StepperOnline 17HS08-1004S (direct drive)",
+      "part": "CS113_Stepper_17HS08-1004S",
+      "motors": 1,
+      "output_torque_per_motor_nm": 0.16,
+      "limited_by": "motor holding torque x ratio x efficiency",
+      "effort": 0.16,
+      "velocity": 31.416
+    },
+    "finger_joints": {
+      "actuator": "1 x TowerPro MG996R @ 6.0 V + rack and pinion (r = 10 mm)",
+      "part": "CS113_Servo_MG996R",
+      "motors": 1,
+      "effort": 53.9,
+      "velocity": 0.0748,
+      "pinion_pitch_radius_m": 0.01,
+      "stroke_check": "25 mm per finger = 143 deg of servo travel (MG996R: 180 deg)"
+    }
+  }
+}

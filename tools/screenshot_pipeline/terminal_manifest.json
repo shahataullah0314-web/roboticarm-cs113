@@ -1,0 +1,66 @@
+[
+ {
+  "path": "/mnt/c/Users/Ataulah Shah/Downloads/vieopro/Untitled project/cs113_views_6oj_d3ha/terminal/00_ros2_launch_gazebo_launch_py.txt",
+  "label": "Terminal: ros2 launch cs113_arm_description gazebo.launch.py rviz:=false",
+  "lexer": "text",
+  "linenos": false,
+  "prefix": "CS113_Terminal",
+  "kind": "terminal output"
+ },
+ {
+  "path": "/mnt/c/Users/Ataulah Shah/Downloads/vieopro/Untitled project/cs113_views_6oj_d3ha/terminal/01_ros2_pkg_prefix.txt",
+  "label": "Terminal: ros2 pkg prefix cs113_arm_description",
+  "lexer": "text",
+  "linenos": false,
+  "prefix": "CS113_Terminal",
+  "kind": "terminal output"
+ },
+ {
+  "path": "/mnt/c/Users/Ataulah Shah/Downloads/vieopro/Untitled project/cs113_views_6oj_d3ha/terminal/04_ros2_node_list.txt",
+  "label": "Terminal: ros2 node list --no-daemon",
+  "lexer": "text",
+  "linenos": false,
+  "prefix": "CS113_Terminal",
+  "kind": "terminal output"
+ },
+ {
+  "path": "/mnt/c/Users/Ataulah Shah/Downloads/vieopro/Untitled project/cs113_views_6oj_d3ha/terminal/05_ros2_topic_list.txt",
+  "label": "Terminal: ros2 topic list --no-daemon -t",
+  "lexer": "text",
+  "linenos": false,
+  "prefix": "CS113_Terminal",
+  "kind": "terminal output"
+ },
+ {
+  "path": "/mnt/c/Users/Ataulah Shah/Downloads/vieopro/Untitled project/cs113_views_6oj_d3ha/terminal/07_gz_model_list.txt",
+  "label": "Terminal: gz model --list",
+  "lexer": "text",
+  "linenos": false,
+  "prefix": "CS113_Terminal",
+  "kind": "terminal output"
+ },
+ {
+  "path": "/mnt/c/Users/Ataulah Shah/Downloads/vieopro/Untitled project/cs113_views_6oj_d3ha/terminal/08_gz_topic_list.txt",
+  "label": "Terminal: gz topic -l",
+  "lexer": "text",
+  "linenos": false,
+  "prefix": "CS113_Terminal",
+  "kind": "terminal output"
+ },
+ {
+  "path": "/mnt/c/Users/Ataulah Shah/Downloads/vieopro/Untitled project/cs113_views_6oj_d3ha/terminal/09_ros2_topic_echo_joint_states.txt",
+  "label": "Terminal: ros2 topic echo /joint_states --once --no-daemon",
+  "lexer": "text",
+  "linenos": false,
+  "prefix": "CS113_Terminal",
+  "kind": "terminal output"
+ },
+ {
+  "path": "/mnt/c/Users/Ataulah Shah/Downloads/vieopro/Untitled project/cs113_views_6oj_d3ha/terminal/11_joint_log_commanded_vs_measured.txt",
+  "label": "Terminal: 11_joint_log_commanded_vs_measured",
+  "lexer": "text",
+  "linenos": false,
+  "prefix": "CS113_Terminal",
+  "kind": "terminal output"
+ }
+]

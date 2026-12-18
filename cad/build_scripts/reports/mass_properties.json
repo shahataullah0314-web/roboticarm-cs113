@@ -1,0 +1,434 @@
+{
+  "CS113_Base": {
+    "stl": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\_build\\stl_sw_mm\\CS113_Base.STL",
+    "stl_bytes": 64984,
+    "step": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\STEP\\CS113_Base.step",
+    "material": [
+      "6061 Alloy",
+      "SOLIDWORKS Materials"
+    ],
+    "mass_kg": 1.550299521983071,
+    "volume_m3": 0.0005741850081418782,
+    "density": 2700,
+    "com_m": [
+      0.0002801353946602133,
+      0.05668792134098334,
+      -7.110256991407066e-17
+    ],
+    "inertia_com_kgm2": [
+      0.01410879100060182,
+      -7.2474602464770325e-06,
+      -4.14054685109336e-18,
+      -7.2474602464770325e-06,
+      0.026126503127484144,
+      3.381672781628773e-18,
+      -4.14054685109336e-18,
+      3.381672781628773e-18,
+      0.014053160036294518
+    ],
+    "box_mm": [
+      -130,
+      0,
+      -130,
+      130,
+      80,
+      130
+    ]
+  },
+  "CS113_Waist_Bearing": {
+    "stl": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\_build\\stl_sw_mm\\CS113_Waist_Bearing.STL",
+    "stl_bytes": 22884,
+    "step": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\STEP\\CS113_Waist_Bearing.step",
+    "material": [
+      "Plain Carbon Steel",
+      "SOLIDWORKS Materials"
+    ],
+    "mass_kg": 0.509691992118408,
+    "volume_m3": 6.534512719466769e-05,
+    "density": 7800.000000000001,
+    "com_m": [
+      0,
+      0.003999999999999999,
+      -5.233738949671343e-18
+    ],
+    "inertia_com_kgm2": [
+      0.001104927290247355,
+      9.830693572476467e-37,
+      6.850890689121103e-36,
+      9.830693572476467e-37,
+      0.002204417865912114,
+      -1.0805801486268127e-36,
+      6.850890689121103e-36,
+      -1.0805801486268127e-36,
+      0.0011049272902473554
+    ],
+    "box_mm": [
+      -75,
+      0,
+      -75,
+      75,
+      8,
+      75
+    ]
+  },
+  "CS113_Turret": {
+    "stl": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\_build\\stl_sw_mm\\CS113_Turret.STL",
+    "stl_bytes": 121084,
+    "step": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\STEP\\CS113_Turret.step",
+    "material": [
+      "ABS",
+      "SOLIDWORKS Materials"
+    ],
+    "mass_kg": 0.3438820860990159,
+    "volume_m3": 0.0003371393000970744,
+    "density": 1020,
+    "com_m": [
+      -1.307362236535371e-17,
+      0.056360744999856195,
+      7.458724217073337e-18
+    ],
+    "inertia_com_kgm2": [
+      0.0013501906697956346,
+      -9.719884071223591e-20,
+      1.4885638642532098e-11,
+      -9.719884071223591e-20,
+      0.0006745608766584609,
+      9.660923772947152e-20,
+      1.4885638642532098e-11,
+      9.660923772947152e-20,
+      0.0012665634528546345
+    ],
+    "box_mm": [
+      -75,
+      2,
+      -75,
+      75,
+      190,
+      75
+    ]
+  },
+  "CS113_Upper_Arm": {
+    "stl": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\_build\\stl_sw_mm\\CS113_Upper_Arm.STL",
+    "stl_bytes": 69484,
+    "step": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\STEP\\CS113_Upper_Arm.step",
+    "material": [
+      "ABS",
+      "SOLIDWORKS Materials"
+    ],
+    "mass_kg": 0.24087156194378442,
+    "volume_m3": 0.0002361485901409651,
+    "density": 1020,
+    "com_m": [
+      -0.002510887317371035,
+      0.062318569266080655,
+      -2.0300011357697337e-05
+    ],
+    "inertia_com_kgm2": [
+      0.0011500339236371383,
+      -1.7558248500305928e-05,
+      -1.2277474274147822e-08,
+      -1.7558248500305928e-05,
+      0.0001334470469843428,
+      -6.27746096851791e-07,
+      -1.2277474274147822e-08,
+      -6.27746096851791e-07,
+      0.0011263271624821223
+    ],
+    "box_mm": [
+      -25,
+      -25,
+      -25,
+      25,
+      215.7,
+      25
+    ]
+  },
+  "CS113_Forearm": {
+    "stl": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\_build\\stl_sw_mm\\CS113_Forearm.STL",
+    "stl_bytes": 36684,
+    "step": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\STEP\\CS113_Forearm.step",
+    "material": [
+      "ABS",
+      "SOLIDWORKS Materials"
+    ],
+    "mass_kg": 0.10538489980087327,
+    "volume_m3": 0.00010331852921654243,
+    "density": 1020,
+    "com_m": [
+      -0.0018410637611897425,
+      0.04996009833407183,
+      0.00013720542560338828
+    ],
+    "inertia_com_kgm2": [
+      0.0002714209771173654,
+      -3.3448912379919025e-06,
+      2.6620640581305002e-08,
+      -3.3448912379919025e-06,
+      2.992426395221193e-05,
+      4.783396440046233e-07,
+      2.6620640581305002e-08,
+      4.783396440046233e-07,
+      0.0002660174007334201
+    ],
+    "box_mm": [
+      -18,
+      -18,
+      -18,
+      18,
+      158.4,
+      25.8
+    ]
+  },
+  "CS113_Wrist": {
+    "stl": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\_build\\stl_sw_mm\\CS113_Wrist.STL",
+    "stl_bytes": 14684,
+    "step": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\STEP\\CS113_Wrist.step",
+    "material": [
+      "ABS",
+      "SOLIDWORKS Materials"
+    ],
+    "mass_kg": 0.04249470442185763,
+    "volume_m3": 4.166147492338984e-05,
+    "density": 1019.9999999999999,
+    "com_m": [
+      0.00023745678755232694,
+      0.019397847407452696,
+      -1.966866981587097e-18
+    ],
+    "inertia_com_kgm2": [
+      1.614980932337038e-05,
+      1.3220931467090326e-07,
+      2.6373601184138545e-22,
+      1.3220931467090326e-07,
+      1.4363740996283765e-05,
+      -1.8083402548802236e-21,
+      2.6373601184138545e-22,
+      -1.8083402548802236e-21,
+      1.644385779651165e-05
+    ],
+    "box_mm": [
+      -24.4,
+      -14,
+      -24.4,
+      24.4,
+      46,
+      24.4
+    ]
+  },
+  "CS113_Gripper_Palm": {
+    "stl": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\_build\\stl_sw_mm\\CS113_Gripper_Palm.STL",
+    "stl_bytes": 16484,
+    "step": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\STEP\\CS113_Gripper_Palm.step",
+    "material": [
+      "ABS",
+      "SOLIDWORKS Materials"
+    ],
+    "mass_kg": 0.06593790806131969,
+    "volume_m3": 6.464500790325459e-05,
+    "density": 1020.0000000000001,
+    "com_m": [
+      0.00035719240747006587,
+      0.013124014139388223,
+      8.965546118568177e-20
+    ],
+    "inertia_com_kgm2": [
+      4.2341999839029244e-05,
+      -2.647336563756001e-08,
+      -6.182948461878837e-22,
+      -2.647336563756001e-08,
+      4.7805025662989516e-05,
+      -1.0538395489768788e-21,
+      -6.182948461878837e-22,
+      -1.0538395489768788e-21,
+      1.0384923320503768e-05
+    ],
+    "box_mm": [
+      -20,
+      3,
+      -42,
+      20,
+      27,
+      42
+    ]
+  },
+  "CS113_Gripper_Finger": {
+    "stl": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\_build\\stl_sw_mm\\CS113_Gripper_Finger.STL",
+    "stl_bytes": 2284,
+    "step": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\STEP\\CS113_Gripper_Finger.step",
+    "material": [
+      "ABS",
+      "SOLIDWORKS Materials"
+    ],
+    "mass_kg": 0.010985318400000001,
+    "volume_m3": 1.0769920000000001e-05,
+    "density": 1020,
+    "com_m": [
+      -1.1712718703048556e-18,
+      0.04210570477775137,
+      -0.005682434038507252
+    ],
+    "inertia_com_kgm2": [
+      2.670075644569589e-06,
+      -2.687831350349987e-23,
+      -6.977662837476883e-23,
+      -2.687831350349987e-23,
+      8.120734303051636e-07,
+      2.6463044092227273e-07,
+      -6.977662837476883e-23,
+      2.6463044092227273e-07,
+      3.131448907128425e-06
+    ],
+    "box_mm": [
+      -15,
+      21,
+      -16,
+      15,
+      72,
+      0
+    ]
+  },
+  "CS113_Stepper_17HS15-1684S-PG5": {
+    "stl": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\_build\\stl_sw_mm\\CS113_Stepper_17HS15-1684S-PG5.STL",
+    "stl_bytes": 197584,
+    "step": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\STEP\\CS113_Stepper_17HS15-1684S-PG5.step",
+    "material": [
+      "",
+      ""
+    ],
+    "mass_kg": 0.46000000000000013,
+    "volume_m3": 0.00010319942566220317,
+    "density": 4457.389147742857,
+    "com_m": [
+      6.986143571490454e-13,
+      -0.03661513798380974,
+      -3.740368583004555e-05
+    ],
+    "inertia_com_kgm2": [
+      0.00022348033878977843,
+      1.550942462921117e-14,
+      1.0512113022781788e-15,
+      1.550942462921117e-14,
+      0.00011837085297179514,
+      4.3514418475730373e-07,
+      1.0512113022781788e-15,
+      4.3514418475730373e-07,
+      0.00022311967048835933
+    ],
+    "box_mm": [
+      -21.15,
+      -67.3,
+      -24.15,
+      21.15,
+      20,
+      21.15
+    ]
+  },
+  "CS113_Stepper_17HS19-1684S-PG19": {
+    "stl": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\_build\\stl_sw_mm\\CS113_Stepper_17HS19-1684S-PG19.STL",
+    "stl_bytes": 212584,
+    "step": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\STEP\\CS113_Stepper_17HS19-1684S-PG19.step",
+    "material": [
+      "",
+      ""
+    ],
+    "mass_kg": 0.56,
+    "volume_m3": 0.0001249493077359619,
+    "density": 4481.817547828042,
+    "com_m": [
+      6.650331291073311e-13,
+      -0.045600432739955364,
+      -3.089283973265198e-05
+    ],
+    "inertia_com_kgm2": [
+      0.00037259996399968226,
+      2.0750153169176337e-14,
+      1.2180535001854666e-15,
+      2.0750153169176337e-14,
+      0.0001427092770292274,
+      5.486876305175838e-07,
+      1.2180535001854666e-15,
+      5.486876305175838e-07,
+      0.0003722372064457162
+    ],
+    "box_mm": [
+      -21.15,
+      -83,
+      -24.15,
+      21.15,
+      20,
+      21.15
+    ]
+  },
+  "CS113_Stepper_17HS08-1004S": {
+    "stl": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\_build\\stl_sw_mm\\CS113_Stepper_17HS08-1004S.STL",
+    "stl_bytes": 118584,
+    "step": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\STEP\\CS113_Stepper_17HS08-1004S.step",
+    "material": [
+      "",
+      ""
+    ],
+    "mass_kg": 0.14000000000000004,
+    "volume_m3": 3.5449457670236763e-05,
+    "density": 3949.284677422401,
+    "com_m": [
+      0.00015467373439115564,
+      -0.00949939746026617,
+      -9.439810017455625e-07
+    ],
+    "inertia_com_kgm2": [
+      2.5009652121370993e-05,
+      -1.6025503641956988e-07,
+      2.0441269327243858e-11,
+      -1.6025503641956988e-07,
+      3.8799707094902384e-05,
+      -2.899017365636336e-09,
+      2.0441269327243858e-11,
+      -2.899017365636336e-09,
+      2.4619259613497173e-05
+    ],
+    "box_mm": [
+      -21.15,
+      -20,
+      -21.15,
+      21.15,
+      20,
+      21.15
+    ]
+  },
+  "CS113_Servo_MG996R": {
+    "stl": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\_build\\stl_sw_mm\\CS113_Servo_MG996R.STL",
+    "stl_bytes": 77284,
+    "step": "C:\\Users\\Ataulah Shah\\Downloads\\vieopro\\Untitled project\\CAD_Redesign\\STEP\\CS113_Servo_MG996R.step",
+    "material": [
+      "",
+      ""
+    ],
+    "mass_kg": 0.05500000000000001,
+    "volume_m3": 3.0338561719615205e-05,
+    "density": 1812.8743382201967,
+    "com_m": [
+      0.01014406960104673,
+      -0.018134599613795262,
+      -1.6099304087161104e-19
+    ],
+    "inertia_com_kgm2": [
+      8.108581578314252e-06,
+      -1.7941908097030133e-07,
+      5.694827955691821e-23,
+      -1.7941908097030133e-07,
+      9.725057531705124e-06,
+      2.9452460708916777e-23,
+      5.694827955691821e-23,
+      2.9452460708916777e-23,
+      1.4363698920604749e-05
+    ],
+    "box_mm": [
+      -16.8,
+      -37,
+      -9.85,
+      39.05,
+      6,
+      9.85
+    ]
+  }
+}

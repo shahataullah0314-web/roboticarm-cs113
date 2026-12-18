@@ -1,0 +1,8 @@
+ataulah_shah@Ataullah:~/cs113_ws$ gz model --list
+
+Requesting state for world [cs113_world]...
+
+Available models:
+    - ground_plane
+    - target_cube
+    - cs113_arm
