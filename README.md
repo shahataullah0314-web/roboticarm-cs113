@@ -28,17 +28,20 @@ servos) and turned into a **ROS 2 Jazzy** description package that runs in **RVi
 
 ## Quick start (Ubuntu 24.04, ROS 2 Jazzy)
 
+New to ROS 2, or setting up a new computer (including Windows with WSL)? Follow
+[`docs/CS113_ROS2_Quick_Start_Guide.pdf`](docs/CS113_ROS2_Quick_Start_Guide.pdf): it installs ROS 2 Jazzy and Gazebo
+and then runs the arm, step by step. With ROS 2 Jazzy already installed:
+
 ```bash
-sudo apt install -y ros-jazzy-xacro ros-jazzy-joint-state-publisher-gui ros-jazzy-ros2-control \
-  ros-jazzy-ros2-controllers ros-jazzy-ros-gz ros-jazzy-gz-ros2-control
-mkdir -p ~/cs113_ws/src
-cp -r ros2_ws/src/cs113_arm_description ~/cs113_ws/src/      # run inside this repository
-cd ~/cs113_ws && source /opt/ros/jazzy/setup.bash
+sudo apt install -y ros-jazzy-ros-gz ros-jazzy-gz-ros2-control ros-jazzy-ros2-control \
+  ros-jazzy-ros2-controllers ros-jazzy-xacro ros-jazzy-joint-state-publisher-gui
+cd ~ && git clone --depth 1 https://github.com/shahataullah0314-web/roboticarm-cs113.git
+cd ~/roboticarm-cs113/ros2_ws && source /opt/ros/jazzy/setup.bash
 colcon build --symlink-install && source install/setup.bash
 
 ros2 launch cs113_arm_description display.launch.py           # RViz2 + joint sliders
 ros2 launch cs113_arm_description gazebo.launch.py            # Gazebo + controllers + RViz2
-ros2 run cs113_arm_description arm_demo.py --ros-args -p use_sim_time:=true   # pick-and-place demo
+ros2 run cs113_arm_description arm_demo.py --ros-args -p use_sim_time:=true   # pick-and-place demo (second terminal)
 ```
 
 Add `gui:=false` to run Gazebo without its window. The demo reports every step, stops with exit code 1 when a goal
@@ -68,7 +71,7 @@ ros2 action send_goal /gripper_controller/follow_joint_trajectory control_msgs/a
 
 | Document | What it covers |
 |---|---|
-| [`docs/CS113_ROS2_Quick_Start_Guide.pdf`](docs/CS113_ROS2_Quick_Start_Guide.pdf) | 11 pages for ROS 2 beginners: setup, RViz2, Gazebo, ready-made pose commands, gripper, demo, troubleshooting |
+| [`docs/CS113_ROS2_Quick_Start_Guide.pdf`](docs/CS113_ROS2_Quick_Start_Guide.pdf) | 13 pages for beginners on a new computer: install Ubuntu (WSL on Windows), ROS 2 Jazzy and Gazebo, download and build this project, then RViz2, Gazebo, poses, gripper, demo, troubleshooting |
 | [`docs/CS113_ROS2_Technical_Guide.pdf`](docs/CS113_ROS2_Technical_Guide.pdf) | 50 pages: architecture, kinematics, units and scales, dimensioned drawings, every file and command with real output |
 | [`docs/CS113_Robotic_Arm_Complete_Report.pdf`](docs/CS113_Robotic_Arm_Complete_Report.pdf) | 74-page illustrated report: design review, parts, actuators, Gazebo/RViz2 galleries, gripper test, code |
 | [`docs/GRIPPER_FIX_VERIFICATION.md`](docs/GRIPPER_FIX_VERIFICATION.md) | Why the fingers did not move in Gazebo, the fix, and the measured before/after tests |
