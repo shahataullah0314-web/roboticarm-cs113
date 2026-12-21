@@ -29,16 +29,36 @@ servos) and turned into a **ROS 2 Jazzy** description package that runs in **RVi
 ## Quick start (Ubuntu 24.04, ROS 2 Jazzy)
 
 New to ROS 2, or setting up a new computer (including Windows with WSL)? Follow
-[`docs/CS113_ROS2_Quick_Start_Guide.pdf`](docs/CS113_ROS2_Quick_Start_Guide.pdf): it installs ROS 2 Jazzy and Gazebo
-and then runs the arm, step by step. With ROS 2 Jazzy already installed:
+[`docs/CS113_ROS2_Quick_Start_Guide.pdf`](docs/CS113_ROS2_Quick_Start_Guide.pdf). With ROS 2 Jazzy already installed:
 
 ```bash
 sudo apt install -y ros-jazzy-ros-gz ros-jazzy-gz-ros2-control ros-jazzy-ros2-control \
   ros-jazzy-ros2-controllers ros-jazzy-xacro ros-jazzy-joint-state-publisher-gui
-cd ~ && git clone --depth 1 https://github.com/shahataullah0314-web/roboticarm-cs113.git
-cd ~/roboticarm-cs113/ros2_ws && source /opt/ros/jazzy/setup.bash
-colcon build --symlink-install && source install/setup.bash
+cd ~ && git clone --depth 1 --filter=blob:none --sparse https://github.com/shahataullah0314-web/roboticarm-cs113.git
+cd ~/roboticarm-cs113 && git sparse-checkout set ros2_ws cad docs tools
+cd ~/roboticarm-cs113/ros2_ws && source /opt/ros/jazzy/setup.bash && colcon build --symlink-install
+```
 
+### Short commands: `cs113`
+
+One-time: `echo "alias cs113='$HOME/roboticarm-cs113/cs113.sh'" >> ~/.bashrc && source ~/.bashrc`
+
+```bash
+cs113 gz_sim                        # terminal 1: Gazebo + RViz2
+cs113 setup_point_loc_p 0.26 0 0    # terminal 2: pick point (x forward, y left, z = 0, metres)
+cs113 setup_point_loc_d 0 0.26 0    # drop point
+cs113 demo                          # put the box on the pick point, fetch it, drop it
+cs113 help                          # all commands: points, cube_loc, rst, rviz, test
+```
+
+For the demo, keep each point 0.24 to 0.31 m from the base: one axis up to ±0.31, equal diagonal up to ±0.219.
+The point commands accept 0.22 to 0.32 m, but the demo checks every arm pose and refuses unreachable motion
+before moving. One-page guide: [`docs/CS113_My_Commands.pdf`](docs/CS113_My_Commands.pdf)
+(slides: [`docs/CS113_My_Commands.pptx`](docs/CS113_My_Commands.pptx)).
+
+### Long commands (same package)
+
+```bash
 ros2 launch cs113_arm_description display.launch.py           # RViz2 + joint sliders
 ros2 launch cs113_arm_description gazebo.launch.py            # Gazebo + controllers + RViz2
 ros2 run cs113_arm_description arm_demo.py --ros-args -p use_sim_time:=true   # pick-and-place demo (second terminal)
@@ -79,6 +99,7 @@ ros2 action send_goal /gripper_controller/follow_joint_trajectory control_msgs/a
 
 | Document | What it covers |
 |---|---|
+| [`docs/CS113_My_Commands.pdf`](docs/CS113_My_Commands.pdf) | 2 pages: the short `cs113` commands, pick/drop points and their limits, tested examples, first-time setup (slides: [`docs/CS113_My_Commands.pptx`](docs/CS113_My_Commands.pptx)) |
 | [`docs/CS113_ROS2_Quick_Start_Guide.pdf`](docs/CS113_ROS2_Quick_Start_Guide.pdf) | 13 pages for beginners on a new computer: install Ubuntu (WSL on Windows), ROS 2 Jazzy and Gazebo, download and build this project, then RViz2, Gazebo, poses, gripper, demo, troubleshooting |
 | [`docs/CS113_ROS2_Technical_Guide.pdf`](docs/CS113_ROS2_Technical_Guide.pdf) | 50 pages: architecture, kinematics, units and scales, dimensioned drawings, every file and command with real output |
 | [`docs/CS113_Robotic_Arm_Complete_Report.pdf`](docs/CS113_Robotic_Arm_Complete_Report.pdf) | 74-page illustrated report: design review, parts, actuators, Gazebo/RViz2 galleries, gripper test, code |
