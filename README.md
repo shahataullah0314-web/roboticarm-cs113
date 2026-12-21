@@ -47,13 +47,17 @@ One-time: `echo "alias cs113='$HOME/roboticarm-cs113/cs113.sh'" >> ~/.bashrc && 
 cs113 gz_sim                        # terminal 1: Gazebo + RViz2
 cs113 setup_point_loc_p 0.26 0 0    # terminal 2: pick point (x forward, y left, z = 0, metres)
 cs113 setup_point_loc_d 0 0.26 0    # drop point
-cs113 demo                          # put the box on the pick point, fetch it, drop it
-cs113 help                          # all commands: points, cube_loc, rst, rviz, test
+cs113 ad_bx bin1                    # optional: open tray (inner 14 x 14 cm) on the drop point
+cs113 demo                          # put the cube on the pick point, fetch it, drop it (into the tray)
+cs113 ad_obj obj1 0.20 -0.15        # extra 4 x 4 x 4 cm object; cs113 obj_sz 1 2 1 resizes it (cm)
+cs113 fast                          # RViz2 + joint sliders without Gazebo, 10 fps (cs113 rviz: 30 fps)
+cs113 help                          # all commands
 ```
 
 For the demo, keep each point 0.24 to 0.31 m from the base: one axis up to ±0.31, equal diagonal up to ±0.219.
 The point commands accept 0.22 to 0.32 m, but the demo checks every arm pose and refuses unreachable motion
-before moving. One-page guide: [`docs/CS113_My_Commands.pdf`](docs/CS113_My_Commands.pdf)
+before moving. Objects must fit the gripper: smallest side ≤ 4 cm, largest ≤ 8 cm, height ≤ 6 cm.
+Command guide: [`docs/CS113_My_Commands.pdf`](docs/CS113_My_Commands.pdf)
 (slides: [`docs/CS113_My_Commands.pptx`](docs/CS113_My_Commands.pptx)).
 
 ### Long commands (same package)
@@ -99,7 +103,7 @@ ros2 action send_goal /gripper_controller/follow_joint_trajectory control_msgs/a
 
 | Document | What it covers |
 |---|---|
-| [`docs/CS113_My_Commands.pdf`](docs/CS113_My_Commands.pdf) | 2 pages: the short `cs113` commands, pick/drop points and their limits, tested examples, first-time setup (slides: [`docs/CS113_My_Commands.pptx`](docs/CS113_My_Commands.pptx)) |
+| [`docs/CS113_My_Commands.pdf`](docs/CS113_My_Commands.pdf) | 3 pages: every short `cs113` command, pick/drop points and their limits, trays and objects, tested examples, first-time setup (slides: [`docs/CS113_My_Commands.pptx`](docs/CS113_My_Commands.pptx)) |
 | [`docs/CS113_ROS2_Quick_Start_Guide.pdf`](docs/CS113_ROS2_Quick_Start_Guide.pdf) | 13 pages for beginners on a new computer: install Ubuntu (WSL on Windows), ROS 2 Jazzy and Gazebo, download and build this project, then RViz2, Gazebo, poses, gripper, demo, troubleshooting |
 | [`docs/CS113_ROS2_Technical_Guide.pdf`](docs/CS113_ROS2_Technical_Guide.pdf) | 50 pages: architecture, kinematics, units and scales, dimensioned drawings, every file and command with real output |
 | [`docs/CS113_Robotic_Arm_Complete_Report.pdf`](docs/CS113_Robotic_Arm_Complete_Report.pdf) | 74-page illustrated report: design review, parts, actuators, Gazebo/RViz2 galleries, gripper test, code |

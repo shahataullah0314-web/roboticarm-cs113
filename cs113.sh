@@ -1,21 +1,27 @@
 #!/usr/bin/env bash
-# CS-113 foreground commands for ROS 2 Jazzy / Gazebo Harmonic.
+# CS-113 short commands for ROS 2 Jazzy / Gazebo Harmonic.
 # In Bash: alias cs113="$HOME/roboticarm-cs113/cs113.sh"
 root=$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")
 custom="$root/cs113_custom.py"
+objects="$root/cs113_objects.py"
 
 usage() {
     cat <<'HELP'
 CS-113   |   Gazebo simulation
   cs113 gz_sim                       start Gazebo and RViz2 (terminal 1)
-  cs113 demo                         move the main cube from pick to drop (terminal 2)
+  cs113 demo                         move the green cube from pick to drop (terminal 2)
   cs113 setup_point_loc_p X Y 0      save the pick point in metres
   cs113 setup_point_loc_d X Y 0      save the drop point in metres
-  cs113 points                       show the saved floor coordinates
-  cs113 cube_loc [cube_2]            read the live model pose in Gazebo
-  cs113 rst                          reset the main cube, not the saved points
-  cs113 rviz                         use the sliders instead of Gazebo
-  cs113 test                         run the gripper test from a fresh simulation
+  cs113 points                       show the saved pick and drop points
+  cs113 cube_loc [NAME]              live pose of the green cube (or of a tray/object)
+  cs113 rst                          put the green cube back at 0.26 0
+  cs113 ad_bx NAME [X Y]             add an open tray (default: drop point)
+  cs113 ad_obj NAME [X Y]            add a 4x4x4 cm object (default: pick point)
+  cs113 obj_sz [NAME] X Y Z          resize the last (or named) object, in cm
+  cs113 test                         gripper test on a fresh simulation
+CS-113   |   RViz2 + joint sliders (no Gazebo)
+  cs113 fast                         light settings: 10 fps, small window
+  cs113 rviz   (= cs113 sliders)     normal settings: 30 fps, big window
 Points: x forward, y left, z=0. Input radius 0.22-0.32 m; use 0.24-0.31 m for the demo.
 HELP
 }
@@ -30,7 +36,7 @@ case "$command" in
     points)             exec python3 "$custom" show ;;
     setup_point_loc_p)  exec python3 "$custom" p "$@" ;;
     setup_point_loc_d)  exec python3 "$custom" d "$@" ;;
-    gz_sim|demo|cube_loc|rst|rviz|test) ;;
+    gz_sim|demo|cube_loc|rst|rviz|sliders|fast|test|ad_bx|ad_obj|obj_sz) ;;
     *)                  usage >&2; exit 2 ;;
 esac
 
@@ -51,10 +57,12 @@ export FASTDDS_BUILTIN_TRANSPORTS=${FASTDDS_BUILTIN_TRANSPORTS:-SHM}
 
 case "$command" in
     gz_sim)    exec ros2 launch cs113_arm_description gazebo.launch.py "$@" ;;
-    rviz)      exec ros2 launch cs113_arm_description display.launch.py "$@" ;;
+    rviz|sliders) exec ros2 launch cs113_arm_description display.launch.py gui:=true "$@" ;;
+    fast)      exec ros2 launch "$root/cs113_fast.launch.py" "$@" ;;
     demo)      exec python3 "$custom" run --ros-args -p use_sim_time:=true ;;
     rst)       exec python3 "$custom" rst ;;
     cube_loc)  exec gz model -m "${1:-target_cube}" -p ;;
+    ad_bx|ad_obj|obj_sz) exec python3 "$objects" "$command" "$@" ;;
     test)
         test_script="$root/tools/gazebo_gripper_test.py"
         if [[ ! -f "$test_script" ]]; then

@@ -3,6 +3,7 @@
 
 Input is a floor point in metres: X forward, Y left, Z zero. The saved point
 is not the cube centre. Run via cs113.sh; see README.md for the short commands.
+A tray added with cs113 ad_bx on the drop point is used automatically.
 """
 
 import json
@@ -21,6 +22,8 @@ LIMITS_DEG = ((-30, 110), (-10, 90), (-90, 90))
 LIFT, APPROACH = 0.120, 0.110
 GRASP, PLACE = 0.032, 0.034
 CUBE_HALF = 0.020
+OBJECTS = Path.home() / '.cs113_objects.json'   # trays and objects added by cs113 ad_bx / ad_obj
+TRAY_FLOOR = 0.005                              # tray floor thickness (m)
 
 
 def check(name, point):
@@ -87,8 +90,11 @@ def pose(point, height, roll):
     return [math.atan2(y, x), shoulder, elbow, pitch, roll]
 
 
-def plan(points):
-    """Validate all 13 step endpoints before moving either the cube or the arm."""
+def plan(points, floor=0.0):
+    """Validate all 13 step endpoints before moving either the cube or the arm.
+
+    floor: height of a tray floor under the drop point (0 when dropping on the ground).
+    """
     pick, drop = points['p'], points['d']
     # The cube starts aligned with the world. Close across faces, not corners.
     # The four equivalent wrist rolls are separated by 90 degrees.
@@ -113,7 +119,7 @@ def plan(points):
         ('grip', [0.017, 0.017], 2.0, 'close on cube'),
         ('arm', target(pick, LIFT), 2.5, 'lift'),
         ('arm', target(drop, LIFT), 3.5, 'transfer to drop point'),
-        ('arm', target(drop, PLACE), 2.5, 'place'),
+        ('arm', target(drop, PLACE + floor), 2.5, 'place'),
         ('grip', opened, 1.5, 'release'),
         ('arm', target(drop, LIFT), 2.0, 'retreat'),
         ('arm', home, 3.5, 'home'),
@@ -158,10 +164,57 @@ def move_cube(x, y):
     raise RuntimeError('Cannot reset the cube. Is cs113 gz_sim running and unpaused?')
 
 
+def live_models():
+    """Names of the models in the running world (empty when Gazebo is not running)."""
+    out = subprocess.run(['gz', 'model', '--list'], capture_output=True, text=True, timeout=20).stdout
+    return set(re.findall(r'^\s*-\s*(\S+)\s*$', out, flags=re.M))
+
+
+def model_xy(name):
+    query = subprocess.run(['gz', 'model', '-m', name, '-p'], capture_output=True, text=True, timeout=20)
+    numbers = re.findall(r'\[\s*([-0-9.e+]+)\s+([-0-9.e+]+)\s+([-0-9.e+]+)\s*\]',
+                         query.stdout.split('Pose', 1)[-1])
+    return (float(numbers[0][0]), float(numbers[0][1])) if numbers else None
+
+
+def scene(points_to_keep_free, drop=None):
+    """Refuse when an added object or tray is in the way; return the tray floor height at the drop point."""
+    try:
+        added = json.loads(OBJECTS.read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return 0.0
+    live = live_models()
+    floor = 0.0
+    for name, xy in added.get('boxes', {}).items():
+        if name not in live:
+            continue
+        for label, point in points_to_keep_free:
+            if math.dist(xy, point[:2]) < 0.11:
+                raise ValueError(f'Tray {name} is on the {label} point. Move it: cs113 ad_bx {name} X Y')
+        if drop is not None:
+            gap = math.dist(xy, drop[:2])
+            if gap <= 0.03:
+                floor = TRAY_FLOOR
+            elif gap < 0.11:
+                raise ValueError(f'Tray {name} is {100 * gap:.0f} cm from the drop point and its wall is in the '
+                                 f'way. Centre it on the drop point: cs113 ad_bx {name}')
+    for name in added.get('objects', {}):
+        if name not in live:
+            continue
+        xy = model_xy(name)
+        if xy is None:
+            continue
+        for label, point in points_to_keep_free + ([('drop', drop)] if drop is not None else []):
+            if math.dist(xy, point[:2]) < 0.08:
+                raise ValueError(f'Object {name} is on the {label} point. Move it: cs113 ad_obj {name} X Y')
+    return floor
+
+
 def run():
     points = load()
-    steps = plan(points)
     pick, drop = points['p'], points['d']
+    floor = scene([('pick', pick)], drop)
+    steps = plan(points, floor)
     print(f'Fetching box from pick={pick}, dropping at drop={drop}', flush=True)
 
     import rclpy
@@ -249,9 +302,9 @@ def run():
         raise RuntimeError('Motion ended, but the cube pose could not be read.')
     x, y, z = actual[:3]
     print(f'Cube centre: x={x:.4f} y={y:.4f} z={z:.4f} m')
-    if math.hypot(x - drop[0], y - drop[1]) > 0.01 or abs(z - CUBE_HALF) > 0.005:
+    if math.hypot(x - drop[0], y - drop[1]) > 0.01 or abs(z - CUBE_HALF - floor) > 0.005:
         raise RuntimeError('Cube not at the requested floor point. Check cs113 cube_loc.')
-    print('Done: box fetched and dropped.')
+    print('Done: box fetched and dropped' + (' into the tray.' if floor else '.'))
 
 
 def main():
@@ -261,6 +314,7 @@ def main():
     elif mode == 'show':
         show(load())
     elif mode == 'rst':
+        scene([('start', [0.26, 0.0, 0.0])])
         move_cube(0.26, 0.0)
         print('Cube reset to x=0.26, y=0. Saved points unchanged.')
     elif mode == 'run':
