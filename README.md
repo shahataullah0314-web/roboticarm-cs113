@@ -23,6 +23,9 @@ servos) and turned into a **ROS 2 Jazzy** description package that runs in **RVi
 - **Verified**: forward kinematics from `tf2_echo` matches a hand calculation to the millimetre; 8,580 + 456 sampled
   poses showed no link-to-link collision; all five arm joints reach commanded poses in Gazebo; the gripper opens and
   closes on command and the pick-and-place demo lifts the 40 mm cube and sets it down 1 mm from its target.
+- **Conveyor colour sorting**: a camera reads the colour of boxes on a conveyor and the arm puts the blue, red and
+  black ones into bins that stand on their own conveyors. 93 boxes sorted in simulation tests with no misread colour,
+  missed grasp or box outside its bin.
 - **Documentation**: a beginner quick-start guide, a full technical guide with real terminal output, dimensioned drawings
   and over 1,000 screenshots.
 
@@ -50,6 +53,8 @@ cs113 setup_point_loc_d 0 0.26 0    # drop point
 cs113 ad_bx bin1                    # optional: open tray (inner 14 x 14 cm) on the drop point
 cs113 demo                          # put the cube on the pick point, fetch it, drop it (into the tray)
 cs113 ad_obj obj1 0.20 -0.15        # extra 4 x 4 x 4 cm object; cs113 obj_sz 1 2 1 resizes it (cm)
+cs113 gz_belt                       # terminal 1: the conveyor scene (instead of gz_sim)
+cs113 sort                          # terminal 2: sort boxes by colour until Ctrl+C (cs113 sort 20: stop after 20)
 cs113 fast                          # RViz2 + joint sliders without Gazebo, 10 fps (cs113 rviz: 30 fps)
 cs113 help                          # all commands
 ```
@@ -59,6 +64,26 @@ The point commands accept 0.22 to 0.32 m, but the demo checks every arm pose and
 before moving. Objects must fit the gripper: smallest side ≤ 4 cm, largest ≤ 8 cm, height ≤ 6 cm.
 Command guide: [`docs/CS113_My_Commands.pdf`](docs/CS113_My_Commands.pdf)
 (slides: [`docs/CS113_My_Commands.pptx`](docs/CS113_My_Commands.pptx)).
+
+### Conveyor colour sorting
+
+![Conveyor colour sorting in Gazebo](docs/CS113_Belt_Sorting.gif)
+
+```bash
+cs113 gz_belt                       # terminal 1: arm, four conveyors, three coloured bins, camera
+cs113 sort                          # terminal 2: starts the boxes and the arm; Ctrl+C stops
+cs113 sort 20 --full 8 --mix 0.5    # 20 boxes, 8 per bin, half of the boxes blue/red/black
+cs113 sort --help                   # all settings: speed, distance between boxes, colour mix, boxes per bin
+```
+
+- Boxes appear by themselves on the front conveyor in random colours. A camera above it reads each colour.
+- Blue, red and black boxes are stopped at the arm and placed in the bin of that colour (blue left, red back, black right).
+- Every other colour is ignored: it falls off the end and disappears 2 s later.
+- A full bin (4 boxes, or `--full 1` to `8`) is driven to the end of its own conveyor, falls off and disappears 2 s
+  later; the same conveyor then brings a new empty bin.
+
+The scene is [`cs113_belt.sdf`](cs113_belt.sdf) and the program is [`cs113_sort.py`](cs113_sort.py). Run one scene at a
+time: stop `cs113 gz_sim` before `cs113 gz_belt`.
 
 ### Long commands (same package)
 
@@ -103,7 +128,7 @@ ros2 action send_goal /gripper_controller/follow_joint_trajectory control_msgs/a
 
 | Document | What it covers |
 |---|---|
-| [`docs/CS113_My_Commands.pdf`](docs/CS113_My_Commands.pdf) | 3 pages: every short `cs113` command, pick/drop points and their limits, trays and objects, tested examples, first-time setup (slides: [`docs/CS113_My_Commands.pptx`](docs/CS113_My_Commands.pptx)) |
+| [`docs/CS113_My_Commands.pdf`](docs/CS113_My_Commands.pdf) | 4 pages: every short `cs113` command, pick/drop points and their limits, trays and objects, tested examples, conveyor colour sorting, first-time setup (slides: [`docs/CS113_My_Commands.pptx`](docs/CS113_My_Commands.pptx)) |
 | [`docs/CS113_ROS2_Quick_Start_Guide.pdf`](docs/CS113_ROS2_Quick_Start_Guide.pdf) | 13 pages for beginners on a new computer: install Ubuntu (WSL on Windows), ROS 2 Jazzy and Gazebo, download and build this project, then RViz2, Gazebo, poses, gripper, demo, troubleshooting |
 | [`docs/CS113_ROS2_Technical_Guide.pdf`](docs/CS113_ROS2_Technical_Guide.pdf) | 50 pages: architecture, kinematics, units and scales, dimensioned drawings, every file and command with real output |
 | [`docs/CS113_Robotic_Arm_Complete_Report.pdf`](docs/CS113_Robotic_Arm_Complete_Report.pdf) | 74-page illustrated report: design review, parts, actuators, Gazebo/RViz2 galleries, gripper test, code |
@@ -135,6 +160,7 @@ cad/
   build_scripts/         SOLIDWORKS API helper scripts, reports, STL exports (mm)
   _superseded/           earlier placeholder actuator parts (kept for history)
 ros2_ws/src/cs113_arm_description/   ROS 2 package (URDF/Xacro, meshes, launch, config, worlds, rviz, demo)
+cs113.sh                 short commands; cs113_custom.py, cs113_objects.py, cs113_sort.py and cs113_belt.sdf belong to it
 docs/                    PDF guides, design review, images, portfolio case study
 tools/                   package validation, collision sweep, Gazebo gripper test, screenshot/guide pipeline
 media/                   1,000+ PNG renders and screenshots (CAD views, Gazebo, RViz2, code, dimensioned drawings)
@@ -145,6 +171,9 @@ media/                   1,000+ PNG renders and screenshots (CAD views, Gazebo, 
 - Tested on Ubuntu 24.04 (WSL2) with ROS 2 Jazzy and Gazebo Sim 8.15: RViz2 display, Gazebo with and without its
   window, mock hardware and the pick-and-place demo. Gazebo Classic (not available on Jazzy) was checked by Xacro
   expansion only.
+- Conveyor colour sorting was tested on 1 Jan 2027 with the same setup, with and without the Gazebo window. It is a
+  simulation demo: the belts are driven by Gazebo's TrackController, and a bin that fell off is emptied and put back on
+  its conveyor as the new one.
 - **Gripper, fixed 18 Dec 2026:** earlier versions left the fingers at 0 mm in Gazebo while the controller reported
   success. The fingers rested on their 0 mm joint limit, which Gazebo's DART engine holds. The finger joints now
   have 1 mm of simulated over-travel, and every joint has a goal tolerance. See

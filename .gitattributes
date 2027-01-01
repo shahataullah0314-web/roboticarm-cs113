@@ -13,7 +13,9 @@
 *.dae text eol=lf
 *.png binary
 *.jpg binary
+*.gif binary
 *.jp2 binary
 *.pdf binary
 *.docx binary
+*.pptx binary
 *.zip binary

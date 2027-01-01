@@ -19,6 +19,10 @@ CS-113   |   Gazebo simulation
   cs113 ad_obj NAME [X Y]            add a 4x4x4 cm object (default: pick point)
   cs113 obj_sz [NAME] X Y Z          resize the last (or named) object, in cm
   cs113 test                         gripper test on a fresh simulation
+CS-113   |   Conveyor colour sorting (its own Gazebo scene)
+  cs113 gz_belt                      start Gazebo with the conveyors (terminal 1)
+  cs113 sort [N]                     sort blue, red and black boxes until Ctrl+C, or N boxes (terminal 2)
+  cs113 sort --help                  belt speed, share of sorted colours, boxes per bin
 CS-113   |   RViz2 + joint sliders (no Gazebo)
   cs113 fast                         light settings: 10 fps, small window
   cs113 rviz   (= cs113 sliders)     normal settings: 30 fps, big window
@@ -36,7 +40,7 @@ case "$command" in
     points)             exec python3 "$custom" show ;;
     setup_point_loc_p)  exec python3 "$custom" p "$@" ;;
     setup_point_loc_d)  exec python3 "$custom" d "$@" ;;
-    gz_sim|demo|cube_loc|rst|rviz|sliders|fast|test|ad_bx|ad_obj|obj_sz) ;;
+    gz_sim|demo|gz_belt|sort|cube_loc|rst|rviz|sliders|fast|test|ad_bx|ad_obj|obj_sz) ;;
     *)                  usage >&2; exit 2 ;;
 esac
 
@@ -57,6 +61,8 @@ export FASTDDS_BUILTIN_TRANSPORTS=${FASTDDS_BUILTIN_TRANSPORTS:-SHM}
 
 case "$command" in
     gz_sim)    exec ros2 launch cs113_arm_description gazebo.launch.py "$@" ;;
+    gz_belt)   exec ros2 launch cs113_arm_description gazebo.launch.py world:="$root/cs113_belt.sdf" rviz:=false "$@" ;;
+    sort)      exec python3 "$root/cs113_sort.py" "$@" ;;
     rviz|sliders) exec ros2 launch cs113_arm_description display.launch.py gui:=true "$@" ;;
     fast)      exec ros2 launch "$root/cs113_fast.launch.py" "$@" ;;
     demo)      exec python3 "$custom" run --ros-args -p use_sim_time:=true ;;
